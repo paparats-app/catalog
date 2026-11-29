@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "apps": {
     "7zip": {
       "release": {
@@ -24,14 +24,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 4630,
+        "stars": 4635,
         "license": null,
         "created": "2022-03-05",
         "homepage": null,
         "funding": [],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "anki": {
       "release": {
@@ -59,14 +59,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 33084,
+        "stars": 33109,
         "license": null,
         "created": "2012-12-21",
         "homepage": "https://apps.ankiweb.net",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "audacity": {
       "release": {
@@ -96,14 +96,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 19206,
+        "stars": 19216,
         "license": null,
         "created": "2015-03-26",
         "homepage": "https://www.audacityteam.org/manual/getting-started/",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "clypra": {
       "release": {
@@ -126,7 +126,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 3389,
+        "stars": 3393,
         "license": "MIT",
         "created": "2026-04-26",
         "homepage": "https://clypra.abdulkabirmusa.com",
@@ -159,7 +159,7 @@
         },
         "since": "2026-11-28T14:20:44Z"
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "dbx": {
       "release": {
@@ -189,7 +189,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 31755,
+        "stars": 31818,
         "license": "Apache-2.0",
         "created": "2026-04-29",
         "homepage": "https://dbxio.com",
@@ -229,7 +229,7 @@
         },
         "since": "2026-11-28T14:20:44Z"
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "escrcpy": {
       "release": {
@@ -259,14 +259,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 12501,
+        "stars": 12508,
         "license": "Apache-2.0",
         "created": "2023-09-15",
         "homepage": "https://viarotel.eu.org/",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "fastmd": {
       "release": {
@@ -303,7 +303,7 @@
         "funding": [],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "flow-launcher": {
       "release": {
@@ -333,7 +333,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 16114,
+        "stars": 16126,
         "license": "MIT",
         "created": "2020-04-21",
         "homepage": "https://flowlauncher.com",
@@ -343,7 +343,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "geolibre": {
       "release": {
@@ -373,7 +373,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 8913,
+        "stars": 9027,
         "license": "MIT",
         "created": "2026-05-27",
         "homepage": "https://geolibre.app",
@@ -412,7 +412,7 @@
         },
         "since": "2026-11-28T14:20:44Z"
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "git": {
       "release": {
@@ -442,14 +442,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 9535,
+        "stars": 9536,
         "license": null,
         "created": "2014-08-22",
         "homepage": null,
         "funding": [],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "handy": {
       "release": {
@@ -479,7 +479,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 40591,
+        "stars": 40703,
         "license": "MIT",
         "created": "2025-02-13",
         "homepage": "https://handy.computer",
@@ -492,7 +492,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "imageglass": {
       "release": {
@@ -522,7 +522,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 15082,
+        "stars": 15089,
         "license": null,
         "created": "2012-12-30",
         "homepage": "https://imageglass.org",
@@ -534,7 +534,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "jan": {
       "release": {
@@ -564,14 +564,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 46255,
+        "stars": 46277,
         "license": null,
         "created": "2023-08-17",
         "homepage": "https://jan.ai/",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "joplin": {
       "release": {
@@ -601,7 +601,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 57394,
+        "stars": 57415,
         "license": null,
         "created": "2017-01-16",
         "homepage": "https://joplinapp.org",
@@ -612,7 +612,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "kando": {
       "release": {
@@ -642,7 +642,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 6702,
+        "stars": 6705,
         "license": null,
         "created": "2023-04-16",
         "homepage": "https://kando.menu",
@@ -652,7 +652,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "keepassxc": {
       "release": {
@@ -682,7 +682,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 30251,
+        "stars": 30271,
         "license": null,
         "created": "2016-02-28",
         "homepage": "https://keepassxc.org/",
@@ -696,7 +696,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "killerpdf": {
       "release": {
@@ -726,7 +726,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 4487,
+        "stars": 4502,
         "license": "GPL-3.0",
         "created": "2026-04-16",
         "homepage": "https://KillerPDF.net",
@@ -735,34 +735,34 @@
       },
       "pending": {
         "release": {
-          "tag": "v1.9.7",
-          "version": "1.9.7",
+          "tag": "v1.9.8",
+          "version": "1.9.8",
           "prerelease": false,
-          "published": "2026-11-27",
+          "published": "2026-11-28",
           "notes": [
-            "1.9.7 redesigns the document tabs and tightens the whole window. Right-clicking a mark, comment or form field now opens a card made for it.",
-            "Security",
-            "Deleting pages, removing a link or comment, and editing text in place save the file as one clean revision, so the removed content can no longer be recovered …",
-            "Before it downloads a PDF a website sent with a killerpdf:// link, KillerPDF names the site and asks. \"Always open PDFs from this site\" skips the question fo…",
-            "A signature made with a certificate whose stated uses leave out document signing, such as a web server certificate, is no longer shown as trusted. Certificat…",
-            "A silent install (/silent) checks the signature on the copy it writes into the install folder, not just on the file it was started from, so the file cannot b…",
-            "The setup program looks for the system libraries it loads only in Windows' own folder, no longer in the folder it was started from, such as Downloads.",
-            "A link in a PDF opens exactly the address KillerPDF checked, not the raw text the PDF stored."
+            "1.9.8 brings more UI improvements and bug fixes, and moves the app's settings into their own App Settings window.",
+            "Fixed",
+            "Updating while the \"Restore last session\" bar is up brings the bar back after the restart. The update used to skip it and then overwrite the stored session w…",
+            "The \"Restore last session\" bar says \"1 file\" for a single stored file instead of \"1 files\".",
+            "Closing a tab or a window deletes its working copies from KillerPDF's temp folder right away, and a saved tab keeps only its current copy and the one before …",
+            "OCR reads a screenshot, such as a pasted spreadsheet, at about one and a half times its own resolution. Blown up to the usual OCR size, whole columns of numb…",
+            "OCR reads a gray scanned sheet or photo placed on a white page. Before, the whole sheet could come back with no text at all.",
+            "Right-click works on a page after Rotate Left turns it upright, and on the first tile in Grid and Two-Page."
           ]
         },
         "file": {
           "name": "KillerPDF-Portable.exe",
-          "url": "https://github.com/SteveTheKiller/KillerPDF/releases/download/v1.9.7/KillerPDF-Portable.exe",
-          "size": 106835456,
-          "sha256": "9368d44dcb87e6b37d176cbbcc8cd25c5c909eb654c570b319dfb51204f2493c",
+          "url": "https://github.com/SteveTheKiller/KillerPDF/releases/download/v1.9.8/KillerPDF-Portable.exe",
+          "size": 106878976,
+          "sha256": "4a14a25968d7b50e7687f80546bd06390c6df89e86bc555e976bc5971be0be83",
           "digestChecked": true,
           "signer": "Open Source Developer Stephen Riley",
           "unsigned": false,
           "scan": "clean"
         },
-        "since": "2026-11-28T14:20:44Z"
+        "since": "2026-11-29T14:22:50Z"
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "lightbulb": {
       "release": {
@@ -792,14 +792,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 2838,
+        "stars": 2839,
         "license": "MIT",
         "created": "2017-01-12",
         "homepage": "https://github.com/Tyrrrz/LightBulb/releases",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "localsend": {
       "release": {
@@ -829,7 +829,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 101279,
+        "stars": 101434,
         "license": "Apache-2.0",
         "created": "2022-12-16",
         "homepage": "https://localsend.org",
@@ -838,7 +838,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "luanti": {
       "release": {
@@ -863,7 +863,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 13902,
+        "stars": 13909,
         "license": null,
         "created": "2011-08-07",
         "homepage": "https://www.luanti.org/",
@@ -873,7 +873,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "mpc-hc": {
       "release": {
@@ -903,14 +903,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 16275,
+        "stars": 16278,
         "license": "GPL-3.0",
         "created": "2017-05-17",
         "homepage": null,
         "funding": [],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "notepadplusplus": {
       "release": {
@@ -940,14 +940,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 30005,
+        "stars": 30008,
         "license": null,
         "created": "2015-03-28",
         "homepage": "https://notepad-plus-plus.org/",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "obs-studio": {
       "release": {
@@ -977,7 +977,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 80156,
+        "stars": 80218,
         "license": "GPL-2.0",
         "created": "2013-10-01",
         "homepage": "https://obsproject.com",
@@ -987,7 +987,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "obsidian": {
       "release": {
@@ -1008,14 +1008,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 23668,
+        "stars": 23760,
         "license": null,
         "created": "2020-05-08",
         "homepage": "https://obsidian.md",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "onlyoffice": {
       "release": {
@@ -1038,14 +1038,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 5831,
+        "stars": 5837,
         "license": "AGPL-3.0",
         "created": "2016-10-03",
         "homepage": "https://www.onlyoffice.com",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "openlogi": {
       "release": {
@@ -1075,7 +1075,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 26292,
+        "stars": 26327,
         "license": "Apache-2.0",
         "created": "2026-05-24",
         "homepage": "https://openlogi.org",
@@ -1085,7 +1085,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "openpencil": {
       "release": {
@@ -1115,7 +1115,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 10163,
+        "stars": 10183,
         "license": "MIT",
         "created": "2026-02-27",
         "homepage": "https://openpencil.dev",
@@ -1124,71 +1124,43 @@
         ],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "paintfe": {
       "release": {
-        "tag": "v1.5.3",
-        "version": "1.5.3",
+        "tag": "v1.5.5",
+        "version": "1.5.5",
         "prerelease": false,
-        "published": "2026-11-19",
+        "published": "2026-11-26",
         "notes": [
-          "New",
-          "Set print DPI under Canvas → Print Resolution. See how large the image will print in inches or centimetres while keeping its pixel dimensions unchanged. Rela…",
-          "Improvements",
-          "Opening a file on Windows brings back the existing PaintFE window if it’s minimised. Related to issue 248.",
-          "More Photoshop PSDs open with their layers intact. If PaintFE opens the flattened preview instead, it explains why. Related to issue 246.",
-          "Refine edges remembers your last applied choice between background-removal runs. Related to issue 247.",
-          "Local MCP tools on Windows no longer write a request and reply file for every call. That reduces disk activity during long drawing scripts. Related to issue …"
+          "Selection fixes",
+          "Expand and Contract are faster at larger radii. Contract now pulls away from the canvas edges, and Feather softens outward while keeping the original selecti…",
+          "Interface improvements",
+          "Lasso shows where the outline will close. Lasso and Rectangle/Ellipse remember their modes separately. Once a top-level menu is open, hover another heading t…",
+          "Documentation",
+          "The README now explains layered PSD support and how to start the local MCP bridge.",
+          "Related to issues 254, 258, 259 and 260."
         ]
       },
       "file": {
         "name": "PaintFE.exe",
-        "url": "https://github.com/kylejckson/PaintFE/releases/download/v1.5.3/PaintFE.exe",
-        "size": 47951872,
-        "sha256": "13d900dade99b0da8677e971d4a334639a7b6bda3fef1baaaac3a7c7a2307deb",
+        "url": "https://github.com/kylejckson/PaintFE/releases/download/v1.5.5/PaintFE.exe",
+        "size": 47854592,
+        "sha256": "62640d0cca13d8958aed6ad75f7d97fcfc7b7e2bbbc0df3ec2fed1f307dbdc80",
         "digestChecked": true,
         "signer": null,
         "unsigned": true,
         "scan": "clean"
       },
       "repo": {
-        "stars": 419,
+        "stars": 420,
         "license": "MIT",
         "created": "2026-02-23",
         "homepage": "https://www.paintfe.com",
         "funding": [],
         "archived": false
       },
-      "pending": {
-        "release": {
-          "tag": "v1.5.5",
-          "version": "1.5.5",
-          "prerelease": false,
-          "published": "2026-11-26",
-          "notes": [
-            "Selection fixes",
-            "Expand and Contract are faster at larger radii. Contract now pulls away from the canvas edges, and Feather softens outward while keeping the original selecti…",
-            "Interface improvements",
-            "Lasso shows where the outline will close. Lasso and Rectangle/Ellipse remember their modes separately. Once a top-level menu is open, hover another heading t…",
-            "Documentation",
-            "The README now explains layered PSD support and how to start the local MCP bridge.",
-            "Related to issues 254, 258, 259 and 260."
-          ]
-        },
-        "file": {
-          "name": "PaintFE.exe",
-          "url": "https://github.com/kylejckson/PaintFE/releases/download/v1.5.5/PaintFE.exe",
-          "size": 47854592,
-          "sha256": "62640d0cca13d8958aed6ad75f7d97fcfc7b7e2bbbc0df3ec2fed1f307dbdc80",
-          "digestChecked": true,
-          "signer": null,
-          "unsigned": true,
-          "scan": "clean"
-        },
-        "since": "2026-11-26T15:26:52Z"
-      },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "photocraft": {
       "release": {
@@ -1218,14 +1190,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 81949,
+        "stars": 82094,
         "license": "Apache-2.0",
         "created": "2026-09-30",
         "homepage": "https://getartcraft.com/apps/photocraft",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "pixelorama": {
       "release": {
@@ -1255,7 +1227,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 11232,
+        "stars": 11244,
         "license": "MIT",
         "created": "2019-08-18",
         "homepage": "https://www.pixelorama.org/",
@@ -1266,7 +1238,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "powertoys": {
       "release": {
@@ -1296,30 +1268,34 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 141493,
+        "stars": 141541,
         "license": "MIT",
         "created": "2019-05-01",
         "homepage": null,
         "funding": [],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "puzzle": {
       "release": {
-        "tag": "V2.0.6",
-        "version": "2.0.6",
+        "tag": "V2.0.7",
+        "version": "2.0.7",
         "prerelease": false,
-        "published": "2026-10-28",
+        "published": "2026-11-25",
         "notes": [
+          "What's Changed",
+          "updated german translation by @Zioone in",
+          "New Contributors",
+          "@Zioone made their first contribution in",
           "Full Changelog:"
         ]
       },
       "file": {
         "name": "puzzle-games-windows-portable.zip",
-        "url": "https://github.com/sidhant947/Puzzle/releases/download/V2.0.6/puzzle-games-windows-portable.zip",
-        "size": 35283141,
-        "sha256": "7045b85474fef009404f611a3b7cb6f2f8ebbd8c1f347099cfbd520d89cbbe34",
+        "url": "https://github.com/sidhant947/Puzzle/releases/download/V2.0.7/puzzle-games-windows-portable.zip",
+        "size": 36038126,
+        "sha256": "c3415ca2c2691d4481bb0685157d5dbb034e65459fd51622292ab5a27608ed18",
         "digestChecked": true,
         "signer": null,
         "unsigned": false,
@@ -1337,33 +1313,7 @@
         ],
         "archived": false
       },
-      "pending": {
-        "release": {
-          "tag": "V2.0.7",
-          "version": "2.0.7",
-          "prerelease": false,
-          "published": "2026-11-25",
-          "notes": [
-            "What's Changed",
-            "updated german translation by @Zioone in",
-            "New Contributors",
-            "@Zioone made their first contribution in",
-            "Full Changelog:"
-          ]
-        },
-        "file": {
-          "name": "puzzle-games-windows-portable.zip",
-          "url": "https://github.com/sidhant947/Puzzle/releases/download/V2.0.7/puzzle-games-windows-portable.zip",
-          "size": 36038126,
-          "sha256": "c3415ca2c2691d4481bb0685157d5dbb034e65459fd51622292ab5a27608ed18",
-          "digestChecked": true,
-          "signer": null,
-          "unsigned": false,
-          "scan": "clean"
-        },
-        "since": "2026-11-26T15:26:52Z"
-      },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "rapidraw": {
       "release": {
@@ -1393,7 +1343,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 11292,
+        "stars": 11306,
         "license": "AGPL-3.0",
         "created": "2025-06-13",
         "homepage": "https://getrapidraw.com",
@@ -1402,7 +1352,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "readest": {
       "release": {
@@ -1432,7 +1382,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 26755,
+        "stars": 26793,
         "license": "AGPL-3.0",
         "created": "2024-10-12",
         "homepage": "https://readest.com",
@@ -1470,7 +1420,7 @@
         },
         "since": "2026-11-27T15:13:50Z"
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "recordly": {
       "release": {
@@ -1500,7 +1450,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 37615,
+        "stars": 37659,
         "license": "AGPL-3.0",
         "created": "2026-03-12",
         "homepage": "https://recordly.dev",
@@ -1510,7 +1460,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "rufus": {
       "release": {
@@ -1540,14 +1490,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 38526,
+        "stars": 38540,
         "license": "GPL-3.0",
         "created": "2011-11-19",
         "homepage": "https://rufus.ie",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "screentogif": {
       "release": {
@@ -1574,7 +1524,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 28011,
+        "stars": 28015,
         "license": "MS-PL",
         "created": "2016-08-02",
         "homepage": null,
@@ -1589,7 +1539,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "seelen-ui": {
       "release": {
@@ -1619,7 +1569,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 18723,
+        "stars": 18736,
         "license": "AGPL-3.0",
         "created": "2024-02-16",
         "homepage": null,
@@ -1631,7 +1581,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "sharex": {
       "release": {
@@ -1654,7 +1604,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 41447,
+        "stars": 41492,
         "license": "GPL-3.0",
         "created": "2013-10-08",
         "homepage": "https://getsharex.com",
@@ -1685,73 +1635,44 @@
         },
         "since": "2026-11-27T15:13:50Z"
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "shattered-pixel-dungeon": {
       "release": {
-        "tag": "v4.0.2",
-        "version": "4.0.2",
+        "tag": "v4.0.3",
+        "version": "4.0.3",
         "prerelease": false,
-        "published": "2026-10-07",
+        "published": "2026-11-25",
         "notes": [
           "v4.0 is arguably Shattered's biggest update yet! There's a massive new quest, a bunch of new in-game art, 6 new enchantments, and plenty smaller changes and …",
           "Blog posts related to this update:",
+          "Shattered Pixel Dungeon v4.0.3!",
           "Shattered Pixel Dungeon v4.0.0!",
           "Coming Soon to Shattered: The Vault Quest!",
           "Status Update: v4.0 Beta Soon!",
           "Coming Soon to Shattered: New Enchants and Pixel Art!",
-          "Coming Soon to Shattered: A New City Quest!",
-          "The following builds of Shattered Pixel Dungeon are available for this update:"
+          "Coming Soon to Shattered: A New City Quest!"
         ]
       },
       "file": {
-        "name": "ShatteredPD-v4.0.2-Windows.zip",
-        "url": "https://github.com/00-Evan/shattered-pixel-dungeon/releases/download/v4.0.2/ShatteredPD-v4.0.2-Windows.zip",
-        "size": 108216769,
-        "sha256": "c2bff844ae2dc1e470985cd453555e7d4be9b05b67d4013c075a55923d75f3c3",
+        "name": "ShatteredPD-v4.0.3-Windows.zip",
+        "url": "https://github.com/00-Evan/shattered-pixel-dungeon/releases/download/v4.0.3/ShatteredPD-v4.0.3-Windows.zip",
+        "size": 108757157,
+        "sha256": "5b58dc8ffb58130ba462090252a9dc547c4c0c4b0e693451c0896935b284f006",
         "digestChecked": true,
         "signer": null,
         "unsigned": false,
         "scan": "clean"
       },
       "repo": {
-        "stars": 6886,
+        "stars": 6892,
         "license": "GPL-3.0",
         "created": "2014-07-31",
         "homepage": "https://shatteredpixel.com/shatteredpd/",
         "funding": [],
         "archived": false
       },
-      "pending": {
-        "release": {
-          "tag": "v4.0.3",
-          "version": "4.0.3",
-          "prerelease": false,
-          "published": "2026-11-25",
-          "notes": [
-            "v4.0 is arguably Shattered's biggest update yet! There's a massive new quest, a bunch of new in-game art, 6 new enchantments, and plenty smaller changes and …",
-            "Blog posts related to this update:",
-            "Shattered Pixel Dungeon v4.0.3!",
-            "Shattered Pixel Dungeon v4.0.0!",
-            "Coming Soon to Shattered: The Vault Quest!",
-            "Status Update: v4.0 Beta Soon!",
-            "Coming Soon to Shattered: New Enchants and Pixel Art!",
-            "Coming Soon to Shattered: A New City Quest!"
-          ]
-        },
-        "file": {
-          "name": "ShatteredPD-v4.0.3-Windows.zip",
-          "url": "https://github.com/00-Evan/shattered-pixel-dungeon/releases/download/v4.0.3/ShatteredPD-v4.0.3-Windows.zip",
-          "size": 108757157,
-          "sha256": "5b58dc8ffb58130ba462090252a9dc547c4c0c4b0e693451c0896935b284f006",
-          "digestChecked": true,
-          "signer": null,
-          "unsigned": false,
-          "scan": "clean"
-        },
-        "since": "2026-11-26T15:26:52Z"
-      },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "shotcut": {
       "release": {
@@ -1781,14 +1702,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 15819,
+        "stars": 15826,
         "license": "GPL-3.0",
         "created": "2012-04-23",
         "homepage": "https://www.shotcut.org",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "stellarium": {
       "release": {
@@ -1818,7 +1739,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 10212,
+        "stars": 10214,
         "license": "GPL-2.0",
         "created": "2014-04-13",
         "homepage": "https://stellarium.org",
@@ -1827,7 +1748,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "stretchly": {
       "release": {
@@ -1857,7 +1778,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 6666,
+        "stars": 6667,
         "license": "BSD-2-Clause",
         "created": "2016-07-10",
         "homepage": "https://hovancik.net/stretchly",
@@ -1868,7 +1789,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "thorium-reader": {
       "release": {
@@ -1898,44 +1819,44 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 2967,
+        "stars": 2966,
         "license": "BSD-3-Clause",
         "created": "2017-03-20",
         "homepage": "https://www.edrlab.org/software/thorium-reader/",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "translucenttb": {
       "release": {
-        "tag": "2026.2",
-        "version": "2026.2",
+        "tag": "2026.4",
+        "version": "2026.4",
         "prerelease": false,
-        "published": "2026-08-31",
+        "published": "2026-11-25",
         "notes": [
+          "Starting with this release, the Store listing in English will be named \"TranslucentTB - Taskbar Customization Tool\" for SEO purposes. Other languages keep ju…",
           "New features",
-          "Add CTRL+ALT+SHIFT+F1 shortcut to reset dynamic state (thanks to @Wahid7852)",
+          "Added a hidden option to disable Explorer crash detection (I don't recommend setting this option, the detection exists for a reason).",
           "Bug fixes",
-          "Make the app more resilient against re-entrency, reducing crashes.",
-          "Fix bugs where the app would not be able to update the taskbar on certain monitors.",
-          "Watch for package updates in the TAP",
-          "Avoid ExplorerHooks in modern XAML taskbar",
-          "Fix a few resource leaks in the TAP"
+          "Fix white squares on the taskbar (finally!)",
+          "Fix taskbar detection in build 26300.10075 (and related Insider builds)",
+          "Prevent the Windows auto-hide taskbar from dismissing while the context menu is open",
+          "Fix property changed handlers getting leaked in the TAP"
         ]
       },
       "file": {
         "name": "TranslucentTB-portable-x64.zip",
-        "url": "https://github.com/TranslucentTB/TranslucentTB/releases/download/2026.2/TranslucentTB-portable-x64.zip",
-        "size": 1769775,
-        "sha256": "0dbe8e0255c20e131cde536dcd0ae490d45989a7d360e26d0150dff1922ac420",
+        "url": "https://github.com/TranslucentTB/TranslucentTB/releases/download/2026.4/TranslucentTB-portable-x64.zip",
+        "size": 1814061,
+        "sha256": "7c0007cc1a1a1f6a3124fee3551fc3653a301d3162aeba78ed9ecf4cdd16aea3",
         "digestChecked": true,
         "signer": null,
         "unsigned": false,
         "scan": "clean"
       },
       "repo": {
-        "stars": 21006,
+        "stars": 21027,
         "license": "GPL-3.0",
         "created": "2017-01-10",
         "homepage": "https://translucenttb.github.io",
@@ -1945,36 +1866,7 @@
         ],
         "archived": false
       },
-      "pending": {
-        "release": {
-          "tag": "2026.4",
-          "version": "2026.4",
-          "prerelease": false,
-          "published": "2026-11-25",
-          "notes": [
-            "Starting with this release, the Store listing in English will be named \"TranslucentTB - Taskbar Customization Tool\" for SEO purposes. Other languages keep ju…",
-            "New features",
-            "Added a hidden option to disable Explorer crash detection (I don't recommend setting this option, the detection exists for a reason).",
-            "Bug fixes",
-            "Fix white squares on the taskbar (finally!)",
-            "Fix taskbar detection in build 26300.10075 (and related Insider builds)",
-            "Prevent the Windows auto-hide taskbar from dismissing while the context menu is open",
-            "Fix property changed handlers getting leaked in the TAP"
-          ]
-        },
-        "file": {
-          "name": "TranslucentTB-portable-x64.zip",
-          "url": "https://github.com/TranslucentTB/TranslucentTB/releases/download/2026.4/TranslucentTB-portable-x64.zip",
-          "size": 1814061,
-          "sha256": "7c0007cc1a1a1f6a3124fee3551fc3653a301d3162aeba78ed9ecf4cdd16aea3",
-          "digestChecked": true,
-          "signer": null,
-          "unsigned": false,
-          "scan": "clean"
-        },
-        "since": "2026-11-26T15:26:52Z"
-      },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "twinkle-tray": {
       "release": {
@@ -2004,7 +1896,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 9415,
+        "stars": 9438,
         "license": "MIT",
         "created": "2019-08-14",
         "homepage": "https://twinkletray.com",
@@ -2016,7 +1908,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "vscodium": {
       "release": {
@@ -2046,14 +1938,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 34306,
+        "stars": 34319,
         "license": "MIT",
         "created": "2018-08-13",
         "homepage": "https://vscodium.com",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "wealthfolio": {
       "release": {
@@ -2083,7 +1975,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 9816,
+        "stars": 9826,
         "license": "AGPL-3.0",
         "created": "2024-05-27",
         "homepage": "https://wealthfolio.app",
@@ -2093,7 +1985,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "windirstat": {
       "release": {
@@ -2117,7 +2009,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 4649,
+        "stars": 4654,
         "license": "GPL-3.0",
         "created": "2016-04-04",
         "homepage": "https://windirstat.net",
@@ -2128,7 +2020,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "wsl-dashboard": {
       "release": {
@@ -2158,14 +2050,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 4171,
+        "stars": 4173,
         "license": "GPL-3.0",
         "created": "2026-01-18",
         "homepage": "https://www.wslui.com",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "yaak": {
       "release": {
@@ -2191,7 +2083,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 19570,
+        "stars": 19573,
         "license": "MIT",
         "created": "2023-02-16",
         "homepage": "https://yaak.app",
@@ -2200,7 +2092,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     "zen-browser": {
       "release": {
@@ -2230,7 +2122,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 46054,
+        "stars": 46059,
         "license": "MPL-2.0",
         "created": "2024-03-28",
         "homepage": "https://zen-browser.app",
@@ -2241,7 +2133,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     }
   }
 }
