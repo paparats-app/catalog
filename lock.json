@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08",
+  "generated": "2026-12-09",
   "apps": {
     "7zip": {
       "release": {
@@ -24,14 +24,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 4757,
+        "stars": 4767,
         "license": null,
         "created": "2022-03-05",
         "homepage": null,
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "anki": {
       "release": {
@@ -58,14 +58,43 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 33358,
+        "stars": 33390,
         "license": null,
         "created": "2012-12-21",
         "homepage": "https://apps.ankiweb.net",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "pending": {
+        "release": {
+          "tag": "26.11",
+          "version": "26.11",
+          "prerelease": false,
+          "published": "2026-12-09",
+          "notes": [
+            "What's Changed",
+            "Notable Changes",
+            "Fix the \"User interface size\" preference not taking effect since 26.09.3 by @4RH1T3CT0R7 in",
+            "Fix software rendering not fully taking effect on Windows/macOS since 26.09.3 by @LouisVct in",
+            "Fix Windows Smart App Control blocking Anki on some systems by @abdnh in",
+            "Fix existing media filename with different case not used when adding duplicate files by @iamllama in",
+            "Fix image occlusion toolbar not being scrollable by @andrewwbuilds in",
+            "Fix broken audio playback on macOS 13/14 by @abdnh in and"
+          ]
+        },
+        "file": {
+          "name": "anki-26.11-win-x64.msi",
+          "url": "https://github.com/ankitects/anki/releases/download/26.11/anki-26.11-win-x64.msi",
+          "size": 202170368,
+          "sha256": "198418d3356e232533d7bb80c3881fb1b82c20bffc1abe26afcadc17eb5f08d8",
+          "digestChecked": true,
+          "signer": "Anki Software LLC",
+          "unsigned": false,
+          "scan": "clean"
+        },
+        "since": "2026-12-09T19:05:03Z"
+      },
+      "checked": "2026-12-09"
     },
     "audacity": {
       "release": {
@@ -95,37 +124,37 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 19283,
+        "stars": 19300,
         "license": null,
         "created": "2015-03-26",
         "homepage": "https://www.audacityteam.org/manual/getting-started/",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "clypra": {
       "release": {
-        "tag": "v1.6.6",
-        "version": "1.6.6",
+        "tag": "v1.9.1",
+        "version": "1.9.1",
         "prerelease": false,
-        "published": "2026-11-17",
+        "published": "2026-12-06",
         "notes": [
-          "Automated multi-platform release bundle — macOS (arm64, x64), Windows (x64, arm64), Linux (x64, arm64)."
+          "Automated multi-platform release bundle — macOS (arm64, x64), Windows (x64), Linux (x64), with Linux arm64 marked experimental."
         ]
       },
       "file": {
-        "name": "Clypra_1.6.6_x64-setup.exe",
-        "url": "https://github.com/AIEraDev/Clypra/releases/download/v1.6.6/Clypra_1.6.6_x64-setup.exe",
-        "size": 72109084,
-        "sha256": "2de16b4fcf30ca3e7f21977e9081fe3eae8aad31053ca3e996de63fa576037f1",
+        "name": "Clypra_1.9.1_x64-setup.exe",
+        "url": "https://github.com/AIEraDev/Clypra/releases/download/v1.9.1/Clypra_1.9.1_x64-setup.exe",
+        "size": 72799922,
+        "sha256": "92880cfc088cada4f51ef8abf0004855f2ff81adb9689329400641168b169a86",
         "digestChecked": true,
         "signer": null,
         "unsigned": true,
         "scan": "clean"
       },
       "repo": {
-        "stars": 3418,
+        "stars": 3420,
         "license": "MIT",
         "created": "2026-04-26",
         "homepage": "https://clypra.abdulkabirmusa.com",
@@ -136,59 +165,37 @@
         ],
         "archived": false
       },
-      "pending": {
-        "release": {
-          "tag": "v1.9.1",
-          "version": "1.9.1",
-          "prerelease": false,
-          "published": "2026-12-06",
-          "notes": [
-            "Automated multi-platform release bundle — macOS (arm64, x64), Windows (x64), Linux (x64), with Linux arm64 marked experimental."
-          ]
-        },
-        "file": {
-          "name": "Clypra_1.9.1_x64-setup.exe",
-          "url": "https://github.com/AIEraDev/Clypra/releases/download/v1.9.1/Clypra_1.9.1_x64-setup.exe",
-          "size": 72799922,
-          "sha256": "92880cfc088cada4f51ef8abf0004855f2ff81adb9689329400641168b169a86",
-          "digestChecked": true,
-          "signer": null,
-          "unsigned": true,
-          "scan": "clean"
-        },
-        "since": "2026-12-07T17:12:03Z"
-      },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "dbx": {
       "release": {
-        "tag": "v0.6.77",
-        "version": "0.6.77",
+        "tag": "v0.6.78",
+        "version": "0.6.78",
         "prerelease": false,
-        "published": "2026-12-02",
+        "published": "2026-12-06",
         "notes": [
-          "赞助信息",
-          "x6.ai 一个 Key 直连 Claude、GPT、Gemini、Grok 及 100+ 主流模型，客户端一键登录免配置，会员 $5/月起；专属链接注册可领 8 折、9 折优惠券",
           "新功能",
-          "新增 CnosDB 时序数据库支持，提供 HTTP 代理驱动、方言能力以及连接租户配置 (contributed by @allran) (PR #15028)",
-          "MySQL 连接新增 SQLyog MySQL HTTP 隧道协议，支持通过 SQLyogTunnel.php 访问数据库 (contributed by @BDFullStack) (PR #15895)",
-          "PostgreSQL 新建数据库对话框支持搜索选择字符集编码，指定编码时自动基于 template0 生成预览 SQL (contributed by @ThugKd) (PR #15843)",
-          "MongoDB 侧边栏数据库节点右键新增「新建集合」，同时让 MCP 的新建库与新建集合受写权限策略约束 (contributed by @mr-dadong) (PR #16057)",
-          "SQL Server 连接支持配置初始化脚本，每次建立会话时自动执行 SET ARITHABORT ON 等会话语句"
+          "新增 Valkey 数据库支持 (contributed by @dal1wg) (PR #15964)",
+          "Oracle 新增 Data Pump（.dmp）文件的导出与导入 (contributed by @sberry007) (PR #15010)",
+          "SQL Server 支持 Windows 桌面端当前账户验证（NTLM） (contributed by @Ezreal-byte) (PR #12809)",
+          "界面新增法语支持，全部 15,401 条文案完成翻译 (contributed by @anismagdouli19) (PR #16094)",
+          "GaussDB 支持通过 pg_partition 浏览分区表",
+          "GaussDB 支持通过 pg_job 浏览定时作业",
+          "OceanBase 支持从包成员列表直接执行存储过程 (contributed by @zipg) (PR #16106)"
         ]
       },
       "file": {
-        "name": "DBX_0.6.77_x64-setup.exe",
-        "url": "https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX_0.6.77_x64-setup.exe",
-        "size": 35520232,
-        "sha256": "67c9123bbac23b0e3a3d6d575d16003b49cbc2cb965f44d6a20c54be914a1de5",
+        "name": "DBX_0.6.78_x64-setup.exe",
+        "url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_x64-setup.exe",
+        "size": 36222592,
+        "sha256": "6c57b3455de133c9d1c53e96277bec347f70d990058329c0ee1a6efc547a0fe9",
         "digestChecked": true,
         "signer": "武汉市洪山区宇界网络工作室（个体工商户）",
         "unsigned": false,
         "scan": "clean"
       },
       "repo": {
-        "stars": 32705,
+        "stars": 32813,
         "license": "Apache-2.0",
         "created": "2026-04-29",
         "homepage": "https://dbxio.com",
@@ -199,36 +206,7 @@
         ],
         "archived": false
       },
-      "pending": {
-        "release": {
-          "tag": "v0.6.78",
-          "version": "0.6.78",
-          "prerelease": false,
-          "published": "2026-12-06",
-          "notes": [
-            "新功能",
-            "新增 Valkey 数据库支持 (contributed by @dal1wg) (PR #15964)",
-            "Oracle 新增 Data Pump（.dmp）文件的导出与导入 (contributed by @sberry007) (PR #15010)",
-            "SQL Server 支持 Windows 桌面端当前账户验证（NTLM） (contributed by @Ezreal-byte) (PR #12809)",
-            "界面新增法语支持，全部 15,401 条文案完成翻译 (contributed by @anismagdouli19) (PR #16094)",
-            "GaussDB 支持通过 pg_partition 浏览分区表",
-            "GaussDB 支持通过 pg_job 浏览定时作业",
-            "OceanBase 支持从包成员列表直接执行存储过程 (contributed by @zipg) (PR #16106)"
-          ]
-        },
-        "file": {
-          "name": "DBX_0.6.78_x64-setup.exe",
-          "url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_x64-setup.exe",
-          "size": 36222592,
-          "sha256": "6c57b3455de133c9d1c53e96277bec347f70d990058329c0ee1a6efc547a0fe9",
-          "digestChecked": true,
-          "signer": "武汉市洪山区宇界网络工作室（个体工商户）",
-          "unsigned": false,
-          "scan": "clean"
-        },
-        "since": "2026-12-07T17:12:03Z"
-      },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "escrcpy": {
       "release": {
@@ -258,14 +236,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 12592,
+        "stars": 12618,
         "license": "Apache-2.0",
         "created": "2023-09-15",
         "homepage": "https://viarotel.eu.org/",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "fastmd": {
       "release": {
@@ -331,7 +309,7 @@
         },
         "since": "2026-12-08T16:51:36Z"
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "flow-launcher": {
       "release": {
@@ -361,7 +339,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 16210,
+        "stars": 16224,
         "license": "MIT",
         "created": "2020-04-21",
         "homepage": "https://flowlauncher.com",
@@ -371,7 +349,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "geolibre": {
       "release": {
@@ -401,7 +379,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 9280,
+        "stars": 9291,
         "license": "MIT",
         "created": "2026-05-27",
         "homepage": "https://geolibre.app",
@@ -411,7 +389,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "git": {
       "release": {
@@ -441,44 +419,44 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 9553,
+        "stars": 9555,
         "license": null,
         "created": "2014-08-22",
         "homepage": null,
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "handy": {
       "release": {
-        "tag": "v0.10.2",
-        "version": "0.10.2",
+        "tag": "v0.10.3",
+        "version": "0.10.3",
         "prerelease": false,
-        "published": "2026-11-24",
+        "published": "2026-12-07",
         "notes": [
-          "Hopefully should fix a MacOS bug getting stuck on onboarding",
+          "bugfixes and Cohere 2.0 is out, give it a go!!",
           "What's Changed",
-          "feat: add Thai translation by @botnick in",
-          "fix: let the output device pick the feedback sound buffer size by @BrOrlandi in",
-          "feat: add Hungarian translation by @sebestyenistvan in",
-          "revert: stop resetting macOS permissions before asking (#2546) by @cjpais in",
-          "release v0.10.2 by @cjpais in",
-          "New Contributors"
+          "fix: honor remote-control flags on a cold start by @nemofq in",
+          "fix: stable tray icon ID so Linux desktops remember tray settings by @cjpais in",
+          "build(linux): drop the OpenBLAS dependency by @cjpais in",
+          "Update dev docs to reflect cmake being required on macOS by @pdavies in",
+          "chore: update transcribe-cpp to 0.5.0 by @cjpais in",
+          "fix(linux): bump pulseaudio to 0.3.2 so streams carry application.process.id by @cjpais in"
         ]
       },
       "file": {
-        "name": "Handy_0.10.2_x64-setup.exe",
-        "url": "https://github.com/cjpais/Handy/releases/download/v0.10.2/Handy_0.10.2_x64-setup.exe",
-        "size": 17444456,
-        "sha256": "2ba683434110fbda3ea68e244fe2ae2d49fa639b8a2d46790bec67e57c6e280c",
+        "name": "Handy_0.10.3_x64-setup.exe",
+        "url": "https://github.com/cjpais/Handy/releases/download/v0.10.3/Handy_0.10.3_x64-setup.exe",
+        "size": 17215632,
+        "sha256": "aefe94ed92b2caa89813827fbc08e230b2809edda9c381a0f7e576353d7d437a",
         "digestChecked": true,
         "signer": "YNYNG LLC",
         "unsigned": false,
         "scan": "clean"
       },
       "repo": {
-        "stars": 41801,
+        "stars": 41946,
         "license": "MIT",
         "created": "2025-02-13",
         "homepage": "https://handy.computer",
@@ -491,36 +469,7 @@
         ],
         "archived": false
       },
-      "pending": {
-        "release": {
-          "tag": "v0.10.3",
-          "version": "0.10.3",
-          "prerelease": false,
-          "published": "2026-12-07",
-          "notes": [
-            "bugfixes and Cohere 2.0 is out, give it a go!!",
-            "What's Changed",
-            "fix: honor remote-control flags on a cold start by @nemofq in",
-            "fix: stable tray icon ID so Linux desktops remember tray settings by @cjpais in",
-            "build(linux): drop the OpenBLAS dependency by @cjpais in",
-            "Update dev docs to reflect cmake being required on macOS by @pdavies in",
-            "chore: update transcribe-cpp to 0.5.0 by @cjpais in",
-            "fix(linux): bump pulseaudio to 0.3.2 so streams carry application.process.id by @cjpais in"
-          ]
-        },
-        "file": {
-          "name": "Handy_0.10.3_x64-setup.exe",
-          "url": "https://github.com/cjpais/Handy/releases/download/v0.10.3/Handy_0.10.3_x64-setup.exe",
-          "size": 17215632,
-          "sha256": "aefe94ed92b2caa89813827fbc08e230b2809edda9c381a0f7e576353d7d437a",
-          "digestChecked": true,
-          "signer": "YNYNG LLC",
-          "unsigned": false,
-          "scan": "clean"
-        },
-        "since": "2026-12-07T17:12:03Z"
-      },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "imageglass": {
       "release": {
@@ -550,7 +499,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 15205,
+        "stars": 15214,
         "license": null,
         "created": "2012-12-30",
         "homepage": "https://imageglass.org",
@@ -562,7 +511,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "jan": {
       "release": {
@@ -592,14 +541,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 46529,
+        "stars": 46557,
         "license": null,
         "created": "2023-08-17",
         "homepage": "https://jan.ai/",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "joplin": {
       "release": {
@@ -629,7 +578,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 57524,
+        "stars": 57537,
         "license": null,
         "created": "2017-01-16",
         "homepage": "https://joplinapp.org",
@@ -640,7 +589,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "kando": {
       "release": {
@@ -670,7 +619,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 6754,
+        "stars": 6759,
         "license": null,
         "created": "2023-04-16",
         "homepage": "https://kando.menu",
@@ -680,7 +629,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "keepassxc": {
       "release": {
@@ -710,7 +659,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 30473,
+        "stars": 30496,
         "license": null,
         "created": "2016-02-28",
         "homepage": "https://keepassxc.org/",
@@ -724,7 +673,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "killerpdf": {
       "release": {
@@ -754,7 +703,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 4582,
+        "stars": 4588,
         "license": "GPL-3.0",
         "created": "2026-04-16",
         "homepage": "https://KillerPDF.net",
@@ -763,34 +712,34 @@
       },
       "pending": {
         "release": {
-          "tag": "v1.9.9",
-          "version": "1.9.9",
+          "tag": "v1.9.10",
+          "version": "1.9.10",
           "prerelease": false,
-          "published": "2026-12-06",
+          "published": "2026-12-09",
           "notes": [
-            "1.9.9 adds text stamps with dates and pick lists, a highlighter brush, clearing an area before stamping, a Hand tool and opening at a page, and fixes Hebrew …",
-            "Security",
-            "A PDF with a crafted TrueType font can no longer hang KillerPDF by nesting compound glyphs.",
+            "1.9.10 adds six languages, Arabic, Hebrew, Persian and Urdu with a right-to-left interface, plus Hindi and Indonesian, for 28 in all. It also fixes printers …",
             "Fixed",
-            "Switching tabs with Crop on no longer crashes KillerPDF (#544).",
-            "Find, Find and Redact, the redact command and text export read Hebrew and Arabic in reading order, so a word like שלום is found and redacted. Those used to b…",
-            "PDFs that open fine but break the format's rules, such as a dictionary that names the same key twice or an update that changes an object's generation, print …",
-            "Redacting a scanned page whose scan sits in a stamp keeps the scan around the black boxes. Turning that page into an image used to leave only the boxes on a …"
+            "Print jobs send each page as an opaque image instead of one with a transparency channel, which some printer apps, such as Canon's print helper on the Windows…",
+            "A page that draws a thin frame or outline with a fine repeating pattern, such as order confirmations from Amyuni PDF Converter, opens instead of failing with…",
+            "Crop, Rotate, page edits and the other changes made in place work on a file whose catalog names the same setting twice, such as /PageMode. 1.9.9 repaired a d…",
+            "Remove Content in Area fills the cleared area with the color around it, in the preview and on the page, so a page with a colored background no longer gets a …",
+            "Dragging a text box that sits over the page's own text moves the box. It used to select the text underneath and leave the box where it was unless the box was…",
+            "OCR keeps short codes in the first column of a shaded table. A struck-through row used to make it drop every code below that row. A struck-through code itsel…"
           ]
         },
         "file": {
           "name": "KillerPDF-Portable.exe",
-          "url": "https://github.com/SteveTheKiller/KillerPDF/releases/download/v1.9.9/KillerPDF-Portable.exe",
-          "size": 107078144,
-          "sha256": "91a559b254165cb0f8d980dad9d43aa3ec10a766c9a53ea638ea4eb565a4cdf1",
+          "url": "https://github.com/SteveTheKiller/KillerPDF/releases/download/v1.9.10/KillerPDF-Portable.exe",
+          "size": 107604992,
+          "sha256": "18483e9dc74aeb68d88f5b22807b19730f58ba594d480d9841d36ea3cfc3caad",
           "digestChecked": true,
           "signer": "Open Source Developer Stephen Riley",
           "unsigned": false,
           "scan": "clean"
         },
-        "since": "2026-12-07T17:12:03Z"
+        "since": "2026-12-09T19:05:03Z"
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "lightbulb": {
       "release": {
@@ -820,14 +769,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 2848,
+        "stars": 2849,
         "license": "MIT",
         "created": "2017-01-12",
         "homepage": "https://github.com/Tyrrrz/LightBulb/releases",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "localsend": {
       "release": {
@@ -857,7 +806,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 102874,
+        "stars": 103044,
         "license": "Apache-2.0",
         "created": "2022-12-16",
         "homepage": "https://localsend.org",
@@ -866,7 +815,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "luanti": {
       "release": {
@@ -892,7 +841,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 13945,
+        "stars": 13949,
         "license": null,
         "created": "2011-08-07",
         "homepage": "https://www.luanti.org/",
@@ -902,7 +851,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "mpc-hc": {
       "release": {
@@ -932,14 +881,43 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 16353,
+        "stars": 16363,
         "license": "GPL-3.0",
         "created": "2017-05-17",
         "homepage": null,
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "pending": {
+        "release": {
+          "tag": "2.8.6",
+          "version": "2.8.6",
+          "prerelease": false,
+          "published": "2026-12-08",
+          "notes": [
+            "Donations are appreciated. There is now a PayPal option.",
+            "Changes from 2.8.5 to 2.8.6:",
+            "Updates:",
+            "Updated MPC Video Renderer to version 0.11.2.2667",
+            "Changes/additions:",
+            "The subtitle buffering/queueing option is now also compatible with libass",
+            "Hardware decoding is now disabled by default on certain old AMD Radeon HD GPUs with specific buggy driver versions",
+            "Added support for FrankyRenderer"
+          ]
+        },
+        "file": {
+          "name": "MPC-HC.2.8.6.x64.zip",
+          "url": "https://github.com/clsid2/mpc-hc/releases/download/2.8.6/MPC-HC.2.8.6.x64.zip",
+          "size": 28646323,
+          "sha256": "8a1e8d6904e47f6b4bc4b4e11f6abe031cf930298c6818f43b829435cd880fec",
+          "digestChecked": true,
+          "signer": null,
+          "unsigned": false,
+          "scan": "clean"
+        },
+        "since": "2026-12-09T19:05:03Z"
+      },
+      "checked": "2026-12-09"
     },
     "notepadplusplus": {
       "release": {
@@ -969,14 +947,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 30094,
+        "stars": 30105,
         "license": null,
         "created": "2015-03-28",
         "homepage": "https://notepad-plus-plus.org/",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "obs-studio": {
       "release": {
@@ -1006,7 +984,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 80727,
+        "stars": 80704,
         "license": "GPL-2.0",
         "created": "2013-10-01",
         "homepage": "https://obsproject.com",
@@ -1016,7 +994,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "obsidian": {
       "release": {
@@ -1037,14 +1015,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 24015,
+        "stars": 24055,
         "license": null,
         "created": "2020-05-08",
         "homepage": "https://obsidian.md",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "onlyoffice": {
       "release": {
@@ -1067,14 +1045,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 5887,
+        "stars": 5899,
         "license": "AGPL-3.0",
         "created": "2016-10-03",
         "homepage": "https://www.onlyoffice.com",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "openlogi": {
       "release": {
@@ -1104,7 +1082,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 26678,
+        "stars": 26716,
         "license": "Apache-2.0",
         "created": "2026-05-24",
         "homepage": "https://openlogi.org",
@@ -1114,37 +1092,37 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "openpencil": {
       "release": {
-        "tag": "v0.17.0",
-        "version": "0.17.0",
+        "tag": "v0.18.0",
+        "version": "0.18.0",
         "prerelease": false,
-        "published": "2026-11-22",
+        "published": "2026-12-06",
         "notes": [
-          "OpenPencil 0.17 adds OpenPencil Cloud, a self-hostable server where teams keep documents, edit them together in live rooms, share, comment, browse version hi…",
+          "OpenPencil 0.18 opens, edits, presents, and saves Figma Slides decks, with a presenter's window, controls that stay live on a slide, and PDF, PowerPoint, and…",
           "Breaking changes",
-          "Shared rooms record document data in a new format, so people on this version and on earlier versions can no longer join each other's rooms, and rooms this br…",
-          "Libraries use schema version 2: libraries published by earlier versions are left out of the library list until they are published again. In @open-pencil/core…",
-          "Layers opened from a .fig file keep the GUIDs the file saved them under as their IDs, instead of 0:1, 0:2, and so on in reading order, so an ID stays the sam…",
-          "SceneNode.lineHeight and letterSpacing, and the same style run fields, are { value, unit } objects in pixels or percent; documents and rooms saved with the o…",
-          "Removed from the app: the retained canvas renderer, the Rendering settings section, and the renderer URL parameter, since progressive rendering is the only c…",
-          "MCP tools that duplicated another tool are merged, and every tool is named verb first: update_node takes rotation and lock, boolean { op } and transform_path…"
+          "@open-pencil/scene-graph names a color profile ColorProfile, replacing DocumentColorSpace and the Vue SDK's PresentationColorSpace, and converts colors with …",
+          "The Vue SDK reads messages with useMessages(namespace) and locale state with useLocale(), both from @open-pencil/vue/i18n; useI18n(), the use*Messages() comp…",
+          "@open-pencil/cloud/contract no longer exports the room protocol: import COLLAB_ACTIONS, MAX_COLLAB_MESSAGE_BYTES, RELAY_SERVER_PEER, encodeSyncReply, and dec…",
+          "@open-pencil/cloud/server replaces shouldPreventIndexing and withIndexingPolicy with preventIndexing(policy), a Hono middleware.",
+          "@open-pencil/cloud/server serves the Cloud API from an oRPC contract: mount createCloudAPIRouter and createPublicCloudAPIRouter for the API, which no longer …",
+          "@open-pencil/cloud/contract describes the services and billing APIs as servicesContract and billingContract in place of CloudServicesAPI, CloudServicesSchema…"
         ]
       },
       "file": {
-        "name": "OpenPencil_0.17.0_x64-setup.exe",
-        "url": "https://github.com/open-pencil/open-pencil/releases/download/v0.17.0/OpenPencil_0.17.0_x64-setup.exe",
-        "size": 16915025,
-        "sha256": "74d45a9fed53a695a3061570b820478d49c28ec3e3576ee1ce83c40eca61847f",
+        "name": "OpenPencil_0.18.0_x64-setup.exe",
+        "url": "https://github.com/open-pencil/open-pencil/releases/download/v0.18.0/OpenPencil_0.18.0_x64-setup.exe",
+        "size": 19543209,
+        "sha256": "80114eebf4fbb1da1d72d1a46c630769be7d7ce760b6f59675691205494ea8f2",
         "digestChecked": true,
         "signer": null,
         "unsigned": true,
         "scan": "clean"
       },
       "repo": {
-        "stars": 10502,
+        "stars": 10564,
         "license": "MIT",
         "created": "2026-02-27",
         "homepage": "https://openpencil.dev",
@@ -1153,55 +1131,24 @@
         ],
         "archived": false
       },
-      "pending": {
-        "release": {
-          "tag": "v0.18.0",
-          "version": "0.18.0",
-          "prerelease": false,
-          "published": "2026-12-06",
-          "notes": [
-            "OpenPencil 0.18 opens, edits, presents, and saves Figma Slides decks, with a presenter's window, controls that stay live on a slide, and PDF, PowerPoint, and…",
-            "Breaking changes",
-            "@open-pencil/scene-graph names a color profile ColorProfile, replacing DocumentColorSpace and the Vue SDK's PresentationColorSpace, and converts colors with …",
-            "The Vue SDK reads messages with useMessages(namespace) and locale state with useLocale(), both from @open-pencil/vue/i18n; useI18n(), the use*Messages() comp…",
-            "@open-pencil/cloud/contract no longer exports the room protocol: import COLLAB_ACTIONS, MAX_COLLAB_MESSAGE_BYTES, RELAY_SERVER_PEER, encodeSyncReply, and dec…",
-            "@open-pencil/cloud/server replaces shouldPreventIndexing and withIndexingPolicy with preventIndexing(policy), a Hono middleware.",
-            "@open-pencil/cloud/server serves the Cloud API from an oRPC contract: mount createCloudAPIRouter and createPublicCloudAPIRouter for the API, which no longer …",
-            "@open-pencil/cloud/contract describes the services and billing APIs as servicesContract and billingContract in place of CloudServicesAPI, CloudServicesSchema…"
-          ]
-        },
-        "file": {
-          "name": "OpenPencil_0.18.0_x64-setup.exe",
-          "url": "https://github.com/open-pencil/open-pencil/releases/download/v0.18.0/OpenPencil_0.18.0_x64-setup.exe",
-          "size": 19543209,
-          "sha256": "80114eebf4fbb1da1d72d1a46c630769be7d7ce760b6f59675691205494ea8f2",
-          "digestChecked": true,
-          "signer": null,
-          "unsigned": true,
-          "scan": "clean"
-        },
-        "since": "2026-12-07T17:12:03Z"
-      },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "paintfe": {
       "release": {
-        "tag": "v1.5.9",
-        "version": "1.5.9",
+        "tag": "v1.5.10",
+        "version": "1.5.10",
         "prerelease": false,
-        "published": "2026-12-04",
+        "published": "2026-12-07",
         "notes": [
-          "Dragging layers through a long stack now scrolls the Layers panel as you approach either edge. The right-click menu groups related commands, and long menus c…",
-          "On desktop, Save Layer(s) as PNG exports the clicked layer or writes a separate PNG for each selected layer. Batch exports use the layer names and add a suff…",
-          "Shortcuts using + now survive a restart. Linux also handles the shifted crop and paste shortcuts when the input library only passes through the key release.",
-          "Related to issues 266, 267 and 268."
+          "Layer moves and renames now show a readable arrow in History. The Layers right-click menu also stays steady when opened near a window edge.",
+          "Related to issues 266 and 267."
         ]
       },
       "file": {
         "name": "PaintFE.exe",
-        "url": "https://github.com/kylejckson/PaintFE/releases/download/v1.5.9/PaintFE.exe",
-        "size": 48369152,
-        "sha256": "d8af328a58b317d10ea0662898c84c1325fac1e1f97ed4aff6b6b50ac2f602a7",
+        "url": "https://github.com/kylejckson/PaintFE/releases/download/v1.5.10/PaintFE.exe",
+        "size": 48372736,
+        "sha256": "139cd8fc68f753c4a9c1d39bbd94254377eb2c9c62080aa0b30711d6f8e8a3d4",
         "digestChecked": true,
         "signer": null,
         "unsigned": true,
@@ -1215,30 +1162,7 @@
         "funding": [],
         "archived": false
       },
-      "pending": {
-        "release": {
-          "tag": "v1.5.10",
-          "version": "1.5.10",
-          "prerelease": false,
-          "published": "2026-12-07",
-          "notes": [
-            "Layer moves and renames now show a readable arrow in History. The Layers right-click menu also stays steady when opened near a window edge.",
-            "Related to issues 266 and 267."
-          ]
-        },
-        "file": {
-          "name": "PaintFE.exe",
-          "url": "https://github.com/kylejckson/PaintFE/releases/download/v1.5.10/PaintFE.exe",
-          "size": 48372736,
-          "sha256": "139cd8fc68f753c4a9c1d39bbd94254377eb2c9c62080aa0b30711d6f8e8a3d4",
-          "digestChecked": true,
-          "signer": null,
-          "unsigned": true,
-          "scan": "clean"
-        },
-        "since": "2026-12-07T17:12:03Z"
-      },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "photocraft": {
       "release": {
@@ -1268,7 +1192,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 83691,
+        "stars": 83848,
         "license": "Apache-2.0",
         "created": "2026-09-30",
         "homepage": "https://getartcraft.com/apps/photocraft",
@@ -1277,34 +1201,34 @@
       },
       "pending": {
         "release": {
-          "tag": "v0.24.3",
-          "version": "0.24.3",
+          "tag": "v0.24.4",
+          "version": "0.24.4",
           "prerelease": false,
-          "published": "2026-12-07",
+          "published": "2026-12-09",
           "notes": [
             "What's Changed",
-            "Automation: bridge tests wait for the fake server's connection reports by @dotCooCoo in",
-            "automation: workspace tests remove the temp folders they make by @dotCooCoo in",
-            "Raw: apply a DNG's LinearizationTable when the file also has an OpcodeList1 by @dotCooCoo in",
-            "DDS: scripts and the CLI refuse BC4 and BC5 saves by @dotCooCoo in",
-            "Files: JPEG 2000 counts as a format export does not write by @dotCooCoo in",
-            "Format: require full_composite in the corrupt-manifest test error by @dotCooCoo in",
-            "GPU: wait for a timed-out headless initialization thread before the renderer is dropped by @dotCooCoo in"
+            "Magic Wand: refuse a group target with Sample All Layers off (#11784) by @davidmann4 in",
+            "Magic Wand: warn \"No pixels are selected.\" when a click leaves nothing selected (#11781) by @davidmann4 in",
+            "Object Selection: clicks on uniform, group or empty targets (#12863) by @davidmann4 in",
+            "Object Selection: hover tint follows the Overlay Options' Opacity and Outline (#12860) by @davidmann4 in",
+            "Quick Selection: a stroke never selects the active layer's transparent pixels (#12918) by @davidmann4 in",
+            "Quick Selection: no ring of partly selected pixels outside a hard edge (#12920) by @davidmann4 in",
+            "Quick Selection: a click on a uniform area selects the brush plus a constant margin (#12922) by @davidmann4 in"
           ]
         },
         "file": {
-          "name": "photocraft-0.24.3-windows-x64-portable.zip",
-          "url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-windows-x64-portable.zip",
-          "size": 207621259,
-          "sha256": "4945f73245320a09cdb7edfdb39250a60acf6e9fb91dfe5668d3b9d86571f098",
+          "name": "photocraft-0.24.4-windows-x64-portable.zip",
+          "url": "https://github.com/storytold/photocraft/releases/download/v0.24.4/photocraft-0.24.4-windows-x64-portable.zip",
+          "size": 212665411,
+          "sha256": "b10ca07faff8d8440e77485ff96b8916c66fc84d09c518c491e388e57fdd6d1f",
           "digestChecked": true,
           "signer": null,
           "unsigned": false,
           "scan": "clean"
         },
-        "since": "2026-12-07T17:12:03Z"
+        "since": "2026-12-09T19:05:03Z"
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "pixelorama": {
       "release": {
@@ -1334,7 +1258,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 11336,
+        "stars": 11351,
         "license": "MIT",
         "created": "2019-08-18",
         "homepage": "https://www.pixelorama.org/",
@@ -1345,7 +1269,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "powertoys": {
       "release": {
@@ -1375,14 +1299,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 141926,
+        "stars": 142003,
         "license": "MIT",
         "created": "2019-05-01",
         "homepage": null,
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "puzzle": {
       "release": {
@@ -1405,7 +1329,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 295,
+        "stars": 296,
         "license": "GPL-3.0",
         "created": "2026-05-01",
         "homepage": "https://puzzle.fossgames.online/",
@@ -1416,7 +1340,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "rapidraw": {
       "release": {
@@ -1446,7 +1370,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 11456,
+        "stars": 11469,
         "license": "AGPL-3.0",
         "created": "2025-06-13",
         "homepage": "https://getrapidraw.com",
@@ -1455,7 +1379,36 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "pending": {
+        "release": {
+          "tag": "v1.7.3",
+          "version": "1.7.3",
+          "prerelease": false,
+          "published": "2026-12-08",
+          "notes": [
+            "Ever taken a photo that was perfect, except for a little blur because your hands moved? That's exactly what happened to me last weekend, and now RapidRAW can…",
+            "New Features",
+            "Shake Reduction",
+            "Shake Reduction sharpens photos that are blurred because the camera moved during the exposure, the typical smeared look of handheld shots at slow shutter spe…",
+            "It keeps grain and faint detail, leaves bright lights alone so they don't get dark rings, and doesn't change your colors. Like AI Denoise, it's non-destructi…",
+            "Rewritten Noise Reduction",
+            "The Luminance and Color noise reduction sliders were rewritten from scratch. RapidRAW now measures the noise of each photo, so the same value works on a clea…",
+            "Better RapidRes & Capture Sharpening"
+          ]
+        },
+        "file": {
+          "name": "01_RapidRAW_v1.7.3_windows_x64.exe",
+          "url": "https://github.com/CyberTimon/RapidRAW/releases/download/v1.7.3/01_RapidRAW_v1.7.3_windows_x64.exe",
+          "size": 50717277,
+          "sha256": "567eb7b713a0a9aa304ece25af7b47ba380e9caff7329e90c3a2bb66e17f3c36",
+          "digestChecked": true,
+          "signer": null,
+          "unsigned": true,
+          "scan": "clean"
+        },
+        "since": "2026-12-09T19:05:03Z"
+      },
+      "checked": "2026-12-09"
     },
     "readest": {
       "release": {
@@ -1485,7 +1438,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 27130,
+        "stars": 27163,
         "license": "AGPL-3.0",
         "created": "2024-10-12",
         "homepage": "https://readest.com",
@@ -1494,7 +1447,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "recordly": {
       "release": {
@@ -1524,7 +1477,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 38171,
+        "stars": 38258,
         "license": "AGPL-3.0",
         "created": "2026-03-12",
         "homepage": "https://recordly.dev",
@@ -1534,7 +1487,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "rufus": {
       "release": {
@@ -1564,14 +1517,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 38629,
+        "stars": 38638,
         "license": "GPL-3.0",
         "created": "2011-11-19",
         "homepage": "https://rufus.ie",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "screentogif": {
       "release": {
@@ -1598,7 +1551,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 28063,
+        "stars": 28067,
         "license": "MS-PL",
         "created": "2016-08-02",
         "homepage": null,
@@ -1613,7 +1566,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "seelen-ui": {
       "release": {
@@ -1643,7 +1596,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 18865,
+        "stars": 18886,
         "license": "AGPL-3.0",
         "created": "2024-02-16",
         "homepage": null,
@@ -1655,7 +1608,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "sharex": {
       "release": {
@@ -1678,7 +1631,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 41854,
+        "stars": 41992,
         "license": "GPL-3.0",
         "created": "2013-10-08",
         "homepage": "https://getsharex.com",
@@ -1687,7 +1640,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "shattered-pixel-dungeon": {
       "release": {
@@ -1717,14 +1670,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 6936,
+        "stars": 6938,
         "license": "GPL-3.0",
         "created": "2014-07-31",
         "homepage": "https://shatteredpixel.com/shatteredpd/",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "shotcut": {
       "release": {
@@ -1754,14 +1707,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 15891,
+        "stars": 15900,
         "license": "GPL-3.0",
         "created": "2012-04-23",
         "homepage": "https://www.shotcut.org",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "stellarium": {
       "release": {
@@ -1791,7 +1744,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 10230,
+        "stars": 10233,
         "license": "GPL-2.0",
         "created": "2014-04-13",
         "homepage": "https://stellarium.org",
@@ -1800,7 +1753,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "stretchly": {
       "release": {
@@ -1830,7 +1783,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 6683,
+        "stars": 6686,
         "license": "BSD-2-Clause",
         "created": "2016-07-10",
         "homepage": "https://hovancik.net/stretchly",
@@ -1841,7 +1794,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "thorium-reader": {
       "release": {
@@ -1871,14 +1824,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 2977,
+        "stars": 2979,
         "license": "BSD-3-Clause",
         "created": "2017-03-20",
         "homepage": "https://www.edrlab.org/software/thorium-reader/",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "translucenttb": {
       "release": {
@@ -1908,7 +1861,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 21121,
+        "stars": 21125,
         "license": "GPL-3.0",
         "created": "2017-01-10",
         "homepage": "https://translucenttb.github.io",
@@ -1918,7 +1871,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "twinkle-tray": {
       "release": {
@@ -1948,7 +1901,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 9516,
+        "stars": 9527,
         "license": "MIT",
         "created": "2019-08-14",
         "homepage": "https://twinkletray.com",
@@ -1960,7 +1913,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "vscodium": {
       "release": {
@@ -1990,14 +1943,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 34432,
+        "stars": 34439,
         "license": "MIT",
         "created": "2018-08-13",
         "homepage": "https://vscodium.com",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "wealthfolio": {
       "release": {
@@ -2027,7 +1980,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 9935,
+        "stars": 9946,
         "license": "AGPL-3.0",
         "created": "2024-05-27",
         "homepage": "https://wealthfolio.app",
@@ -2037,7 +1990,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "windirstat": {
       "release": {
@@ -2061,7 +2014,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 4738,
+        "stars": 4747,
         "license": "GPL-3.0",
         "created": "2016-04-04",
         "homepage": "https://windirstat.net",
@@ -2072,7 +2025,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "wsl-dashboard": {
       "release": {
@@ -2102,14 +2055,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 4244,
+        "stars": 4255,
         "license": "GPL-3.0",
         "created": "2026-01-18",
         "homepage": "https://www.wslui.com",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "yaak": {
       "release": {
@@ -2135,7 +2088,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 19613,
+        "stars": 19610,
         "license": "MIT",
         "created": "2023-02-16",
         "homepage": "https://yaak.app",
@@ -2144,7 +2097,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     },
     "zen-browser": {
       "release": {
@@ -2174,7 +2127,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 46219,
+        "stars": 46241,
         "license": "MPL-2.0",
         "created": "2024-03-28",
         "homepage": "https://zen-browser.app",
@@ -2185,7 +2138,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     }
   }
 }
