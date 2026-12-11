@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "apps": {
     "7zip": {
       "release": {
@@ -24,77 +24,51 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 4772,
+        "stars": 4782,
         "license": null,
         "created": "2022-03-05",
         "homepage": null,
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "anki": {
       "release": {
-        "tag": "26.09.5",
-        "version": "26.09.5",
+        "tag": "26.11",
+        "version": "26.11",
         "prerelease": false,
-        "published": "2026-12-02",
+        "published": "2026-12-09",
         "notes": [
           "What's Changed",
-          "This is a security release. Upgrading is strongly recommended if you use shared decks.",
-          "Shared decks had the ability to embed links with dangerous URL schemes in popups and Anki failed to show warnings when such links are clicked. (GHSA-3rcg-pf7…",
-          "Thanks to Michael Lappas (@lappas-m) for the report.",
-          "Full Changelog:"
+          "Notable Changes",
+          "Fix the \"User interface size\" preference not taking effect since 26.09.3 by @4RH1T3CT0R7 in",
+          "Fix software rendering not fully taking effect on Windows/macOS since 26.09.3 by @LouisVct in",
+          "Fix Windows Smart App Control blocking Anki on some systems by @abdnh in",
+          "Fix existing media filename with different case not used when adding duplicate files by @iamllama in",
+          "Fix image occlusion toolbar not being scrollable by @andrewwbuilds in",
+          "Fix broken audio playback on macOS 13/14 by @abdnh in and"
         ]
       },
       "file": {
-        "name": "anki-26.09.5-win-x64.msi",
-        "url": "https://github.com/ankitects/anki/releases/download/26.09.5/anki-26.09.5-win-x64.msi",
-        "size": 201641984,
-        "sha256": "488019b65c9e5c49cf7ae93364ef0add9d6caba45510fff723de68cbdccf8a3a",
+        "name": "anki-26.11-win-x64.msi",
+        "url": "https://github.com/ankitects/anki/releases/download/26.11/anki-26.11-win-x64.msi",
+        "size": 202170368,
+        "sha256": "198418d3356e232533d7bb80c3881fb1b82c20bffc1abe26afcadc17eb5f08d8",
         "digestChecked": true,
         "signer": "Anki Software LLC",
         "unsigned": false,
         "scan": "clean"
       },
       "repo": {
-        "stars": 33411,
+        "stars": 33439,
         "license": null,
         "created": "2012-12-21",
         "homepage": "https://apps.ankiweb.net",
         "funding": [],
         "archived": false
       },
-      "pending": {
-        "release": {
-          "tag": "26.11",
-          "version": "26.11",
-          "prerelease": false,
-          "published": "2026-12-09",
-          "notes": [
-            "What's Changed",
-            "Notable Changes",
-            "Fix the \"User interface size\" preference not taking effect since 26.09.3 by @4RH1T3CT0R7 in",
-            "Fix software rendering not fully taking effect on Windows/macOS since 26.09.3 by @LouisVct in",
-            "Fix Windows Smart App Control blocking Anki on some systems by @abdnh in",
-            "Fix existing media filename with different case not used when adding duplicate files by @iamllama in",
-            "Fix image occlusion toolbar not being scrollable by @andrewwbuilds in",
-            "Fix broken audio playback on macOS 13/14 by @abdnh in and"
-          ]
-        },
-        "file": {
-          "name": "anki-26.11-win-x64.msi",
-          "url": "https://github.com/ankitects/anki/releases/download/26.11/anki-26.11-win-x64.msi",
-          "size": 202170368,
-          "sha256": "198418d3356e232533d7bb80c3881fb1b82c20bffc1abe26afcadc17eb5f08d8",
-          "digestChecked": true,
-          "signer": "Anki Software LLC",
-          "unsigned": false,
-          "scan": "clean"
-        },
-        "since": "2026-12-09T19:05:03Z"
-      },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "audacity": {
       "release": {
@@ -124,14 +98,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 19305,
+        "stars": 19315,
         "license": null,
         "created": "2015-03-26",
         "homepage": "https://www.audacityteam.org/manual/getting-started/",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "clypra": {
       "release": {
@@ -154,7 +128,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 3419,
+        "stars": 3418,
         "license": "MIT",
         "created": "2026-04-26",
         "homepage": "https://clypra.abdulkabirmusa.com",
@@ -165,7 +139,29 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "pending": {
+        "release": {
+          "tag": "v1.9.3",
+          "version": "1.9.3",
+          "prerelease": false,
+          "published": "2026-12-11",
+          "notes": [
+            "Automated multi-platform release bundle — macOS (arm64, x64), Windows (x64), Linux (x64), with Linux arm64 marked experimental."
+          ]
+        },
+        "file": {
+          "name": "Clypra_1.9.3_x64-setup.exe",
+          "url": "https://github.com/AIEraDev/Clypra/releases/download/v1.9.3/Clypra_1.9.3_x64-setup.exe",
+          "size": 72790717,
+          "sha256": "56fc63d2d29a5b3dd0086bb84d922d96ac3a68fee8f1b5de0eff3526f17db570",
+          "digestChecked": true,
+          "signer": null,
+          "unsigned": true,
+          "scan": "clean"
+        },
+        "since": "2026-12-11T22:05:27Z"
+      },
+      "checked": "2026-12-11"
     },
     "dbx": {
       "release": {
@@ -195,7 +191,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 32905,
+        "stars": 33050,
         "license": "Apache-2.0",
         "created": "2026-04-29",
         "homepage": "https://dbxio.com",
@@ -235,7 +231,7 @@
         },
         "since": "2026-12-10T20:59:30Z"
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "escrcpy": {
       "release": {
@@ -265,14 +261,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 12632,
+        "stars": 12642,
         "license": "Apache-2.0",
         "created": "2023-09-15",
         "homepage": "https://viarotel.eu.org/",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "fastmd": {
       "release": {
@@ -309,7 +305,36 @@
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "pending": {
+        "release": {
+          "tag": "v1.4.3",
+          "version": "1.4.3",
+          "prerelease": false,
+          "published": "2026-12-11",
+          "notes": [
+            "FastMD 1.4.3",
+            "English · Русский",
+            "English",
+            "Pictures from the clipboard. Ctrl+V in edit mode now pastes a screenshot (PrintScreen, Win+Shift+S) or an image copied in a browser, Office or another progra…",
+            "Several pictures in a row. A picture put in right after another one, while the caret stands on that picture, used to be refused. It now goes in as a paragrap…",
+            "On the reference Windows 11 PC, the first frame took 65.5 ms for a 53 KB document and 67.8 ms for a 3.7 MB document. The empty Win32 window measured 61.6 and…",
+            "Run FastMD-Setup.exe to install or update FastMD for your Windows account. For a portable copy, extract FastMD-1.4.3-win-x64.zip and run FastMD.exe. Each dow…",
+            "Русский"
+          ]
+        },
+        "file": {
+          "name": "FastMD-Setup.exe",
+          "url": "https://github.com/beanbo/FastMD/releases/download/v1.4.3/FastMD-Setup.exe",
+          "size": 13270528,
+          "sha256": "c3ca8ebfcf0dfd81ed5c3e9dd4b362cb705f22abd64520fe8f13508f7a7658d2",
+          "digestChecked": true,
+          "signer": null,
+          "unsigned": true,
+          "scan": "clean"
+        },
+        "since": "2026-12-11T22:05:27Z"
+      },
+      "checked": "2026-12-11"
     },
     "flow-launcher": {
       "release": {
@@ -339,7 +364,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 16238,
+        "stars": 16257,
         "license": "MIT",
         "created": "2020-04-21",
         "homepage": "https://flowlauncher.com",
@@ -349,7 +374,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "geolibre": {
       "release": {
@@ -379,7 +404,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 9310,
+        "stars": 9314,
         "license": "MIT",
         "created": "2026-05-27",
         "homepage": "https://geolibre.app",
@@ -389,7 +414,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "git": {
       "release": {
@@ -419,14 +444,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 9558,
+        "stars": 9561,
         "license": null,
         "created": "2014-08-22",
         "homepage": null,
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "handy": {
       "release": {
@@ -456,7 +481,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 42091,
+        "stars": 42215,
         "license": "MIT",
         "created": "2025-02-13",
         "homepage": "https://handy.computer",
@@ -469,7 +494,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "imageglass": {
       "release": {
@@ -499,7 +524,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 15227,
+        "stars": 15239,
         "license": null,
         "created": "2012-12-30",
         "homepage": "https://imageglass.org",
@@ -511,7 +536,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "jan": {
       "release": {
@@ -541,14 +566,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 46584,
+        "stars": 46610,
         "license": null,
         "created": "2023-08-17",
         "homepage": "https://jan.ai/",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "joplin": {
       "release": {
@@ -578,7 +603,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 57542,
+        "stars": 57561,
         "license": null,
         "created": "2017-01-16",
         "homepage": "https://joplinapp.org",
@@ -589,7 +614,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "kando": {
       "release": {
@@ -619,7 +644,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 6763,
+        "stars": 6767,
         "license": null,
         "created": "2023-04-16",
         "homepage": "https://kando.menu",
@@ -629,7 +654,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "keepassxc": {
       "release": {
@@ -659,7 +684,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 30515,
+        "stars": 30529,
         "license": null,
         "created": "2016-02-28",
         "homepage": "https://keepassxc.org/",
@@ -673,7 +698,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "killerpdf": {
       "release": {
@@ -703,7 +728,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 4600,
+        "stars": 4608,
         "license": "GPL-3.0",
         "created": "2026-04-16",
         "homepage": "https://KillerPDF.net",
@@ -712,34 +737,34 @@
       },
       "pending": {
         "release": {
-          "tag": "v1.9.10",
-          "version": "1.9.10",
+          "tag": "v1.9.11",
+          "version": "1.9.11",
           "prerelease": false,
-          "published": "2026-12-09",
+          "published": "2026-12-11",
           "notes": [
-            "1.9.10 adds six languages, Arabic, Hebrew, Persian and Urdu with a right-to-left interface, plus Hindi and Indonesian, for 28 in all. It also fixes printers …",
+            "1.9.11 opens long documents faster, draws line-heavy pages such as CAD sheets nearly three times faster, keeps the language menu open after a pick, and copie…",
             "Fixed",
-            "Print jobs send each page as an opaque image instead of one with a transparency channel, which some printer apps, such as Canon's print helper on the Windows…",
-            "A page that draws a thin frame or outline with a fine repeating pattern, such as order confirmations from Amyuni PDF Converter, opens instead of failing with…",
-            "Crop, Rotate, page edits and the other changes made in place work on a file whose catalog names the same setting twice, such as /PageMode. 1.9.9 repaired a d…",
-            "Remove Content in Area fills the cleared area with the color around it, in the preview and on the page, so a page with a colored background no longer gets a …",
-            "Dragging a text box that sits over the page's own text moves the box. It used to select the text underneath and leave the box where it was unless the box was…",
-            "OCR keeps short codes in the first column of a shaded table. A struck-through row used to make it drop every code below that row. A struck-through code itsel…"
+            "The language menu shows Brazil's flag for Português (Brasil) instead of Portugal's.",
+            "A window snapped to half or a quarter of the screen keeps its 1px edge on Windows 11, and one snapped to the whole screen drops it like a maximized one.",
+            "Copying a label turned 90 degrees, such as a schematic net name whose letters are placed one by one, gives the text in reading order with its underscores ins…",
+            "Right-click menus in Arabic, Hebrew, Persian and Urdu open 5px from the pointer instead of about 40px to its left, and a menu that flips at a screen edge kee…",
+            "The print window no longer crashes when Fit to page turns a landscape page to fill portrait paper, or the reverse (#563).",
+            "Redacting a scan from a scanner that marks the end of every line in its fax-compressed image keeps the scan around the black boxes. Redaction couldn't read t…"
           ]
         },
         "file": {
           "name": "KillerPDF-Portable.exe",
-          "url": "https://github.com/SteveTheKiller/KillerPDF/releases/download/v1.9.10/KillerPDF-Portable.exe",
-          "size": 107604992,
-          "sha256": "18483e9dc74aeb68d88f5b22807b19730f58ba594d480d9841d36ea3cfc3caad",
+          "url": "https://github.com/SteveTheKiller/KillerPDF/releases/download/v1.9.11/KillerPDF-Portable.exe",
+          "size": 107682304,
+          "sha256": "a74944fe36c75f7ae85b8273ba2f7fa8d842ee2029e431c3dfd1645adebb4b8d",
           "digestChecked": true,
           "signer": "Open Source Developer Stephen Riley",
           "unsigned": false,
           "scan": "clean"
         },
-        "since": "2026-12-09T19:05:03Z"
+        "since": "2026-12-11T22:05:27Z"
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "lightbulb": {
       "release": {
@@ -769,14 +794,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 2851,
+        "stars": 2853,
         "license": "MIT",
         "created": "2017-01-12",
         "homepage": "https://github.com/Tyrrrz/LightBulb/releases",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "localsend": {
       "release": {
@@ -806,7 +831,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 103220,
+        "stars": 103367,
         "license": "Apache-2.0",
         "created": "2022-12-16",
         "homepage": "https://localsend.org",
@@ -815,7 +840,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "luanti": {
       "release": {
@@ -841,7 +866,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 13950,
+        "stars": 13954,
         "license": null,
         "created": "2011-08-07",
         "homepage": "https://www.luanti.org/",
@@ -851,73 +876,44 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "mpc-hc": {
       "release": {
-        "tag": "2.8.5",
-        "version": "2.8.5",
+        "tag": "2.8.6",
+        "version": "2.8.6",
         "prerelease": false,
-        "published": "2026-11-06",
+        "published": "2026-12-08",
         "notes": [
           "Donations are appreciated. There is now a PayPal option.",
-          "Changes from 2.8.4 to 2.8.5:",
+          "Changes from 2.8.5 to 2.8.6:",
           "Updates:",
-          "Updated LAV Filters to version 0.83-20-gd8d8a",
-          "Updated MPC Video Renderer to version 0.11.2.2638",
+          "Updated MPC Video Renderer to version 0.11.2.2667",
           "Changes/additions:",
-          "Significant performance improvements in internal subtitle renderer for rendering complex subtitles",
-          "Added an option to draw rounded corners when using an opaque box for default subtitle style"
+          "The subtitle buffering/queueing option is now also compatible with libass",
+          "Hardware decoding is now disabled by default on certain old AMD Radeon HD GPUs with specific buggy driver versions",
+          "Added support for FrankyRenderer"
         ]
       },
       "file": {
-        "name": "MPC-HC.2.8.5.x64.zip",
-        "url": "https://github.com/clsid2/mpc-hc/releases/download/2.8.5/MPC-HC.2.8.5.x64.zip",
-        "size": 28574866,
-        "sha256": "164372dc972c3980ba4bbe89df68e2afa517dca6f3a7613b21039db0ffc98db6",
+        "name": "MPC-HC.2.8.6.x64.zip",
+        "url": "https://github.com/clsid2/mpc-hc/releases/download/2.8.6/MPC-HC.2.8.6.x64.zip",
+        "size": 28646323,
+        "sha256": "8a1e8d6904e47f6b4bc4b4e11f6abe031cf930298c6818f43b829435cd880fec",
         "digestChecked": true,
         "signer": null,
         "unsigned": false,
         "scan": "clean"
       },
       "repo": {
-        "stars": 16375,
+        "stars": 16384,
         "license": "GPL-3.0",
         "created": "2017-05-17",
         "homepage": null,
         "funding": [],
         "archived": false
       },
-      "pending": {
-        "release": {
-          "tag": "2.8.6",
-          "version": "2.8.6",
-          "prerelease": false,
-          "published": "2026-12-08",
-          "notes": [
-            "Donations are appreciated. There is now a PayPal option.",
-            "Changes from 2.8.5 to 2.8.6:",
-            "Updates:",
-            "Updated MPC Video Renderer to version 0.11.2.2667",
-            "Changes/additions:",
-            "The subtitle buffering/queueing option is now also compatible with libass",
-            "Hardware decoding is now disabled by default on certain old AMD Radeon HD GPUs with specific buggy driver versions",
-            "Added support for FrankyRenderer"
-          ]
-        },
-        "file": {
-          "name": "MPC-HC.2.8.6.x64.zip",
-          "url": "https://github.com/clsid2/mpc-hc/releases/download/2.8.6/MPC-HC.2.8.6.x64.zip",
-          "size": 28646323,
-          "sha256": "8a1e8d6904e47f6b4bc4b4e11f6abe031cf930298c6818f43b829435cd880fec",
-          "digestChecked": true,
-          "signer": null,
-          "unsigned": false,
-          "scan": "clean"
-        },
-        "since": "2026-12-09T19:05:03Z"
-      },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "notepadplusplus": {
       "release": {
@@ -947,14 +943,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 30112,
+        "stars": 30127,
         "license": null,
         "created": "2015-03-28",
         "homepage": "https://notepad-plus-plus.org/",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "obs-studio": {
       "release": {
@@ -984,7 +980,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 80754,
+        "stars": 80793,
         "license": "GPL-2.0",
         "created": "2013-10-01",
         "homepage": "https://obsproject.com",
@@ -994,7 +990,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "obsidian": {
       "release": {
@@ -1015,14 +1011,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 24096,
+        "stars": 24123,
         "license": null,
         "created": "2020-05-08",
         "homepage": "https://obsidian.md",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "onlyoffice": {
       "release": {
@@ -1045,14 +1041,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 5907,
+        "stars": 5914,
         "license": "AGPL-3.0",
         "created": "2016-10-03",
         "homepage": "https://www.onlyoffice.com",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "openlogi": {
       "release": {
@@ -1082,7 +1078,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 26809,
+        "stars": 26850,
         "license": "Apache-2.0",
         "created": "2026-05-24",
         "homepage": "https://openlogi.org",
@@ -1092,7 +1088,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "openpencil": {
       "release": {
@@ -1122,7 +1118,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 10606,
+        "stars": 10634,
         "license": "MIT",
         "created": "2026-02-27",
         "homepage": "https://openpencil.dev",
@@ -1131,7 +1127,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "paintfe": {
       "release": {
@@ -1155,14 +1151,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 427,
+        "stars": 428,
         "license": "MIT",
         "created": "2026-02-23",
         "homepage": "https://www.paintfe.com",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "photocraft": {
       "release": {
@@ -1192,7 +1188,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 83999,
+        "stars": 84163,
         "license": "Apache-2.0",
         "created": "2026-09-30",
         "homepage": "https://getartcraft.com/apps/photocraft",
@@ -1201,34 +1197,34 @@
       },
       "pending": {
         "release": {
-          "tag": "v0.24.5",
-          "version": "0.24.5",
+          "tag": "v0.24.6",
+          "version": "0.24.6",
           "prerelease": false,
           "published": "2026-12-10",
           "notes": [
             "What's Changed",
-            "Layers: mask overlay colour per document, kept in PSD (#20334, #20336) by @davidmann4 in",
-            "Layers panel: group and multi-selection row menus (#17355, #17356, #17357) by @davidmann4 in",
-            "Layers panel: thumbnail sizes, Layer Bounds box and artboard child thumbnails (#20343, #20344, #20362) by @davidmann4 in",
-            "Layers panel: Copy and Paste Shape Attributes in a shape layer's row menu (#18487) by @davidmann4 in",
-            "Layers panel: eye menu Hide/Show entries, colour squares in the colour menus (#18489, #17359) by @davidmann4 in",
-            "Layers panel: effects menu entries and the fx badge menu (#18488) by @davidmann4 in",
-            "Layers panel: empty eye box for hidden layers, filled lock for Lock All (#20350, #20351) by @davidmann4 in"
+            "Integration batch integration-photocraft-20261210-35 by @autocraft-bot[bot] in",
+            "Skip off-canvas taps in the feather oracle by @yoriswind in",
+            "Integration batch integration-photocraft-20261210-40 by @autocraft-bot[bot] in",
+            "Sample Shape Burst gradients only where the stroke paints by @yoriswind in",
+            "Run the Compose scratch retry test in its own process by @yoriswind in",
+            "Run the Automation scratch save test in its own process by @yoriswind in",
+            "Avoid backdrop copies for opaque clipping bases by @yoriswind in"
           ]
         },
         "file": {
-          "name": "photocraft-0.24.5-windows-x64-portable.zip",
-          "url": "https://github.com/storytold/photocraft/releases/download/v0.24.5/photocraft-0.24.5-windows-x64-portable.zip",
-          "size": 216398671,
-          "sha256": "91c88553dc360916a10bb02d0851c8a8761b8498e43813146485bfe165309d0a",
+          "name": "photocraft-0.24.6-windows-x64-portable.zip",
+          "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-windows-x64-portable.zip",
+          "size": 216408913,
+          "sha256": "1ea07afe59fc0e750f3d6bc529fce1834fe36f7985e214e160e84cbe6300b5eb",
           "digestChecked": true,
           "signer": null,
           "unsigned": false,
           "scan": "clean"
         },
-        "since": "2026-12-10T20:59:30Z"
+        "since": "2026-12-11T22:05:27Z"
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "pixelorama": {
       "release": {
@@ -1258,7 +1254,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 11357,
+        "stars": 11371,
         "license": "MIT",
         "created": "2019-08-18",
         "homepage": "https://www.pixelorama.org/",
@@ -1269,7 +1265,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "powertoys": {
       "release": {
@@ -1299,14 +1295,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 142058,
+        "stars": 142110,
         "license": "MIT",
         "created": "2019-05-01",
         "homepage": null,
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "puzzle": {
       "release": {
@@ -1340,37 +1336,37 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "rapidraw": {
       "release": {
-        "tag": "v1.7.2",
-        "version": "1.7.2",
+        "tag": "v1.7.3",
+        "version": "1.7.3",
         "prerelease": false,
-        "published": "2026-11-30",
+        "published": "2026-12-08",
         "notes": [
-          "This is a big one: RapidRAW can now edit video. Put your clips and photos into a project, cut them on a timeline and grade them with the same sliders, masks …",
+          "Ever taken a photo that was perfect, except for a little blur because your hands moved? That's exactly what happened to me last weekend, and now RapidRAW can…",
           "New Features",
-          "Video Editing",
-          "Create a project from your clips and photos, cut them on a timeline, and grade every clip with the same Adjustments, Masks and Presets you use for your photo…",
-          "Your Photo Tools on Video: Presets, LUTs and masks work on clips, and so do Relight, Lens Blur and Fog, which read the depth of every frame.",
-          "Tracking & Stabilization: Masks, clone and heal spots, titles and images follow objects and surfaces through the shot, and the stabilizer smooths out shaky f…",
-          "Smooth Motion: Speed ramps and exports up to 120 fps with optical flow frames in between, plus shutter motion blur for footage shot without an ND filter.",
-          "Log & HDR: 12 camera log formats, with Sony and DJI footage detected automatically, and export in SDR, HLG or HDR10."
+          "Shake Reduction",
+          "Shake Reduction sharpens photos that are blurred because the camera moved during the exposure, the typical smeared look of handheld shots at slow shutter spe…",
+          "It keeps grain and faint detail, leaves bright lights alone so they don't get dark rings, and doesn't change your colors. Like AI Denoise, it's non-destructi…",
+          "Rewritten Noise Reduction",
+          "The Luminance and Color noise reduction sliders were rewritten from scratch. RapidRAW now measures the noise of each photo, so the same value works on a clea…",
+          "Better RapidRes & Capture Sharpening"
         ]
       },
       "file": {
-        "name": "01_RapidRAW_v1.7.2_windows_x64.exe",
-        "url": "https://github.com/CyberTimon/RapidRAW/releases/download/v1.7.2/01_RapidRAW_v1.7.2_windows_x64.exe",
-        "size": 51690066,
-        "sha256": "6c1b0fd46ab6e079a70427fe87ec63a57b508bc0280623311683a3ebc338fb78",
+        "name": "01_RapidRAW_v1.7.3_windows_x64.exe",
+        "url": "https://github.com/CyberTimon/RapidRAW/releases/download/v1.7.3/01_RapidRAW_v1.7.3_windows_x64.exe",
+        "size": 50717277,
+        "sha256": "567eb7b713a0a9aa304ece25af7b47ba380e9caff7329e90c3a2bb66e17f3c36",
         "digestChecked": true,
         "signer": null,
         "unsigned": true,
         "scan": "clean"
       },
       "repo": {
-        "stars": 11477,
+        "stars": 11484,
         "license": "AGPL-3.0",
         "created": "2025-06-13",
         "homepage": "https://getrapidraw.com",
@@ -1379,36 +1375,7 @@
         ],
         "archived": false
       },
-      "pending": {
-        "release": {
-          "tag": "v1.7.3",
-          "version": "1.7.3",
-          "prerelease": false,
-          "published": "2026-12-08",
-          "notes": [
-            "Ever taken a photo that was perfect, except for a little blur because your hands moved? That's exactly what happened to me last weekend, and now RapidRAW can…",
-            "New Features",
-            "Shake Reduction",
-            "Shake Reduction sharpens photos that are blurred because the camera moved during the exposure, the typical smeared look of handheld shots at slow shutter spe…",
-            "It keeps grain and faint detail, leaves bright lights alone so they don't get dark rings, and doesn't change your colors. Like AI Denoise, it's non-destructi…",
-            "Rewritten Noise Reduction",
-            "The Luminance and Color noise reduction sliders were rewritten from scratch. RapidRAW now measures the noise of each photo, so the same value works on a clea…",
-            "Better RapidRes & Capture Sharpening"
-          ]
-        },
-        "file": {
-          "name": "01_RapidRAW_v1.7.3_windows_x64.exe",
-          "url": "https://github.com/CyberTimon/RapidRAW/releases/download/v1.7.3/01_RapidRAW_v1.7.3_windows_x64.exe",
-          "size": 50717277,
-          "sha256": "567eb7b713a0a9aa304ece25af7b47ba380e9caff7329e90c3a2bb66e17f3c36",
-          "digestChecked": true,
-          "signer": null,
-          "unsigned": true,
-          "scan": "clean"
-        },
-        "since": "2026-12-09T19:05:03Z"
-      },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "readest": {
       "release": {
@@ -1438,7 +1405,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 27207,
+        "stars": 27239,
         "license": "AGPL-3.0",
         "created": "2024-10-12",
         "homepage": "https://readest.com",
@@ -1447,7 +1414,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "recordly": {
       "release": {
@@ -1477,7 +1444,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 38298,
+        "stars": 38340,
         "license": "AGPL-3.0",
         "created": "2026-03-12",
         "homepage": "https://recordly.dev",
@@ -1487,7 +1454,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "rufus": {
       "release": {
@@ -1517,14 +1484,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 38650,
+        "stars": 38653,
         "license": "GPL-3.0",
         "created": "2011-11-19",
         "homepage": "https://rufus.ie",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "screentogif": {
       "release": {
@@ -1551,7 +1518,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 28068,
+        "stars": 28070,
         "license": "MS-PL",
         "created": "2016-08-02",
         "homepage": null,
@@ -1566,7 +1533,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "seelen-ui": {
       "release": {
@@ -1596,7 +1563,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 18900,
+        "stars": 18919,
         "license": "AGPL-3.0",
         "created": "2024-02-16",
         "homepage": null,
@@ -1608,7 +1575,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "sharex": {
       "release": {
@@ -1631,7 +1598,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 42059,
+        "stars": 42112,
         "license": "GPL-3.0",
         "created": "2013-10-08",
         "homepage": "https://getsharex.com",
@@ -1640,7 +1607,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "shattered-pixel-dungeon": {
       "release": {
@@ -1670,14 +1637,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 6943,
+        "stars": 6951,
         "license": "GPL-3.0",
         "created": "2014-07-31",
         "homepage": "https://shatteredpixel.com/shatteredpd/",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "shotcut": {
       "release": {
@@ -1707,14 +1674,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 15912,
+        "stars": 15918,
         "license": "GPL-3.0",
         "created": "2012-04-23",
         "homepage": "https://www.shotcut.org",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "stellarium": {
       "release": {
@@ -1753,7 +1720,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "stretchly": {
       "release": {
@@ -1783,7 +1750,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 6689,
+        "stars": 6691,
         "license": "BSD-2-Clause",
         "created": "2016-07-10",
         "homepage": "https://hovancik.net/stretchly",
@@ -1794,7 +1761,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "thorium-reader": {
       "release": {
@@ -1831,7 +1798,7 @@
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "translucenttb": {
       "release": {
@@ -1861,7 +1828,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 21138,
+        "stars": 21152,
         "license": "GPL-3.0",
         "created": "2017-01-10",
         "homepage": "https://translucenttb.github.io",
@@ -1871,7 +1838,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "twinkle-tray": {
       "release": {
@@ -1901,7 +1868,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 9542,
+        "stars": 9551,
         "license": "MIT",
         "created": "2019-08-14",
         "homepage": "https://twinkletray.com",
@@ -1913,7 +1880,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "vscodium": {
       "release": {
@@ -1943,14 +1910,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 34454,
+        "stars": 34463,
         "license": "MIT",
         "created": "2018-08-13",
         "homepage": "https://vscodium.com",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "wealthfolio": {
       "release": {
@@ -1980,7 +1947,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 9955,
+        "stars": 9960,
         "license": "AGPL-3.0",
         "created": "2024-05-27",
         "homepage": "https://wealthfolio.app",
@@ -1990,7 +1957,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "windirstat": {
       "release": {
@@ -2014,7 +1981,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 4762,
+        "stars": 4770,
         "license": "GPL-3.0",
         "created": "2016-04-04",
         "homepage": "https://windirstat.net",
@@ -2025,7 +1992,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "wsl-dashboard": {
       "release": {
@@ -2055,14 +2022,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 4258,
+        "stars": 4260,
         "license": "GPL-3.0",
         "created": "2026-01-18",
         "homepage": "https://www.wslui.com",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "yaak": {
       "release": {
@@ -2088,7 +2055,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 19619,
+        "stars": 19626,
         "license": "MIT",
         "created": "2023-02-16",
         "homepage": "https://yaak.app",
@@ -2097,7 +2064,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     "zen-browser": {
       "release": {
@@ -2127,7 +2094,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 46253,
+        "stars": 46293,
         "license": "MPL-2.0",
         "created": "2024-03-28",
         "homepage": "https://zen-browser.app",
@@ -2167,7 +2134,7 @@
         },
         "since": "2026-12-10T20:59:30Z"
       },
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     }
   }
 }
