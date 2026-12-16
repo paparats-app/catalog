@@ -24,7 +24,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 4824,
+        "stars": 4831,
         "license": null,
         "created": "2022-03-05",
         "homepage": null,
@@ -61,7 +61,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 33533,
+        "stars": 33548,
         "license": null,
         "created": "2012-12-21",
         "homepage": "https://apps.ankiweb.net",
@@ -98,7 +98,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 19348,
+        "stars": 19351,
         "license": null,
         "created": "2015-03-26",
         "homepage": "https://www.audacityteam.org/manual/getting-started/",
@@ -169,7 +169,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 33391,
+        "stars": 33550,
         "license": "Apache-2.0",
         "created": "2026-04-29",
         "homepage": "https://dbxio.com",
@@ -182,32 +182,32 @@
       },
       "pending": {
         "release": {
-          "tag": "v0.6.81",
-          "version": "0.6.81",
+          "tag": "v0.6.82",
+          "version": "0.6.82",
           "prerelease": false,
-          "published": "2026-12-14",
+          "published": "2026-12-15",
           "notes": [
+            "🗳️ 帮 DBX 和 Motty 点个 Star、投一票",
+            "两个项目都入围了 AtomGit 2026 G-Star 年度评选，12.31 截止。",
+            "最想请大家帮的是点个 Star：Star 数直接决定「G-Star 年度评选」，各点一个就行：",
+            "DBX：",
+            "Motty：",
+            "另一个奖「装修艺术家」靠人气投票，每天可以投一次，登录后搜 dbx 和 motty 各投一票：",
             "赞助信息",
-            "APINebula 是银河录像局旗下的企业级 AI 聚合平台，一个接口接入 Claude、GPT、Gemini 等主流模型，价格低至 0.6 折起；专属链接注册并在充值时填写优惠码「DBX」可享九折",
-            "新功能",
-            "SQL 格式化新增 DataGrip 风格布局，可在设置的排版风格中选择使用 (contributed by @zenisann) (PR #14995)",
-            "DDL 标签页新增格式化与原始切换，并在设置中新增 DDL 默认显示方式配置 (contributed by @Evvvvvvvan) (PR #16961)",
-            "SQL 格式化新增主子句独立换行排版风格，SELECT、FROM、JOIN、WHERE 等主要子句各占一行 (contributed by @Evvvvvvvan) (PR #16957)",
-            "编辑器新增补全片段按单行插入设置，与出厂模板一致的片段可合并为单行插入 (contributed by @zipg) (PR #17028)",
-            "连接导入支持 SQLark 导出的 XML 连接文件，兼容嵌套分组与历史版本格式 (contributed by @Acd-kk) (PR #16603)"
+            "星图 AstraFlow 是 UCloud 优刻得旗下的大模型平台，支持 200+ 主流大模型一键调用；新客注册享云服务 0.9 折起。活动详情入口：UCloud 优刻得"
           ]
         },
         "file": {
-          "name": "DBX_0.6.81_x64-setup.exe",
-          "url": "https://github.com/t8y2/dbx/releases/download/v0.6.81/DBX_0.6.81_x64-setup.exe",
-          "size": 39778424,
-          "sha256": "ecc0d0dd361f796c8ed93d2fa54e5204d616d2651537b73a1c91dd4594c347a4",
+          "name": "DBX_0.6.82_x64-setup.exe",
+          "url": "https://github.com/t8y2/dbx/releases/download/v0.6.82/DBX_0.6.82_x64-setup.exe",
+          "size": 39918640,
+          "sha256": "d91849775b4b27c7540c5529ff1e47f0f8ce4bb732deae67710e93a613118cbd",
           "digestChecked": true,
           "signer": "武汉市洪山区宇界网络工作室（个体工商户）",
           "unsigned": false,
           "scan": "clean"
         },
-        "since": "2026-12-14T22:52:38Z"
+        "since": "2026-12-16T16:05:09Z"
       },
       "checked": "2026-12-16"
     },
@@ -239,7 +239,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 12679,
+        "stars": 12692,
         "license": "Apache-2.0",
         "created": "2023-09-15",
         "homepage": "https://viarotel.eu.org/",
@@ -313,7 +313,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 16318,
+        "stars": 16324,
         "license": "MIT",
         "created": "2020-04-21",
         "homepage": "https://flowlauncher.com",
@@ -353,7 +353,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 9346,
+        "stars": 9352,
         "license": "MIT",
         "created": "2026-05-27",
         "homepage": "https://geolibre.app",
@@ -422,7 +422,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 9564,
+        "stars": 9566,
         "license": null,
         "created": "2014-08-22",
         "homepage": null,
@@ -459,7 +459,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 42745,
+        "stars": 42826,
         "license": "MIT",
         "created": "2025-02-13",
         "homepage": "https://handy.computer",
@@ -502,7 +502,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 15295,
+        "stars": 15305,
         "license": null,
         "created": "2012-12-30",
         "homepage": "https://imageglass.org",
@@ -544,7 +544,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 46679,
+        "stars": 46688,
         "license": null,
         "created": "2023-08-17",
         "homepage": "https://jan.ai/",
@@ -581,7 +581,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 57631,
+        "stars": 57643,
         "license": null,
         "created": "2017-01-16",
         "homepage": "https://joplinapp.org",
@@ -622,7 +622,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 6783,
+        "stars": 6786,
         "license": null,
         "created": "2023-04-16",
         "homepage": "https://kando.menu",
@@ -662,7 +662,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 30628,
+        "stars": 30648,
         "license": null,
         "created": "2016-02-28",
         "homepage": "https://keepassxc.org/",
@@ -706,7 +706,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 4635,
+        "stars": 4641,
         "license": "GPL-3.0",
         "created": "2026-04-16",
         "homepage": "https://KillerPDF.net",
@@ -780,7 +780,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 104147,
+        "stars": 104295,
         "license": "Apache-2.0",
         "created": "2022-12-16",
         "homepage": "https://localsend.org",
@@ -815,7 +815,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 13985,
+        "stars": 13987,
         "license": null,
         "created": "2011-08-07",
         "homepage": "https://www.luanti.org/",
@@ -855,7 +855,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 16414,
+        "stars": 16419,
         "license": "GPL-3.0",
         "created": "2017-05-17",
         "homepage": null,
@@ -892,7 +892,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 30164,
+        "stars": 30166,
         "license": null,
         "created": "2015-03-28",
         "homepage": "https://notepad-plus-plus.org/",
@@ -929,7 +929,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 81018,
+        "stars": 81054,
         "license": "GPL-2.0",
         "created": "2013-10-01",
         "homepage": "https://obsproject.com",
@@ -960,7 +960,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 24207,
+        "stars": 24234,
         "license": null,
         "created": "2020-05-08",
         "homepage": "https://obsidian.md",
@@ -990,7 +990,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 5943,
+        "stars": 5946,
         "license": "AGPL-3.0",
         "created": "2016-10-03",
         "homepage": "https://www.onlyoffice.com",
@@ -1027,7 +1027,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 27084,
+        "stars": 27125,
         "license": "Apache-2.0",
         "created": "2026-05-24",
         "homepage": "https://openlogi.org",
@@ -1067,7 +1067,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 10746,
+        "stars": 10765,
         "license": "MIT",
         "created": "2026-02-27",
         "homepage": "https://openpencil.dev",
@@ -1166,7 +1166,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 84673,
+        "stars": 84757,
         "license": "Apache-2.0",
         "created": "2026-09-30",
         "homepage": "https://getartcraft.com/apps/photocraft",
@@ -1203,7 +1203,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 11433,
+        "stars": 11439,
         "license": "MIT",
         "created": "2019-08-18",
         "homepage": "https://www.pixelorama.org/",
@@ -1244,7 +1244,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 142348,
+        "stars": 142411,
         "license": "MIT",
         "created": "2019-05-01",
         "homepage": null,
@@ -1315,7 +1315,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 11537,
+        "stars": 11547,
         "license": "AGPL-3.0",
         "created": "2025-06-13",
         "homepage": "https://getrapidraw.com",
@@ -1354,7 +1354,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 27376,
+        "stars": 27398,
         "license": "AGPL-3.0",
         "created": "2024-10-12",
         "homepage": "https://readest.com",
@@ -1393,7 +1393,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 38456,
+        "stars": 38480,
         "license": "AGPL-3.0",
         "created": "2026-03-12",
         "homepage": "https://recordly.dev",
@@ -1433,7 +1433,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 38705,
+        "stars": 38715,
         "license": "GPL-3.0",
         "created": "2011-11-19",
         "homepage": "https://rufus.ie",
@@ -1467,7 +1467,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 28087,
+        "stars": 28093,
         "license": "MS-PL",
         "created": "2016-08-02",
         "homepage": null,
@@ -1512,7 +1512,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 18990,
+        "stars": 19001,
         "license": "AGPL-3.0",
         "created": "2024-02-16",
         "homepage": null,
@@ -1576,7 +1576,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 42288,
+        "stars": 42319,
         "license": "GPL-3.0",
         "created": "2013-10-08",
         "homepage": "https://getsharex.com",
@@ -1615,7 +1615,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 6973,
+        "stars": 6974,
         "license": "GPL-3.0",
         "created": "2014-07-31",
         "homepage": "https://shatteredpixel.com/shatteredpd/",
@@ -1652,7 +1652,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 15956,
+        "stars": 15959,
         "license": "GPL-3.0",
         "created": "2012-04-23",
         "homepage": "https://www.shotcut.org",
@@ -1689,7 +1689,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 10251,
+        "stars": 10252,
         "license": "GPL-2.0",
         "created": "2014-04-13",
         "homepage": "https://stellarium.org",
@@ -1728,7 +1728,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 6698,
+        "stars": 6699,
         "license": "BSD-2-Clause",
         "created": "2016-07-10",
         "homepage": "https://hovancik.net/stretchly",
@@ -1769,7 +1769,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 2989,
+        "stars": 2991,
         "license": "BSD-3-Clause",
         "created": "2017-03-20",
         "homepage": "https://www.edrlab.org/software/thorium-reader/",
@@ -1806,7 +1806,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 21201,
+        "stars": 21208,
         "license": "GPL-3.0",
         "created": "2017-01-10",
         "homepage": "https://translucenttb.github.io",
@@ -1846,7 +1846,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 9604,
+        "stars": 9610,
         "license": "MIT",
         "created": "2019-08-14",
         "homepage": "https://twinkletray.com",
@@ -1888,7 +1888,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 34527,
+        "stars": 34532,
         "license": "MIT",
         "created": "2018-08-13",
         "homepage": "https://vscodium.com",
@@ -1925,7 +1925,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 9993,
+        "stars": 10000,
         "license": "AGPL-3.0",
         "created": "2024-05-27",
         "homepage": "https://wealthfolio.app",
@@ -1959,7 +1959,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 4801,
+        "stars": 4803,
         "license": "GPL-3.0",
         "created": "2016-04-04",
         "homepage": "https://windirstat.net",
@@ -2000,7 +2000,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 4275,
+        "stars": 4281,
         "license": "GPL-3.0",
         "created": "2026-01-18",
         "homepage": "https://www.wslui.com",
@@ -2033,7 +2033,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 19640,
+        "stars": 19643,
         "license": "MIT",
         "created": "2023-02-16",
         "homepage": "https://yaak.app",
@@ -2072,7 +2072,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 46357,
+        "stars": 46384,
         "license": "MPL-2.0",
         "created": "2024-03-28",
         "homepage": "https://zen-browser.app",
