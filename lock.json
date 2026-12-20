@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "apps": {
     "7zip": {
       "release": {
@@ -24,14 +24,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 4845,
+        "stars": 4851,
         "license": null,
         "created": "2022-03-05",
         "homepage": null,
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "anki": {
       "release": {
@@ -61,14 +61,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 33589,
+        "stars": 33608,
         "license": null,
         "created": "2012-12-21",
         "homepage": "https://apps.ankiweb.net",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "audacity": {
       "release": {
@@ -98,14 +98,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 19377,
+        "stars": 19391,
         "license": null,
         "created": "2015-03-26",
         "homepage": "https://www.audacityteam.org/manual/getting-started/",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "clypra": {
       "release": {
@@ -128,7 +128,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 3419,
+        "stars": 3420,
         "license": "MIT",
         "created": "2026-04-26",
         "homepage": "https://clypra.abdulkabirmusa.com",
@@ -139,37 +139,37 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "dbx": {
       "release": {
-        "tag": "v0.6.78",
-        "version": "0.6.78",
+        "tag": "v0.6.83",
+        "version": "0.6.83",
         "prerelease": false,
-        "published": "2026-12-06",
+        "published": "2026-12-16",
         "notes": [
-          "新功能",
-          "新增 Valkey 数据库支持 (contributed by @dal1wg) (PR #15964)",
-          "Oracle 新增 Data Pump（.dmp）文件的导出与导入 (contributed by @sberry007) (PR #15010)",
-          "SQL Server 支持 Windows 桌面端当前账户验证（NTLM） (contributed by @Ezreal-byte) (PR #12809)",
-          "界面新增法语支持，全部 15,401 条文案完成翻译 (contributed by @anismagdouli19) (PR #16094)",
-          "GaussDB 支持通过 pg_partition 浏览分区表",
-          "GaussDB 支持通过 pg_job 浏览定时作业",
-          "OceanBase 支持从包成员列表直接执行存储过程 (contributed by @zipg) (PR #16106)"
+          "🗳️ 帮 DBX、Motty 和 Viva 点个 Star、投一票",
+          "三个项目都入围了 AtomGit 2026 G-Star 年度评选，12.31 截止。",
+          "最想请大家帮的是点个 Star：Star 数直接决定「G-Star 年度评选」，各点一个就行：",
+          "DBX：",
+          "Motty：",
+          "Viva：",
+          "另一个奖「装修艺术家」靠人气投票，每天可以投一次，登录后搜 t8y2 即可同时看到三个项目，各投一票：",
+          "赞助信息"
         ]
       },
       "file": {
-        "name": "DBX_0.6.78_x64-setup.exe",
-        "url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_x64-setup.exe",
-        "size": 36222592,
-        "sha256": "6c57b3455de133c9d1c53e96277bec347f70d990058329c0ee1a6efc547a0fe9",
+        "name": "DBX_0.6.83_x64-setup.exe",
+        "url": "https://github.com/t8y2/dbx/releases/download/v0.6.83/DBX_0.6.83_x64-setup.exe",
+        "size": 39912512,
+        "sha256": "32687c5d992c98bcc19b445aed5703f0661c463dbcb46fe00814ccdea0c9c365",
         "digestChecked": true,
         "signer": "武汉市洪山区宇界网络工作室（个体工商户）",
         "unsigned": false,
         "scan": "clean"
       },
       "repo": {
-        "stars": 33951,
+        "stars": 34014,
         "license": "Apache-2.0",
         "created": "2026-04-29",
         "homepage": "https://dbxio.com",
@@ -180,36 +180,24 @@
         ],
         "archived": false
       },
-      "pending": {
-        "release": {
-          "tag": "v0.6.83",
-          "version": "0.6.83",
-          "prerelease": false,
-          "published": "2026-12-16",
+      "checked": "2026-12-20",
+      "history": [
+        {
+          "version": "0.6.78",
+          "date": "2026-12-06",
+          "sizeMb": 34.5,
           "notes": [
-            "🗳️ 帮 DBX、Motty 和 Viva 点个 Star、投一票",
-            "三个项目都入围了 AtomGit 2026 G-Star 年度评选，12.31 截止。",
-            "最想请大家帮的是点个 Star：Star 数直接决定「G-Star 年度评选」，各点一个就行：",
-            "DBX：",
-            "Motty：",
-            "Viva：",
-            "另一个奖「装修艺术家」靠人气投票，每天可以投一次，登录后搜 t8y2 即可同时看到三个项目，各投一票：",
-            "赞助信息"
+            "新功能",
+            "新增 Valkey 数据库支持 (contributed by @dal1wg) (PR #15964)",
+            "Oracle 新增 Data Pump（.dmp）文件的导出与导入 (contributed by @sberry007) (PR #15010)",
+            "SQL Server 支持 Windows 桌面端当前账户验证（NTLM） (contributed by @Ezreal-byte) (PR #12809)",
+            "界面新增法语支持，全部 15,401 条文案完成翻译 (contributed by @anismagdouli19) (PR #16094)",
+            "GaussDB 支持通过 pg_partition 浏览分区表",
+            "GaussDB 支持通过 pg_job 浏览定时作业",
+            "OceanBase 支持从包成员列表直接执行存储过程 (contributed by @zipg) (PR #16106)"
           ]
-        },
-        "file": {
-          "name": "DBX_0.6.83_x64-setup.exe",
-          "url": "https://github.com/t8y2/dbx/releases/download/v0.6.83/DBX_0.6.83_x64-setup.exe",
-          "size": 39912512,
-          "sha256": "32687c5d992c98bcc19b445aed5703f0661c463dbcb46fe00814ccdea0c9c365",
-          "digestChecked": true,
-          "signer": "武汉市洪山区宇界网络工作室（个体工商户）",
-          "unsigned": false,
-          "scan": "clean"
-        },
-        "since": "2026-12-17T11:46:09Z"
-      },
-      "checked": "2026-12-19"
+        }
+      ]
     },
     "escrcpy": {
       "release": {
@@ -239,14 +227,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 12726,
+        "stars": 12733,
         "license": "Apache-2.0",
         "created": "2023-09-15",
         "homepage": "https://viarotel.eu.org/",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "fastmd": {
       "release": {
@@ -283,7 +271,36 @@
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "pending": {
+        "release": {
+          "tag": "v1.5.0",
+          "version": "1.5.0",
+          "prerelease": false,
+          "published": "2026-12-19",
+          "notes": [
+            "FastMD 1.5.0",
+            "English · Русский",
+            "English",
+            "Windows x64. FastMD can paint the first page as soon as the window is visible, while Windows finishes activating it. The editor still uses the system input m…",
+            "On the reference PC, median time to the first page fell from 93.6 to 77.9 ms for the 53 KiB file and from 91.9 to 78.3 ms for the 3.7 MB file. Both versions …",
+            "For local UTF-8 documents of at least 1 MiB, FastMD looks for a suitable heading in the first 128 KiB. When it finds one, you can read and scroll the opening…",
+            "Search updates when the rest of the text arrives. Editing, source view and task changes require a complete document. Switching files cancels the previous req…",
+            "Ctrl+F now filters possible matches faster on x64. Zooming gives visible pictures priority. The updater verifies SHA-256, checks the bytes written to disk an…"
+          ]
+        },
+        "file": {
+          "name": "FastMD-Setup.exe",
+          "url": "https://github.com/beanbo/FastMD/releases/download/v1.5.0/FastMD-Setup.exe",
+          "size": 13316096,
+          "sha256": "0736a7eed56dea8bac037d574d8dd8126b8b525b6208580f90a8f877d075244b",
+          "digestChecked": true,
+          "signer": null,
+          "unsigned": true,
+          "scan": "clean"
+        },
+        "since": "2026-12-20T10:56:25Z"
+      },
+      "checked": "2026-12-20"
     },
     "flow-launcher": {
       "release": {
@@ -313,7 +330,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 16362,
+        "stars": 16372,
         "license": "MIT",
         "created": "2020-04-21",
         "homepage": "https://flowlauncher.com",
@@ -323,7 +340,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "geolibre": {
       "release": {
@@ -353,7 +370,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 9368,
+        "stars": 9373,
         "license": "MIT",
         "created": "2026-05-27",
         "homepage": "https://geolibre.app",
@@ -363,7 +380,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "git": {
       "release": {
@@ -393,14 +410,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 9572,
+        "stars": 9573,
         "license": null,
         "created": "2014-08-22",
         "homepage": null,
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "handy": {
       "release": {
@@ -430,7 +447,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 43145,
+        "stars": 43272,
         "license": "MIT",
         "created": "2025-02-13",
         "homepage": "https://handy.computer",
@@ -443,7 +460,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "imageglass": {
       "release": {
@@ -473,7 +490,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 15334,
+        "stars": 15355,
         "license": null,
         "created": "2012-12-30",
         "homepage": "https://imageglass.org",
@@ -514,7 +531,7 @@
         },
         "since": "2026-12-19T10:51:57Z"
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "jan": {
       "release": {
@@ -544,14 +561,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 46746,
+        "stars": 46763,
         "license": null,
         "created": "2023-08-17",
         "homepage": "https://jan.ai/",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "joplin": {
       "release": {
@@ -581,7 +598,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 57702,
+        "stars": 57719,
         "license": null,
         "created": "2017-01-16",
         "homepage": "https://joplinapp.org",
@@ -592,7 +609,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "kando": {
       "release": {
@@ -622,7 +639,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 6812,
+        "stars": 6818,
         "license": null,
         "created": "2023-04-16",
         "homepage": "https://kando.menu",
@@ -632,7 +649,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "keepassxc": {
       "release": {
@@ -662,7 +679,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 30717,
+        "stars": 30741,
         "license": null,
         "created": "2016-02-28",
         "homepage": "https://keepassxc.org/",
@@ -676,7 +693,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "killerpdf": {
       "release": {
@@ -706,14 +723,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 4665,
+        "stars": 4667,
         "license": "GPL-3.0",
         "created": "2026-04-16",
         "homepage": "https://KillerPDF.net",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "lightbulb": {
       "release": {
@@ -750,7 +767,7 @@
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "localsend": {
       "release": {
@@ -780,7 +797,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 104826,
+        "stars": 105025,
         "license": "Apache-2.0",
         "created": "2022-12-16",
         "homepage": "https://localsend.org",
@@ -789,7 +806,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "luanti": {
       "release": {
@@ -815,7 +832,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 14003,
+        "stars": 14007,
         "license": null,
         "created": "2011-08-07",
         "homepage": "https://www.luanti.org/",
@@ -825,7 +842,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "mpc-hc": {
       "release": {
@@ -855,7 +872,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 16446,
+        "stars": 16458,
         "license": "GPL-3.0",
         "created": "2017-05-17",
         "homepage": null,
@@ -891,7 +908,7 @@
         },
         "since": "2026-12-18T11:27:27Z"
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "notepadplusplus": {
       "release": {
@@ -921,14 +938,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 30193,
+        "stars": 30210,
         "license": null,
         "created": "2015-03-28",
         "homepage": "https://notepad-plus-plus.org/",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "obs-studio": {
       "release": {
@@ -958,7 +975,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 81217,
+        "stars": 81308,
         "license": "GPL-2.0",
         "created": "2013-10-01",
         "homepage": "https://obsproject.com",
@@ -968,7 +985,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "obsidian": {
       "release": {
@@ -989,14 +1006,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 24303,
+        "stars": 24327,
         "license": null,
         "created": "2020-05-08",
         "homepage": "https://obsidian.md",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "onlyoffice": {
       "release": {
@@ -1019,14 +1036,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 5966,
+        "stars": 5972,
         "license": "AGPL-3.0",
         "created": "2016-10-03",
         "homepage": "https://www.onlyoffice.com",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "openlogi": {
       "release": {
@@ -1056,7 +1073,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 27243,
+        "stars": 27288,
         "license": "Apache-2.0",
         "created": "2026-05-24",
         "homepage": "https://openlogi.org",
@@ -1066,7 +1083,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "openpencil": {
       "release": {
@@ -1096,7 +1113,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 10878,
+        "stars": 10907,
         "license": "MIT",
         "created": "2026-02-27",
         "homepage": "https://openpencil.dev",
@@ -1105,7 +1122,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "paintfe": {
       "release": {
@@ -1142,7 +1159,7 @@
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "photocraft": {
       "release": {
@@ -1172,14 +1189,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 85136,
+        "stars": 85252,
         "license": "Apache-2.0",
         "created": "2026-09-30",
         "homepage": "https://getartcraft.com/apps/photocraft",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "pixelorama": {
       "release": {
@@ -1209,7 +1226,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 11480,
+        "stars": 11492,
         "license": "MIT",
         "created": "2019-08-18",
         "homepage": "https://www.pixelorama.org/",
@@ -1220,7 +1237,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "powertoys": {
       "release": {
@@ -1250,14 +1267,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 142541,
+        "stars": 142587,
         "license": "MIT",
         "created": "2019-05-01",
         "homepage": null,
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "puzzle": {
       "release": {
@@ -1291,7 +1308,33 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "pending": {
+        "release": {
+          "tag": "V2.0.10",
+          "version": "2.0.10",
+          "prerelease": false,
+          "published": "2026-12-20",
+          "notes": [
+            "What's Changed",
+            "Add three-state cell marking to Hitori by @Dashetty in",
+            "New Contributors",
+            "@Dashetty made their first contribution in",
+            "Full Changelog:"
+          ]
+        },
+        "file": {
+          "name": "puzzle-games-windows-portable.zip",
+          "url": "https://github.com/sidhant947/Puzzle/releases/download/V2.0.10/puzzle-games-windows-portable.zip",
+          "size": 35904854,
+          "sha256": "61097433bd9c92e18e757886e65a16762cec89be1808391c68255f51bfabed99",
+          "digestChecked": true,
+          "signer": null,
+          "unsigned": false,
+          "scan": "clean"
+        },
+        "since": "2026-12-20T10:56:25Z"
+      },
+      "checked": "2026-12-20"
     },
     "rapidraw": {
       "release": {
@@ -1321,7 +1364,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 11570,
+        "stars": 11589,
         "license": "AGPL-3.0",
         "created": "2025-06-13",
         "homepage": "https://getrapidraw.com",
@@ -1359,7 +1402,7 @@
         },
         "since": "2026-12-18T11:27:27Z"
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "readest": {
       "release": {
@@ -1389,7 +1432,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 27478,
+        "stars": 27524,
         "license": "AGPL-3.0",
         "created": "2024-10-12",
         "homepage": "https://readest.com",
@@ -1398,7 +1441,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "recordly": {
       "release": {
@@ -1428,7 +1471,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 38584,
+        "stars": 38621,
         "license": "AGPL-3.0",
         "created": "2026-03-12",
         "homepage": "https://recordly.dev",
@@ -1438,7 +1481,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "rufus": {
       "release": {
@@ -1468,14 +1511,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 38741,
+        "stars": 38757,
         "license": "GPL-3.0",
         "created": "2011-11-19",
         "homepage": "https://rufus.ie",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "screentogif": {
       "release": {
@@ -1502,7 +1545,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 28099,
+        "stars": 28100,
         "license": "MS-PL",
         "created": "2016-08-02",
         "homepage": null,
@@ -1517,7 +1560,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "seelen-ui": {
       "release": {
@@ -1547,14 +1590,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 19037,
+        "stars": 19057,
         "license": "AGPL-3.0",
         "created": "2024-02-16",
         "homepage": null,
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "sharex": {
       "release": {
@@ -1577,7 +1620,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 42415,
+        "stars": 42451,
         "license": "GPL-3.0",
         "created": "2013-10-08",
         "homepage": "https://getsharex.com",
@@ -1586,14 +1629,14 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "shattered-pixel-dungeon": {
       "release": {
-        "tag": "v4.0.3",
-        "version": "4.0.3",
+        "tag": "v4.0.4",
+        "version": "4.0.4",
         "prerelease": false,
-        "published": "2026-11-25",
+        "published": "2026-12-17",
         "notes": [
           "v4.0 is arguably Shattered's biggest update yet! There's a massive new quest, a bunch of new in-game art, 6 new enchantments, and plenty smaller changes and …",
           "Blog posts related to this update:",
@@ -1606,29 +1649,29 @@
         ]
       },
       "file": {
-        "name": "ShatteredPD-v4.0.3-Windows.zip",
-        "url": "https://github.com/00-Evan/shattered-pixel-dungeon/releases/download/v4.0.3/ShatteredPD-v4.0.3-Windows.zip",
-        "size": 108757157,
-        "sha256": "5b58dc8ffb58130ba462090252a9dc547c4c0c4b0e693451c0896935b284f006",
+        "name": "ShatteredPD-v4.0.4-Windows.zip",
+        "url": "https://github.com/00-Evan/shattered-pixel-dungeon/releases/download/v4.0.4/ShatteredPD-v4.0.4-Windows.zip",
+        "size": 108805052,
+        "sha256": "54758084b696d9e0c4f2d34c3561566edf6a79aa7c4746bab59a31214aaebd54",
         "digestChecked": true,
         "signer": null,
         "unsigned": false,
         "scan": "clean"
       },
       "repo": {
-        "stars": 6985,
+        "stars": 6989,
         "license": "GPL-3.0",
         "created": "2014-07-31",
         "homepage": "https://shatteredpixel.com/shatteredpd/",
         "funding": [],
         "archived": false
       },
-      "pending": {
-        "release": {
-          "tag": "v4.0.4",
-          "version": "4.0.4",
-          "prerelease": false,
-          "published": "2026-12-17",
+      "checked": "2026-12-20",
+      "history": [
+        {
+          "version": "4.0.3",
+          "date": "2026-11-25",
+          "sizeMb": 103.7,
           "notes": [
             "v4.0 is arguably Shattered's biggest update yet! There's a massive new quest, a bunch of new in-game art, 6 new enchantments, and plenty smaller changes and …",
             "Blog posts related to this update:",
@@ -1639,20 +1682,8 @@
             "Coming Soon to Shattered: New Enchants and Pixel Art!",
             "Coming Soon to Shattered: A New City Quest!"
           ]
-        },
-        "file": {
-          "name": "ShatteredPD-v4.0.4-Windows.zip",
-          "url": "https://github.com/00-Evan/shattered-pixel-dungeon/releases/download/v4.0.4/ShatteredPD-v4.0.4-Windows.zip",
-          "size": 108805052,
-          "sha256": "54758084b696d9e0c4f2d34c3561566edf6a79aa7c4746bab59a31214aaebd54",
-          "digestChecked": true,
-          "signer": null,
-          "unsigned": false,
-          "scan": "clean"
-        },
-        "since": "2026-12-17T11:46:09Z"
-      },
-      "checked": "2026-12-19"
+        }
+      ]
     },
     "shotcut": {
       "release": {
@@ -1682,14 +1713,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 15983,
+        "stars": 15999,
         "license": "GPL-3.0",
         "created": "2012-04-23",
         "homepage": "https://www.shotcut.org",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "stellarium": {
       "release": {
@@ -1719,7 +1750,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 10261,
+        "stars": 10263,
         "license": "GPL-2.0",
         "created": "2014-04-13",
         "homepage": "https://stellarium.org",
@@ -1728,7 +1759,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "stretchly": {
       "release": {
@@ -1758,7 +1789,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 6701,
+        "stars": 6704,
         "license": "BSD-2-Clause",
         "created": "2016-07-10",
         "homepage": "https://hovancik.net/stretchly",
@@ -1769,7 +1800,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "thorium-reader": {
       "release": {
@@ -1799,14 +1830,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 2994,
+        "stars": 2993,
         "license": "BSD-3-Clause",
         "created": "2017-03-20",
         "homepage": "https://www.edrlab.org/software/thorium-reader/",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "translucenttb": {
       "release": {
@@ -1836,7 +1867,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 21228,
+        "stars": 21239,
         "license": "GPL-3.0",
         "created": "2017-01-10",
         "homepage": "https://translucenttb.github.io",
@@ -1846,7 +1877,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "twinkle-tray": {
       "release": {
@@ -1876,7 +1907,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 9624,
+        "stars": 9631,
         "license": "MIT",
         "created": "2019-08-14",
         "homepage": "https://twinkletray.com",
@@ -1888,7 +1919,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "vscodium": {
       "release": {
@@ -1918,14 +1949,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 34556,
+        "stars": 34563,
         "license": "MIT",
         "created": "2018-08-13",
         "homepage": "https://vscodium.com",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "wealthfolio": {
       "release": {
@@ -1955,7 +1986,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 10016,
+        "stars": 10030,
         "license": "AGPL-3.0",
         "created": "2024-05-27",
         "homepage": "https://wealthfolio.app",
@@ -1994,7 +2025,7 @@
         },
         "since": "2026-12-19T10:51:57Z"
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "windirstat": {
       "release": {
@@ -2018,7 +2049,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 4826,
+        "stars": 4832,
         "license": "GPL-3.0",
         "created": "2016-04-04",
         "homepage": "https://windirstat.net",
@@ -2029,7 +2060,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "wsl-dashboard": {
       "release": {
@@ -2059,14 +2090,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 4285,
+        "stars": 4286,
         "license": "GPL-3.0",
         "created": "2026-01-18",
         "homepage": "https://www.wslui.com",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "yaak": {
       "release": {
@@ -2092,7 +2123,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 19656,
+        "stars": 19660,
         "license": "MIT",
         "created": "2023-02-16",
         "homepage": "https://yaak.app",
@@ -2101,7 +2132,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "zen-browser": {
       "release": {
@@ -2131,7 +2162,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 46430,
+        "stars": 46450,
         "license": "MPL-2.0",
         "created": "2024-03-28",
         "homepage": "https://zen-browser.app",
@@ -2144,34 +2175,34 @@
       },
       "pending": {
         "release": {
-          "tag": "1.27b",
-          "version": "1.27b",
+          "tag": "1.27.1b",
+          "version": "1.27.1b",
           "prerelease": false,
-          "published": "2026-12-18",
+          "published": "2026-12-19",
           "notes": [
             "Zen Stable Release",
-            "Security",
             "New Features",
-            "Updated to Firefox 162.0.1",
-            "Introducing Integrations! Hover a pinned tab or an Essential to see what's new on it without switching tabs: upcoming events on Google Calendar, unread mail …",
-            "Introducing site search! Type the name or address of a site like YouTube, GitHub, Reddit or Wikipedia in the address bar and press Tab to search it directly.…",
-            "Split views can now be added to Essentials! Add them from the tab context menu or by dragging them into Essentials, and they show up as a single tile with th…",
-            "Added \"Pin to Folder\" actions to the command bar. Press Ctrl+L (Cmd+L on macOS), type \"pin\" and part of a folder's name to move the current tab straight into…"
+            "Restoring a backup now keeps your mods, Boosts, Live Folders and other Zen settings.",
+            "Fixes",
+            "Fixed several theme issues introduced in 1.27b. (#17409)",
+            "Fixed Little Zen not closing when opening a shared item. (#17421)",
+            "Zen no longer preloads a new tab page in the background when it isn't needed, saving memory. (#17394)",
+            "More bug fixes and improvements."
           ]
         },
         "file": {
           "name": "zen.installer.exe",
-          "url": "https://github.com/zen-browser/desktop/releases/download/1.27b/zen.installer.exe",
-          "size": 113814416,
-          "sha256": "bc05cf0804a07588e155ebe148a7b7382b1b458aab5466c7ff6e88efcf4815e4",
+          "url": "https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen.installer.exe",
+          "size": 120950368,
+          "sha256": "fd6c2a5143868c7600bd6903f1d08c79932c03cb0fad624472586c1d7f0db37e",
           "digestChecked": true,
           "signer": "Open Source Developer Oscar Gonzalez Moreno",
           "unsigned": false,
           "scan": "clean"
         },
-        "since": "2026-12-19T10:51:57Z"
+        "since": "2026-12-20T10:56:25Z"
       },
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     }
   }
 }
