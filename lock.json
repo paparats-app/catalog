@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "apps": {
     "7zip": {
       "release": {
@@ -24,14 +24,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 4900,
+        "stars": 4908,
         "license": null,
         "created": "2022-03-05",
         "homepage": null,
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-26"
+      "checked": "2026-12-27"
     },
     "anki": {
       "release": {
@@ -61,14 +61,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 33739,
+        "stars": 33755,
         "license": null,
         "created": "2012-12-21",
         "homepage": "https://apps.ankiweb.net",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-26"
+      "checked": "2026-12-27"
     },
     "audacity": {
       "release": {
@@ -98,14 +98,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 19466,
+        "stars": 19481,
         "license": null,
         "created": "2015-03-26",
         "homepage": "https://www.audacityteam.org/manual/getting-started/",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-26"
+      "checked": "2026-12-27"
     },
     "clypra": {
       "release": {
@@ -139,7 +139,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "history": [
         {
           "version": "1.9.3",
@@ -179,7 +179,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 34648,
+        "stars": 34679,
         "license": "Apache-2.0",
         "created": "2026-04-29",
         "homepage": "https://dbxio.com",
@@ -219,7 +219,7 @@
         },
         "since": "2026-12-25T12:22:31Z"
       },
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "history": [
         {
           "version": "0.6.78",
@@ -266,14 +266,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 12800,
+        "stars": 12804,
         "license": "Apache-2.0",
         "created": "2023-09-15",
         "homepage": "https://viarotel.eu.org/",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-26"
+      "checked": "2026-12-27"
     },
     "fastmd": {
       "release": {
@@ -310,7 +310,7 @@
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "history": [
         {
           "version": "1.4.3",
@@ -357,7 +357,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 16450,
+        "stars": 16460,
         "license": "MIT",
         "created": "2020-04-21",
         "homepage": "https://flowlauncher.com",
@@ -367,7 +367,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-26"
+      "checked": "2026-12-27"
     },
     "geolibre": {
       "release": {
@@ -397,7 +397,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 9453,
+        "stars": 9460,
         "license": "MIT",
         "created": "2026-05-27",
         "homepage": "https://geolibre.app",
@@ -407,7 +407,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "history": [
         {
           "version": "3.14.0",
@@ -454,14 +454,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 9597,
+        "stars": 9600,
         "license": null,
         "created": "2014-08-22",
         "homepage": null,
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-26"
+      "checked": "2026-12-27"
     },
     "handy": {
       "release": {
@@ -491,7 +491,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 43921,
+        "stars": 44027,
         "license": "MIT",
         "created": "2025-02-13",
         "homepage": "https://handy.computer",
@@ -504,7 +504,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-26"
+      "checked": "2026-12-27"
     },
     "imageglass": {
       "release": {
@@ -534,7 +534,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 15460,
+        "stars": 15484,
         "license": null,
         "created": "2012-12-30",
         "homepage": "https://imageglass.org",
@@ -546,7 +546,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "history": [
         {
           "version": "10.0.6.906",
@@ -593,14 +593,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 46901,
+        "stars": 46919,
         "license": null,
         "created": "2023-08-17",
         "homepage": "https://jan.ai/",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-26"
+      "checked": "2026-12-27"
     },
     "joplin": {
       "release": {
@@ -625,7 +625,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 57822,
+        "stars": 57844,
         "license": null,
         "created": "2017-01-16",
         "homepage": "https://joplinapp.org",
@@ -636,7 +636,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "history": [
         {
           "version": "3.7.24",
@@ -683,7 +683,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 6886,
+        "stars": 6893,
         "license": null,
         "created": "2023-04-16",
         "homepage": "https://kando.menu",
@@ -693,7 +693,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-26"
+      "checked": "2026-12-27"
     },
     "keepassxc": {
       "release": {
@@ -723,7 +723,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 30870,
+        "stars": 30895,
         "license": null,
         "created": "2016-02-28",
         "homepage": "https://keepassxc.org/",
@@ -737,7 +737,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-26"
+      "checked": "2026-12-27"
     },
     "killerpdf": {
       "release": {
@@ -767,14 +767,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 4713,
+        "stars": 4711,
         "license": "GPL-3.0",
         "created": "2026-04-16",
         "homepage": "https://KillerPDF.net",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "history": [
         {
           "version": "1.9.11",
@@ -828,7 +828,7 @@
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-26"
+      "checked": "2026-12-27"
     },
     "localsend": {
       "release": {
@@ -858,7 +858,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 106410,
+        "stars": 106645,
         "license": "Apache-2.0",
         "created": "2022-12-16",
         "homepage": "https://localsend.org",
@@ -867,7 +867,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-26"
+      "checked": "2026-12-27"
     },
     "luanti": {
       "release": {
@@ -893,7 +893,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 14024,
+        "stars": 14028,
         "license": null,
         "created": "2011-08-07",
         "homepage": "https://www.luanti.org/",
@@ -903,7 +903,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-26"
+      "checked": "2026-12-27"
     },
     "mpc-hc": {
       "release": {
@@ -933,14 +933,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 16502,
+        "stars": 16513,
         "license": "GPL-3.0",
         "created": "2017-05-17",
         "homepage": null,
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "history": [
         {
           "version": "2.8.6",
@@ -987,14 +987,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 30264,
+        "stars": 30272,
         "license": null,
         "created": "2015-03-28",
         "homepage": "https://notepad-plus-plus.org/",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-26"
+      "checked": "2026-12-27"
     },
     "obs-studio": {
       "release": {
@@ -1024,7 +1024,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 81730,
+        "stars": 81811,
         "license": "GPL-2.0",
         "created": "2013-10-01",
         "homepage": "https://obsproject.com",
@@ -1034,7 +1034,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-26"
+      "checked": "2026-12-27"
     },
     "obsidian": {
       "release": {
@@ -1055,14 +1055,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 24348,
+        "stars": 24368,
         "license": null,
         "created": "2020-05-08",
         "homepage": "https://obsidian.md",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "history": [
         {
           "version": "1.15.1",
@@ -1093,14 +1093,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 6049,
+        "stars": 6062,
         "license": "AGPL-3.0",
         "created": "2016-10-03",
         "homepage": "https://www.onlyoffice.com",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-26"
+      "checked": "2026-12-27"
     },
     "openlogi": {
       "release": {
@@ -1130,7 +1130,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 27704,
+        "stars": 27761,
         "license": "Apache-2.0",
         "created": "2026-05-24",
         "homepage": "https://openlogi.org",
@@ -1140,37 +1140,37 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-26"
+      "checked": "2026-12-27"
     },
     "openpencil": {
       "release": {
-        "tag": "v0.18.0",
-        "version": "0.18.0",
+        "tag": "v0.19.0",
+        "version": "0.19.0",
         "prerelease": false,
-        "published": "2026-12-06",
+        "published": "2026-12-24",
         "notes": [
-          "OpenPencil 0.18 opens, edits, presents, and saves Figma Slides decks, with a presenter's window, controls that stay live on a slide, and PDF, PowerPoint, and…",
+          "OpenPencil 0.19 brings Lottie animations in as editable layers with keyframes on the timeline, and exports any frame and its timeline back as Lottie or dotLo…",
           "Breaking changes",
-          "@open-pencil/scene-graph names a color profile ColorProfile, replacing DocumentColorSpace and the Vue SDK's PresentationColorSpace, and converts colors with …",
-          "The Vue SDK reads messages with useMessages(namespace) and locale state with useLocale(), both from @open-pencil/vue/i18n; useI18n(), the use*Messages() comp…",
-          "@open-pencil/cloud/contract no longer exports the room protocol: import COLLAB_ACTIONS, MAX_COLLAB_MESSAGE_BYTES, RELAY_SERVER_PEER, encodeSyncReply, and dec…",
-          "@open-pencil/cloud/server replaces shouldPreventIndexing and withIndexingPolicy with preventIndexing(policy), a Hono middleware.",
-          "@open-pencil/cloud/server serves the Cloud API from an oRPC contract: mount createCloudAPIRouter and createPublicCloudAPIRouter for the API, which no longer …",
-          "@open-pencil/cloud/contract describes the services and billing APIs as servicesContract and billingContract in place of CloudServicesAPI, CloudServicesSchema…"
+          "resizedChildRect moves from @open-pencil/scene-graph/resize to @open-pencil/scene-graph/constraints, beside resizedInPlace (#2835).",
+          "DownloadedFontCache, FontManager.setDownloadedFontCache, and FontManager.loadCachedFont are removed from @open-pencil/core, and font resolution no longer has…",
+          "A library is the file that publishes it: publishing keeps the version in the file and saves it, and files that use the library save where it is (a library fi…",
+          "openpencil libraries publish publishes a .fig file into the file itself and no longer takes --root, --previous, or --write, and openpencil libraries list tak…",
+          "Layers inside instances are named after the component layers they copy, in Figma's I; form, so they keep the same IDs each time a .fig file opens, and a vari…",
+          "STYLE_LINK_FIELDS moves from @open-pencil/scene-graph/shared-styles to @open-pencil/scene-graph/fields (#2568)."
         ]
       },
       "file": {
-        "name": "OpenPencil_0.18.0_x64-setup.exe",
-        "url": "https://github.com/open-pencil/open-pencil/releases/download/v0.18.0/OpenPencil_0.18.0_x64-setup.exe",
-        "size": 19543209,
-        "sha256": "80114eebf4fbb1da1d72d1a46c630769be7d7ce760b6f59675691205494ea8f2",
+        "name": "OpenPencil_0.19.0_x64-setup.exe",
+        "url": "https://github.com/open-pencil/open-pencil/releases/download/v0.19.0/OpenPencil_0.19.0_x64-setup.exe",
+        "size": 19929832,
+        "sha256": "50431a405ec97d2825c8cd9d9f16eb4b731fbe52bdc7f233bcae259b6111d642",
         "digestChecked": true,
         "signer": null,
         "unsigned": true,
         "scan": "clean"
       },
       "repo": {
-        "stars": 11103,
+        "stars": 11279,
         "license": "MIT",
         "created": "2026-02-27",
         "homepage": "https://openpencil.dev",
@@ -1179,36 +1179,24 @@
         ],
         "archived": false
       },
-      "pending": {
-        "release": {
-          "tag": "v0.19.0",
-          "version": "0.19.0",
-          "prerelease": false,
-          "published": "2026-12-24",
+      "checked": "2026-12-27",
+      "history": [
+        {
+          "version": "0.18.0",
+          "date": "2026-12-06",
+          "sizeMb": 18.6,
           "notes": [
-            "OpenPencil 0.19 brings Lottie animations in as editable layers with keyframes on the timeline, and exports any frame and its timeline back as Lottie or dotLo…",
+            "OpenPencil 0.18 opens, edits, presents, and saves Figma Slides decks, with a presenter's window, controls that stay live on a slide, and PDF, PowerPoint, and…",
             "Breaking changes",
-            "resizedChildRect moves from @open-pencil/scene-graph/resize to @open-pencil/scene-graph/constraints, beside resizedInPlace (#2835).",
-            "DownloadedFontCache, FontManager.setDownloadedFontCache, and FontManager.loadCachedFont are removed from @open-pencil/core, and font resolution no longer has…",
-            "A library is the file that publishes it: publishing keeps the version in the file and saves it, and files that use the library save where it is (a library fi…",
-            "openpencil libraries publish publishes a .fig file into the file itself and no longer takes --root, --previous, or --write, and openpencil libraries list tak…",
-            "Layers inside instances are named after the component layers they copy, in Figma's I; form, so they keep the same IDs each time a .fig file opens, and a vari…",
-            "STYLE_LINK_FIELDS moves from @open-pencil/scene-graph/shared-styles to @open-pencil/scene-graph/fields (#2568)."
+            "@open-pencil/scene-graph names a color profile ColorProfile, replacing DocumentColorSpace and the Vue SDK's PresentationColorSpace, and converts colors with …",
+            "The Vue SDK reads messages with useMessages(namespace) and locale state with useLocale(), both from @open-pencil/vue/i18n; useI18n(), the use*Messages() comp…",
+            "@open-pencil/cloud/contract no longer exports the room protocol: import COLLAB_ACTIONS, MAX_COLLAB_MESSAGE_BYTES, RELAY_SERVER_PEER, encodeSyncReply, and dec…",
+            "@open-pencil/cloud/server replaces shouldPreventIndexing and withIndexingPolicy with preventIndexing(policy), a Hono middleware.",
+            "@open-pencil/cloud/server serves the Cloud API from an oRPC contract: mount createCloudAPIRouter and createPublicCloudAPIRouter for the API, which no longer …",
+            "@open-pencil/cloud/contract describes the services and billing APIs as servicesContract and billingContract in place of CloudServicesAPI, CloudServicesSchema…"
           ]
-        },
-        "file": {
-          "name": "OpenPencil_0.19.0_x64-setup.exe",
-          "url": "https://github.com/open-pencil/open-pencil/releases/download/v0.19.0/OpenPencil_0.19.0_x64-setup.exe",
-          "size": 19929832,
-          "sha256": "50431a405ec97d2825c8cd9d9f16eb4b731fbe52bdc7f233bcae259b6111d642",
-          "digestChecked": true,
-          "signer": null,
-          "unsigned": true,
-          "scan": "clean"
-        },
-        "since": "2026-12-24T12:36:03Z"
-      },
-      "checked": "2026-12-26"
+        }
+      ]
     },
     "paintfe": {
       "release": {
@@ -1238,14 +1226,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 433,
+        "stars": 434,
         "license": "MIT",
         "created": "2026-02-23",
         "homepage": "https://www.paintfe.com",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-26"
+      "checked": "2026-12-27"
     },
     "photocraft": {
       "release": {
@@ -1275,14 +1263,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 86058,
+        "stars": 86239,
         "license": "Apache-2.0",
         "created": "2026-09-30",
         "homepage": "https://getartcraft.com/apps/photocraft",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-26"
+      "checked": "2026-12-27"
     },
     "pixelorama": {
       "release": {
@@ -1312,7 +1300,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 11583,
+        "stars": 11600,
         "license": "MIT",
         "created": "2019-08-18",
         "homepage": "https://www.pixelorama.org/",
@@ -1323,7 +1311,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "history": [
         {
           "version": "1.2.4",
@@ -1370,14 +1358,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 143023,
+        "stars": 143078,
         "license": "MIT",
         "created": "2019-05-01",
         "homepage": null,
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "history": [
         {
           "version": "0.102.3290",
@@ -1421,7 +1409,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 306,
+        "stars": 307,
         "license": "GPL-3.0",
         "created": "2026-05-01",
         "homepage": "https://puzzle.fossgames.online/",
@@ -1432,7 +1420,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "history": [
         {
           "version": "2.0.9",
@@ -1472,7 +1460,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 11709,
+        "stars": 11726,
         "license": "AGPL-3.0",
         "created": "2025-06-13",
         "homepage": "https://getrapidraw.com",
@@ -1481,7 +1469,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "history": [
         {
           "version": "1.7.3",
@@ -1528,7 +1516,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 27776,
+        "stars": 27817,
         "license": "AGPL-3.0",
         "created": "2024-10-12",
         "homepage": "https://readest.com",
@@ -1537,7 +1525,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-26"
+      "checked": "2026-12-27"
     },
     "recordly": {
       "release": {
@@ -1567,7 +1555,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 38904,
+        "stars": 38928,
         "license": "AGPL-3.0",
         "created": "2026-03-12",
         "homepage": "https://recordly.dev",
@@ -1577,7 +1565,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-26"
+      "checked": "2026-12-27"
     },
     "rufus": {
       "release": {
@@ -1607,14 +1595,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 38828,
+        "stars": 38838,
         "license": "GPL-3.0",
         "created": "2011-11-19",
         "homepage": "https://rufus.ie",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-26"
+      "checked": "2026-12-27"
     },
     "screentogif": {
       "release": {
@@ -1641,7 +1629,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 28122,
+        "stars": 28131,
         "license": "MS-PL",
         "created": "2016-08-02",
         "homepage": null,
@@ -1656,73 +1644,61 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-26"
+      "checked": "2026-12-27"
     },
     "seelen-ui": {
       "release": {
-        "tag": "v2.8.13",
-        "version": "2.8.13",
+        "tag": "v2.9.0",
+        "version": "2.9.0",
         "prerelease": false,
-        "published": "2026-12-14",
+        "published": "2026-12-23",
         "notes": [
           "features",
-          "dock: Ctrl+Click on an item with several windows cycles through them, like the native taskbar. A plain click also",
-          "cycles them when the window preview is disabled (#1757).",
-          "widgets: new dismiss_widget command to hide a popup widget and cancel its pending triggers.",
-          "system tray: icons blinking to request attention (e.g. unread messages) now blink on the toolbar and the tray popup",
-          "instead of being ignored (#2045).",
-          "flyouts: the volume flyout is now also shown when the default output device is muted or unmuted.",
-          "toolbar/dock: new \"Show when the start menu or desktop is focused\" option for the On Overlap hide mode (enabled by"
+          "seasonal events: Seelen UI now ships bundled seasonal events (starting with Christmas) that, on their date,",
+          "automatically apply a festive theme and wallpaper as the only enabled ones, restoring your previous theme and",
+          "wallpapers when the event ends. Toggled by the new \"Seasonal events\" option in Extras (enabled by default); the theme",
+          "and wallpaper selectors are locked while an event is running. Developers can preview events without changing the",
+          "machine date via slu event set / slu event clear / slu event list.",
+          "wallpaper: new default wallpaper (Seelen UI 2027), a fluid gradient that derives entirely from the user's Windows",
+          "accent color and goes a step darker in dark mode."
         ]
       },
       "file": {
-        "name": "Seelen.UI_2.8.13.0_x64.Msix",
-        "url": "https://github.com/eythaann/Seelen-UI/releases/download/v2.8.13/Seelen.UI_2.8.13.0_x64.Msix",
-        "size": 41081612,
-        "sha256": "571c282f619b00946f1d24dd3013e14ee72f936ab66ccfc9146c0cc3910b9f38",
+        "name": "Seelen.UI_2.9.0.0_x64.Msix",
+        "url": "https://github.com/eythaann/Seelen-UI/releases/download/v2.9.0/Seelen.UI_2.9.0.0_x64.Msix",
+        "size": 41290350,
+        "sha256": "409a0578041c418cd14a27fe012da504b16c34a98f0ecaad22b908de83183bf9",
         "digestChecked": true,
         "signer": null,
         "unsigned": false,
         "scan": "clean"
       },
       "repo": {
-        "stars": 19218,
+        "stars": 19234,
         "license": "AGPL-3.0",
         "created": "2024-02-16",
         "homepage": null,
         "funding": [],
         "archived": false
       },
-      "pending": {
-        "release": {
-          "tag": "v2.9.0",
-          "version": "2.9.0",
-          "prerelease": false,
-          "published": "2026-12-23",
+      "checked": "2026-12-27",
+      "history": [
+        {
+          "version": "2.8.13",
+          "date": "2026-12-14",
+          "sizeMb": 39.2,
           "notes": [
             "features",
-            "seasonal events: Seelen UI now ships bundled seasonal events (starting with Christmas) that, on their date,",
-            "automatically apply a festive theme and wallpaper as the only enabled ones, restoring your previous theme and",
-            "wallpapers when the event ends. Toggled by the new \"Seasonal events\" option in Extras (enabled by default); the theme",
-            "and wallpaper selectors are locked while an event is running. Developers can preview events without changing the",
-            "machine date via slu event set / slu event clear / slu event list.",
-            "wallpaper: new default wallpaper (Seelen UI 2027), a fluid gradient that derives entirely from the user's Windows",
-            "accent color and goes a step darker in dark mode."
+            "dock: Ctrl+Click on an item with several windows cycles through them, like the native taskbar. A plain click also",
+            "cycles them when the window preview is disabled (#1757).",
+            "widgets: new dismiss_widget command to hide a popup widget and cancel its pending triggers.",
+            "system tray: icons blinking to request attention (e.g. unread messages) now blink on the toolbar and the tray popup",
+            "instead of being ignored (#2045).",
+            "flyouts: the volume flyout is now also shown when the default output device is muted or unmuted.",
+            "toolbar/dock: new \"Show when the start menu or desktop is focused\" option for the On Overlap hide mode (enabled by"
           ]
-        },
-        "file": {
-          "name": "Seelen.UI_2.9.0.0_x64.Msix",
-          "url": "https://github.com/eythaann/Seelen-UI/releases/download/v2.9.0/Seelen.UI_2.9.0.0_x64.Msix",
-          "size": 41290350,
-          "sha256": "409a0578041c418cd14a27fe012da504b16c34a98f0ecaad22b908de83183bf9",
-          "digestChecked": true,
-          "signer": null,
-          "unsigned": false,
-          "scan": "clean"
-        },
-        "since": "2026-12-24T12:36:03Z"
-      },
-      "checked": "2026-12-26"
+        }
+      ]
     },
     "sharex": {
       "release": {
@@ -1745,7 +1721,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 42691,
+        "stars": 42735,
         "license": "GPL-3.0",
         "created": "2013-10-08",
         "homepage": "https://getsharex.com",
@@ -1754,7 +1730,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-26"
+      "checked": "2026-12-27"
     },
     "shattered-pixel-dungeon": {
       "release": {
@@ -1784,14 +1760,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 7011,
+        "stars": 7019,
         "license": "GPL-3.0",
         "created": "2014-07-31",
         "homepage": "https://shatteredpixel.com/shatteredpd/",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "history": [
         {
           "version": "4.0.3",
@@ -1838,14 +1814,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 16057,
+        "stars": 16065,
         "license": "GPL-3.0",
         "created": "2012-04-23",
         "homepage": "https://www.shotcut.org",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-26"
+      "checked": "2026-12-27"
     },
     "stellarium": {
       "release": {
@@ -1875,7 +1851,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 10275,
+        "stars": 10280,
         "license": "GPL-2.0",
         "created": "2014-04-13",
         "homepage": "https://stellarium.org",
@@ -1884,30 +1860,30 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-26"
+      "checked": "2026-12-27"
     },
     "stretchly": {
       "release": {
-        "tag": "v1.22.1",
-        "version": "1.22.1",
+        "tag": "v1.23.0",
+        "version": "1.23.0",
         "prerelease": false,
-        "published": "2026-08-13",
+        "published": "2026-12-23",
         "notes": [
-          "[1.22.1] - 2026-08-13",
-          "Fixed",
-          "tray icon system theme now follows the Windows mode used by the taskbar instead of the default app mode",
-          "Do Not Disturb no longer stays active when Windows Focus Assist is unsupported",
-          "improve LXQt DND detection",
-          "snap build",
-          "Changed",
-          "updated many translations"
+          "[1.23.0] - 2026-12-24",
+          "Added",
+          "hideSyncPreferences preference to hide Sync Preferences from the tray menu",
+          "breakBackgroundImage and breakImageFolder advanced preferences for random local background images in Mini and Long breaks, loaded at startup with logged fall…",
+          "pauseBreaksDurations advanced preference to customize timed pause options and their shortcuts",
+          "CLI commands to postpone, skip and finish the current break",
+          "advanced preferences for custom break sounds",
+          "forceX11OnWayland advanced preference to restart with the X11 backend on Wayland, so breaks show on all monitors"
         ]
       },
       "file": {
-        "name": "Stretchly-Setup-1.22.1.exe",
-        "url": "https://github.com/hovancik/stretchly/releases/download/v1.22.1/Stretchly-Setup-1.22.1.exe",
-        "size": 162872000,
-        "sha256": "1aae9d7e65df1e3d46df8ce05018544a43f41f996094a64c201a80d0be621d05",
+        "name": "Stretchly-Setup-1.23.0.exe",
+        "url": "https://github.com/hovancik/stretchly/releases/download/v1.23.0/Stretchly-Setup-1.23.0.exe",
+        "size": 177443504,
+        "sha256": "5a0850120f3f69cedb89d0ba927be7e7a6967c852cfd0e1891b5b4593020a55e",
         "digestChecked": true,
         "signer": null,
         "unsigned": true,
@@ -1925,36 +1901,24 @@
         ],
         "archived": false
       },
-      "pending": {
-        "release": {
-          "tag": "v1.23.0",
-          "version": "1.23.0",
-          "prerelease": false,
-          "published": "2026-12-23",
+      "checked": "2026-12-27",
+      "history": [
+        {
+          "version": "1.22.1",
+          "date": "2026-08-13",
+          "sizeMb": 155.3,
           "notes": [
-            "[1.23.0] - 2026-12-24",
-            "Added",
-            "hideSyncPreferences preference to hide Sync Preferences from the tray menu",
-            "breakBackgroundImage and breakImageFolder advanced preferences for random local background images in Mini and Long breaks, loaded at startup with logged fall…",
-            "pauseBreaksDurations advanced preference to customize timed pause options and their shortcuts",
-            "CLI commands to postpone, skip and finish the current break",
-            "advanced preferences for custom break sounds",
-            "forceX11OnWayland advanced preference to restart with the X11 backend on Wayland, so breaks show on all monitors"
+            "[1.22.1] - 2026-08-13",
+            "Fixed",
+            "tray icon system theme now follows the Windows mode used by the taskbar instead of the default app mode",
+            "Do Not Disturb no longer stays active when Windows Focus Assist is unsupported",
+            "improve LXQt DND detection",
+            "snap build",
+            "Changed",
+            "updated many translations"
           ]
-        },
-        "file": {
-          "name": "Stretchly-Setup-1.23.0.exe",
-          "url": "https://github.com/hovancik/stretchly/releases/download/v1.23.0/Stretchly-Setup-1.23.0.exe",
-          "size": 177443504,
-          "sha256": "5a0850120f3f69cedb89d0ba927be7e7a6967c852cfd0e1891b5b4593020a55e",
-          "digestChecked": true,
-          "signer": null,
-          "unsigned": true,
-          "scan": "clean"
-        },
-        "since": "2026-12-24T12:36:03Z"
-      },
-      "checked": "2026-12-26"
+        }
+      ]
     },
     "thorium-reader": {
       "release": {
@@ -1984,14 +1948,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 3004,
+        "stars": 3007,
         "license": "BSD-3-Clause",
         "created": "2017-03-20",
         "homepage": "https://www.edrlab.org/software/thorium-reader/",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-26"
+      "checked": "2026-12-27"
     },
     "translucenttb": {
       "release": {
@@ -2021,7 +1985,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 21291,
+        "stars": 21303,
         "license": "GPL-3.0",
         "created": "2017-01-10",
         "homepage": "https://translucenttb.github.io",
@@ -2031,7 +1995,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-26"
+      "checked": "2026-12-27"
     },
     "twinkle-tray": {
       "release": {
@@ -2061,7 +2025,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 9684,
+        "stars": 9690,
         "license": "MIT",
         "created": "2019-08-14",
         "homepage": "https://twinkletray.com",
@@ -2073,7 +2037,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-26"
+      "checked": "2026-12-27"
     },
     "vscodium": {
       "release": {
@@ -2103,14 +2067,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 34625,
+        "stars": 34631,
         "license": "MIT",
         "created": "2018-08-13",
         "homepage": "https://vscodium.com",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-26"
+      "checked": "2026-12-27"
     },
     "wealthfolio": {
       "release": {
@@ -2140,7 +2104,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 10072,
+        "stars": 10079,
         "license": "AGPL-3.0",
         "created": "2024-05-27",
         "homepage": "https://wealthfolio.app",
@@ -2150,7 +2114,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "history": [
         {
           "version": "3.14.0",
@@ -2206,7 +2170,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 4904,
+        "stars": 4914,
         "license": "GPL-3.0",
         "created": "2016-04-04",
         "homepage": "https://windirstat.net",
@@ -2217,7 +2181,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-26"
+      "checked": "2026-12-27"
     },
     "wsl-dashboard": {
       "release": {
@@ -2247,14 +2211,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 4308,
+        "stars": 4311,
         "license": "GPL-3.0",
         "created": "2026-01-18",
         "homepage": "https://www.wslui.com",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-26"
+      "checked": "2026-12-27"
     },
     "yaak": {
       "release": {
@@ -2280,7 +2244,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 19691,
+        "stars": 19695,
         "license": "MIT",
         "created": "2023-02-16",
         "homepage": "https://yaak.app",
@@ -2289,37 +2253,37 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-26"
+      "checked": "2026-12-27"
     },
     "zen-browser": {
       "release": {
-        "tag": "1.27.1b",
-        "version": "1.27.1b",
+        "tag": "1.28b",
+        "version": "1.28b",
         "prerelease": false,
-        "published": "2026-12-19",
+        "published": "2026-12-23",
         "notes": [
           "Zen Stable Release",
+          "This release marks a huge milestone for Zen. DRM-protected content now works! So you can watch your favorite streaming services right in Zen.",
+          "Making this happen takes time and resources, and Zen is built by a small team. If you enjoy Zen, please consider supporting us with a donation. Thank you!",
+          "Security",
           "New Features",
-          "Restoring a backup now keeps your mods, Boosts, Live Folders and other Zen settings.",
-          "Fixes",
-          "Fixed several theme issues introduced in 1.27b. (#17409)",
-          "Fixed Little Zen not closing when opening a shared item. (#17421)",
-          "Zen no longer preloads a new tab page in the background when it isn't needed, saving memory. (#17394)",
-          "More bug fixes and improvements."
+          "Updated to Firefox 162.0.2",
+          "Boosts can now run your own JavaScript! Switch to the new JS tab in the Boosts editor to add scripts next to your CSS, then refresh the page to run them. For…",
+          "Fixes"
         ]
       },
       "file": {
         "name": "zen.installer.exe",
-        "url": "https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen.installer.exe",
-        "size": 120950368,
-        "sha256": "fd6c2a5143868c7600bd6903f1d08c79932c03cb0fad624472586c1d7f0db37e",
+        "url": "https://github.com/zen-browser/desktop/releases/download/1.28b/zen.installer.exe",
+        "size": 121100872,
+        "sha256": "5f29eb21ebc749bda9d576b6dc0145c1218dab2ce83c2410ac7c06fff45c2f17",
         "digestChecked": true,
         "signer": "Open Source Developer Oscar Gonzalez Moreno",
         "unsigned": false,
         "scan": "clean"
       },
       "repo": {
-        "stars": 46614,
+        "stars": 46632,
         "license": "MPL-2.0",
         "created": "2024-03-28",
         "homepage": "https://zen-browser.app",
@@ -2330,37 +2294,23 @@
         ],
         "archived": false
       },
-      "pending": {
-        "release": {
-          "tag": "1.28b",
-          "version": "1.28b",
-          "prerelease": false,
-          "published": "2026-12-23",
+      "checked": "2026-12-27",
+      "history": [
+        {
+          "version": "1.27.1b",
+          "date": "2026-12-19",
+          "sizeMb": 115.3,
           "notes": [
             "Zen Stable Release",
-            "This release marks a huge milestone for Zen. DRM-protected content now works! So you can watch your favorite streaming services right in Zen.",
-            "Making this happen takes time and resources, and Zen is built by a small team. If you enjoy Zen, please consider supporting us with a donation. Thank you!",
-            "Security",
             "New Features",
-            "Updated to Firefox 162.0.2",
-            "Boosts can now run your own JavaScript! Switch to the new JS tab in the Boosts editor to add scripts next to your CSS, then refresh the page to run them. For…",
-            "Fixes"
+            "Restoring a backup now keeps your mods, Boosts, Live Folders and other Zen settings.",
+            "Fixes",
+            "Fixed several theme issues introduced in 1.27b. (#17409)",
+            "Fixed Little Zen not closing when opening a shared item. (#17421)",
+            "Zen no longer preloads a new tab page in the background when it isn't needed, saving memory. (#17394)",
+            "More bug fixes and improvements."
           ]
         },
-        "file": {
-          "name": "zen.installer.exe",
-          "url": "https://github.com/zen-browser/desktop/releases/download/1.28b/zen.installer.exe",
-          "size": 121100872,
-          "sha256": "5f29eb21ebc749bda9d576b6dc0145c1218dab2ce83c2410ac7c06fff45c2f17",
-          "digestChecked": true,
-          "signer": "Open Source Developer Oscar Gonzalez Moreno",
-          "unsigned": false,
-          "scan": "clean"
-        },
-        "since": "2026-12-24T12:36:03Z"
-      },
-      "checked": "2026-12-26",
-      "history": [
         {
           "version": "1.26b",
           "date": "2026-12-10",
