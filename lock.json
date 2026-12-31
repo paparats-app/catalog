@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "apps": {
     "7zip": {
       "release": {
@@ -24,7 +24,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 4946,
+        "stars": 4969,
         "license": null,
         "created": "2022-03-05",
         "homepage": null,
@@ -55,7 +55,7 @@
         },
         "since": "2026-12-30T12:56:17Z"
       },
-      "checked": "2026-12-30"
+      "checked": "2026-12-31"
     },
     "anki": {
       "release": {
@@ -85,14 +85,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 33816,
+        "stars": 33831,
         "license": null,
         "created": "2012-12-21",
         "homepage": "https://apps.ankiweb.net",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-30"
+      "checked": "2026-12-31"
     },
     "audacity": {
       "release": {
@@ -122,14 +122,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 19510,
+        "stars": 19524,
         "license": null,
         "created": "2015-03-26",
         "homepage": "https://www.audacityteam.org/manual/getting-started/",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-30"
+      "checked": "2026-12-31"
     },
     "clypra": {
       "release": {
@@ -152,7 +152,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 3418,
+        "stars": 3419,
         "license": "MIT",
         "created": "2026-04-26",
         "homepage": "https://clypra.abdulkabirmusa.com",
@@ -163,7 +163,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "history": [
         {
           "version": "1.9.3",
@@ -203,7 +203,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 35228,
+        "stars": 35539,
         "license": "Apache-2.0",
         "created": "2026-04-29",
         "homepage": "https://dbxio.com",
@@ -243,7 +243,7 @@
         },
         "since": "2026-12-29T13:40:14Z"
       },
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "history": [
         {
           "version": "0.6.83",
@@ -305,14 +305,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 12831,
+        "stars": 12840,
         "license": "Apache-2.0",
         "created": "2023-09-15",
         "homepage": "https://viarotel.eu.org/",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-30"
+      "checked": "2026-12-31"
     },
     "fastmd": {
       "release": {
@@ -349,7 +349,7 @@
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "history": [
         {
           "version": "1.4.3",
@@ -396,7 +396,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 16494,
+        "stars": 16520,
         "license": "MIT",
         "created": "2020-04-21",
         "homepage": "https://flowlauncher.com",
@@ -406,7 +406,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-30"
+      "checked": "2026-12-31"
     },
     "geolibre": {
       "release": {
@@ -436,7 +436,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 9486,
+        "stars": 9494,
         "license": "MIT",
         "created": "2026-05-27",
         "homepage": "https://geolibre.app",
@@ -475,7 +475,7 @@
         },
         "since": "2026-12-30T12:56:17Z"
       },
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "history": [
         {
           "version": "3.14.0",
@@ -522,14 +522,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 9610,
+        "stars": 9612,
         "license": null,
         "created": "2014-08-22",
         "homepage": null,
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-30"
+      "checked": "2026-12-31"
     },
     "handy": {
       "release": {
@@ -559,7 +559,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 44343,
+        "stars": 44432,
         "license": "MIT",
         "created": "2025-02-13",
         "homepage": "https://handy.computer",
@@ -572,7 +572,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-30"
+      "checked": "2026-12-31"
     },
     "imageglass": {
       "release": {
@@ -602,7 +602,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 15537,
+        "stars": 15551,
         "license": null,
         "created": "2012-12-30",
         "homepage": "https://imageglass.org",
@@ -614,7 +614,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "history": [
         {
           "version": "10.0.6.906",
@@ -661,14 +661,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 46956,
+        "stars": 46989,
         "license": null,
         "created": "2023-08-17",
         "homepage": "https://jan.ai/",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-30"
+      "checked": "2026-12-31"
     },
     "joplin": {
       "release": {
@@ -693,7 +693,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 57886,
+        "stars": 57901,
         "license": null,
         "created": "2017-01-16",
         "homepage": "https://joplinapp.org",
@@ -704,7 +704,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "history": [
         {
           "version": "3.7.24",
@@ -751,7 +751,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 6917,
+        "stars": 6923,
         "license": null,
         "created": "2023-04-16",
         "homepage": "https://kando.menu",
@@ -761,7 +761,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-30"
+      "checked": "2026-12-31"
     },
     "keepassxc": {
       "release": {
@@ -791,7 +791,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 30966,
+        "stars": 31018,
         "license": null,
         "created": "2016-02-28",
         "homepage": "https://keepassxc.org/",
@@ -805,7 +805,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-30"
+      "checked": "2026-12-31"
     },
     "killerpdf": {
       "release": {
@@ -835,7 +835,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 4812,
+        "stars": 4825,
         "license": "GPL-3.0",
         "created": "2026-04-16",
         "homepage": "https://KillerPDF.net",
@@ -871,7 +871,7 @@
         },
         "since": "2026-12-29T13:40:14Z"
       },
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "history": [
         {
           "version": "1.9.11",
@@ -918,14 +918,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 2870,
+        "stars": 2873,
         "license": "MIT",
         "created": "2017-01-12",
         "homepage": "https://github.com/Tyrrrz/LightBulb/releases",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-30"
+      "checked": "2026-12-31"
     },
     "localsend": {
       "release": {
@@ -955,7 +955,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 107356,
+        "stars": 107554,
         "license": "Apache-2.0",
         "created": "2022-12-16",
         "homepage": "https://localsend.org",
@@ -964,7 +964,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-30"
+      "checked": "2026-12-31"
     },
     "luanti": {
       "release": {
@@ -990,7 +990,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 14033,
+        "stars": 14040,
         "license": null,
         "created": "2011-08-07",
         "homepage": "https://www.luanti.org/",
@@ -1000,7 +1000,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-30"
+      "checked": "2026-12-31"
     },
     "mpc-hc": {
       "release": {
@@ -1030,14 +1030,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 16553,
+        "stars": 16564,
         "license": "GPL-3.0",
         "created": "2017-05-17",
         "homepage": null,
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "history": [
         {
           "version": "2.8.6",
@@ -1084,14 +1084,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 30316,
+        "stars": 30329,
         "license": null,
         "created": "2015-03-28",
         "homepage": "https://notepad-plus-plus.org/",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-30"
+      "checked": "2026-12-31"
     },
     "obs-studio": {
       "release": {
@@ -1121,7 +1121,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 81983,
+        "stars": 82061,
         "license": "GPL-2.0",
         "created": "2013-10-01",
         "homepage": "https://obsproject.com",
@@ -1160,7 +1160,7 @@
         },
         "since": "2026-12-30T12:56:17Z"
       },
-      "checked": "2026-12-30"
+      "checked": "2026-12-31"
     },
     "obsidian": {
       "release": {
@@ -1181,14 +1181,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 24448,
+        "stars": 24475,
         "license": null,
         "created": "2020-05-08",
         "homepage": "https://obsidian.md",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "history": [
         {
           "version": "1.15.1",
@@ -1219,14 +1219,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 6092,
+        "stars": 6103,
         "license": "AGPL-3.0",
         "created": "2016-10-03",
         "homepage": "https://www.onlyoffice.com",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-30"
+      "checked": "2026-12-31"
     },
     "openlogi": {
       "release": {
@@ -1256,7 +1256,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 28068,
+        "stars": 28164,
         "license": "Apache-2.0",
         "created": "2026-05-24",
         "homepage": "https://openlogi.org",
@@ -1266,7 +1266,36 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-30"
+      "pending": {
+        "release": {
+          "tag": "v0.9.1",
+          "version": "0.9.1",
+          "prerelease": false,
+          "published": "2026-12-30",
+          "notes": [
+            "Highlights",
+            "Everyday settings in the macOS menu bar. The menu lists every device with its battery and changes DPI presets, wheel mode, Fn lock, backlight, disabled keys,…",
+            "Batteries, DPI presets and wheel mode from the menu bar",
+            "More to bind.",
+            "Move a device to another Easy-Switch channel from a button or an Actions Ring slot (#2068), and pick the mice that follow a keyboard under Switch together (#…",
+            "Give each thumb-wheel direction its own action (#2675), and bind the thumb-wheel tap (#1441).",
+            "Bind G1–G5 and the M keys on G-series keyboards such as the G915, with three profiles you can name (#1239, #1240).",
+            "Use custom shortcuts on the function row (#2508) and numpad keys in shortcuts (#1963)."
+          ]
+        },
+        "file": {
+          "name": "OpenLogi-v0.9.1-windows-x86_64.msi",
+          "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1/OpenLogi-v0.9.1-windows-x86_64.msi",
+          "size": 29220864,
+          "sha256": "5be8dd69bb6004dadbab3c1ae0ce611d8ffea022e6a1fb282502e60fa39d476a",
+          "digestChecked": true,
+          "signer": "AprilNEA LLC",
+          "unsigned": false,
+          "scan": "clean"
+        },
+        "since": "2026-12-31T13:15:13Z"
+      },
+      "checked": "2026-12-31"
     },
     "openpencil": {
       "release": {
@@ -1296,7 +1325,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 11810,
+        "stars": 11871,
         "license": "MIT",
         "created": "2026-02-27",
         "homepage": "https://openpencil.dev",
@@ -1305,7 +1334,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "history": [
         {
           "version": "0.18.0",
@@ -1359,7 +1388,7 @@
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-30"
+      "checked": "2026-12-31"
     },
     "photocraft": {
       "release": {
@@ -1389,7 +1418,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 86883,
+        "stars": 87094,
         "license": "Apache-2.0",
         "created": "2026-09-30",
         "homepage": "https://getartcraft.com/apps/photocraft",
@@ -1424,7 +1453,7 @@
         },
         "since": "2026-12-29T13:40:14Z"
       },
-      "checked": "2026-12-30"
+      "checked": "2026-12-31"
     },
     "pixelorama": {
       "release": {
@@ -1454,7 +1483,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 11633,
+        "stars": 11647,
         "license": "MIT",
         "created": "2019-08-18",
         "homepage": "https://www.pixelorama.org/",
@@ -1465,7 +1494,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "history": [
         {
           "version": "1.2.4",
@@ -1512,7 +1541,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 143264,
+        "stars": 143344,
         "license": "MIT",
         "created": "2019-05-01",
         "homepage": null,
@@ -1548,7 +1577,7 @@
         },
         "since": "2026-12-29T13:40:14Z"
       },
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "history": [
         {
           "version": "0.102.3290",
@@ -1603,7 +1632,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "history": [
         {
           "version": "2.0.9",
@@ -1617,33 +1646,33 @@
     },
     "rapidraw": {
       "release": {
-        "tag": "v1.7.4",
-        "version": "1.7.4",
+        "tag": "v1.7.5",
+        "version": "1.7.5",
         "prerelease": false,
-        "published": "2026-12-17",
+        "published": "2026-12-27",
         "notes": [
-          "Until now, RapidRAW was mostly a folder browser with a good editor. With v1.7.4 it gets a real photo library. Add your folders once and see all your photos i…",
+          "RapidRAW can now start your RAW photos with the look of your camera's JPEG, matching what you saw on screen when you took them. There's also a new AI Object …",
+          "I hope you're all having nice holidays and find some time to go out and take photos!",
           "New Features",
-          "A Real Photo Library",
-          "Add your photo folders once and RapidRAW keeps an index of everything in them. Nothing is copied or moved, and your edits, ratings and keywords are still sav…",
-          "All Photos & Browse By: See your whole library in one grid, or browse it by date, camera, lens, place and file type.",
-          "Albums & Smart Albums: Put photos into albums and groups, or let a smart album fill itself from rules, for example all 5-star photos taken with one lens. Pre…",
-          "Keywords: Sort keywords in a tree like Places › Europe › Paris, put the ones you use most on Alt+1 to Alt+9, paint them onto photos, or let a local AI model …",
-          "Search: Type things like camera:fuji iso:>3200 rating>=3, or build filter rules with a few clicks."
+          "Match Camera",
+          "Almost every camera saves a finished JPEG inside its RAW files. It's the picture you saw on the camera's screen, with the picture style you had set. Match Ca…",
+          "It's on by default for RAW photos you haven't edited yet. If you like RapidRAW's own look more, click the small camera icon next to Tone Mapper. If your came…",
+          "AI Object Removal",
+          "You can now choose a mode for everything you erase in the Inpainting panel:"
         ]
       },
       "file": {
-        "name": "01_RapidRAW_v1.7.4_windows_x64.exe",
-        "url": "https://github.com/CyberTimon/RapidRAW/releases/download/v1.7.4/01_RapidRAW_v1.7.4_windows_x64.exe",
-        "size": 59589322,
-        "sha256": "94bd76d09fc30f08b8a04eff464428cdf992de4a64993c157b88e09461cb0df0",
+        "name": "01_RapidRAW_v1.7.5_windows_x64.exe",
+        "url": "https://github.com/CyberTimon/RapidRAW/releases/download/v1.7.5/01_RapidRAW_v1.7.5_windows_x64.exe",
+        "size": 58548749,
+        "sha256": "72b605a417ce9351c5f2cf7518983e5967c86426940763285ff10525c4b5c49d",
         "digestChecked": true,
         "signer": null,
         "unsigned": true,
         "scan": "clean"
       },
       "repo": {
-        "stars": 11809,
+        "stars": 11822,
         "license": "AGPL-3.0",
         "created": "2025-06-13",
         "homepage": "https://getrapidraw.com",
@@ -1652,37 +1681,23 @@
         ],
         "archived": false
       },
-      "pending": {
-        "release": {
-          "tag": "v1.7.5",
-          "version": "1.7.5",
-          "prerelease": false,
-          "published": "2026-12-27",
+      "checked": "2026-12-31",
+      "history": [
+        {
+          "version": "1.7.4",
+          "date": "2026-12-17",
+          "sizeMb": 56.8,
           "notes": [
-            "RapidRAW can now start your RAW photos with the look of your camera's JPEG, matching what you saw on screen when you took them. There's also a new AI Object …",
-            "I hope you're all having nice holidays and find some time to go out and take photos!",
+            "Until now, RapidRAW was mostly a folder browser with a good editor. With v1.7.4 it gets a real photo library. Add your folders once and see all your photos i…",
             "New Features",
-            "Match Camera",
-            "Almost every camera saves a finished JPEG inside its RAW files. It's the picture you saw on the camera's screen, with the picture style you had set. Match Ca…",
-            "It's on by default for RAW photos you haven't edited yet. If you like RapidRAW's own look more, click the small camera icon next to Tone Mapper. If your came…",
-            "AI Object Removal",
-            "You can now choose a mode for everything you erase in the Inpainting panel:"
+            "A Real Photo Library",
+            "Add your photo folders once and RapidRAW keeps an index of everything in them. Nothing is copied or moved, and your edits, ratings and keywords are still sav…",
+            "All Photos & Browse By: See your whole library in one grid, or browse it by date, camera, lens, place and file type.",
+            "Albums & Smart Albums: Put photos into albums and groups, or let a smart album fill itself from rules, for example all 5-star photos taken with one lens. Pre…",
+            "Keywords: Sort keywords in a tree like Places › Europe › Paris, put the ones you use most on Alt+1 to Alt+9, paint them onto photos, or let a local AI model …",
+            "Search: Type things like camera:fuji iso:>3200 rating>=3, or build filter rules with a few clicks."
           ]
         },
-        "file": {
-          "name": "01_RapidRAW_v1.7.5_windows_x64.exe",
-          "url": "https://github.com/CyberTimon/RapidRAW/releases/download/v1.7.5/01_RapidRAW_v1.7.5_windows_x64.exe",
-          "size": 58548749,
-          "sha256": "72b605a417ce9351c5f2cf7518983e5967c86426940763285ff10525c4b5c49d",
-          "digestChecked": true,
-          "signer": null,
-          "unsigned": true,
-          "scan": "clean"
-        },
-        "since": "2026-12-28T14:30:34Z"
-      },
-      "checked": "2026-12-30",
-      "history": [
         {
           "version": "1.7.3",
           "date": "2026-12-08",
@@ -1728,7 +1743,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 27941,
+        "stars": 27986,
         "license": "AGPL-3.0",
         "created": "2024-10-12",
         "homepage": "https://readest.com",
@@ -1737,7 +1752,36 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-30"
+      "pending": {
+        "release": {
+          "tag": "v0.12.36",
+          "version": "0.12.36",
+          "prerelease": false,
+          "published": "2026-12-30",
+          "notes": [
+            "Release Highlights",
+            "Text-to-Speech: You can now hear a book's characters in their own voices, and download natural voices that work without an internet connection",
+            "Comics: You can now read comics panel by panel, trim white margins, split wide pages, and go straight on to the next book in a series",
+            "PDF: You can now crop pages to the area you want to read, and zooming, scrolling and selecting text are smoother and more accurate",
+            "X-Ray: Names are now underlined in the text so you can tap to look them up, X-Ray syncs across your devices",
+            "Reading: You can now change the look of a book from a new Appearance menu, add fallback fonts for missing characters",
+            "Annotations: You can now edit several highlights at once, write margin notes with redesigned drawing tools, and erase highlights with your pen's eraser",
+            "Library: You can now merge EPUBs into one book, add new chapters to saved web novels, and show an online catalog as a bookshelf"
+          ]
+        },
+        "file": {
+          "name": "Readest_0.12.36_x64-portable.exe",
+          "url": "https://github.com/readest/readest/releases/download/v0.12.36/Readest_0.12.36_x64-portable.exe",
+          "size": 112303104,
+          "sha256": "7992daf3c6142bdce2047a894f94e18fe045047a0ad80b51cab48a92054f70a4",
+          "digestChecked": true,
+          "signer": null,
+          "unsigned": true,
+          "scan": "clean"
+        },
+        "since": "2026-12-31T13:15:13Z"
+      },
+      "checked": "2026-12-31"
     },
     "recordly": {
       "release": {
@@ -1767,7 +1811,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 39045,
+        "stars": 39086,
         "license": "AGPL-3.0",
         "created": "2026-03-12",
         "homepage": "https://recordly.dev",
@@ -1777,7 +1821,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-30"
+      "checked": "2026-12-31"
     },
     "rufus": {
       "release": {
@@ -1807,14 +1851,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 38895,
+        "stars": 38911,
         "license": "GPL-3.0",
         "created": "2011-11-19",
         "homepage": "https://rufus.ie",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-30"
+      "checked": "2026-12-31"
     },
     "screentogif": {
       "release": {
@@ -1841,7 +1885,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 28146,
+        "stars": 28154,
         "license": "MS-PL",
         "created": "2016-08-02",
         "homepage": null,
@@ -1879,7 +1923,7 @@
         },
         "since": "2026-12-30T12:56:17Z"
       },
-      "checked": "2026-12-30"
+      "checked": "2026-12-31"
     },
     "seelen-ui": {
       "release": {
@@ -1909,14 +1953,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 19351,
+        "stars": 19396,
         "license": "AGPL-3.0",
         "created": "2024-02-16",
         "homepage": null,
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "history": [
         {
           "version": "2.8.13",
@@ -1956,7 +2000,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 42840,
+        "stars": 42896,
         "license": "GPL-3.0",
         "created": "2013-10-08",
         "homepage": "https://getsharex.com",
@@ -1965,7 +2009,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-30"
+      "checked": "2026-12-31"
     },
     "shattered-pixel-dungeon": {
       "release": {
@@ -1995,14 +2039,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 7031,
+        "stars": 7034,
         "license": "GPL-3.0",
         "created": "2014-07-31",
         "homepage": "https://shatteredpixel.com/shatteredpd/",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "history": [
         {
           "version": "4.0.3",
@@ -2049,14 +2093,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 16106,
+        "stars": 16121,
         "license": "GPL-3.0",
         "created": "2012-04-23",
         "homepage": "https://www.shotcut.org",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-30"
+      "checked": "2026-12-31"
     },
     "stellarium": {
       "release": {
@@ -2086,7 +2130,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 10293,
+        "stars": 10299,
         "license": "GPL-2.0",
         "created": "2014-04-13",
         "homepage": "https://stellarium.org",
@@ -2124,7 +2168,7 @@
         },
         "since": "2026-12-29T13:40:14Z"
       },
-      "checked": "2026-12-30"
+      "checked": "2026-12-31"
     },
     "stretchly": {
       "release": {
@@ -2154,7 +2198,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 6728,
+        "stars": 6731,
         "license": "BSD-2-Clause",
         "created": "2016-07-10",
         "homepage": "https://hovancik.net/stretchly",
@@ -2165,7 +2209,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "history": [
         {
           "version": "1.22.1",
@@ -2212,14 +2256,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 3011,
+        "stars": 3010,
         "license": "BSD-3-Clause",
         "created": "2017-03-20",
         "homepage": "https://www.edrlab.org/software/thorium-reader/",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-30"
+      "checked": "2026-12-31"
     },
     "translucenttb": {
       "release": {
@@ -2249,7 +2293,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 21330,
+        "stars": 21342,
         "license": "GPL-3.0",
         "created": "2017-01-10",
         "homepage": "https://translucenttb.github.io",
@@ -2259,7 +2303,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-30"
+      "checked": "2026-12-31"
     },
     "twinkle-tray": {
       "release": {
@@ -2289,7 +2333,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 9718,
+        "stars": 9731,
         "license": "MIT",
         "created": "2019-08-14",
         "homepage": "https://twinkletray.com",
@@ -2301,7 +2345,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-30"
+      "checked": "2026-12-31"
     },
     "vscodium": {
       "release": {
@@ -2331,14 +2375,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 34649,
+        "stars": 34658,
         "license": "MIT",
         "created": "2018-08-13",
         "homepage": "https://vscodium.com",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-30"
+      "checked": "2026-12-31"
     },
     "wealthfolio": {
       "release": {
@@ -2368,7 +2412,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 10121,
+        "stars": 10140,
         "license": "AGPL-3.0",
         "created": "2024-05-27",
         "homepage": "https://wealthfolio.app",
@@ -2378,7 +2422,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "history": [
         {
           "version": "3.14.0",
@@ -2434,7 +2478,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 4954,
+        "stars": 4959,
         "license": "GPL-3.0",
         "created": "2016-04-04",
         "homepage": "https://windirstat.net",
@@ -2445,7 +2489,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-30"
+      "checked": "2026-12-31"
     },
     "wsl-dashboard": {
       "release": {
@@ -2475,14 +2519,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 4319,
+        "stars": 4323,
         "license": "GPL-3.0",
         "created": "2026-01-18",
         "homepage": "https://www.wslui.com",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-30"
+      "checked": "2026-12-31"
     },
     "yaak": {
       "release": {
@@ -2508,7 +2552,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 19716,
+        "stars": 19718,
         "license": "MIT",
         "created": "2023-02-16",
         "homepage": "https://yaak.app",
@@ -2517,7 +2561,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-30"
+      "checked": "2026-12-31"
     },
     "zen-browser": {
       "release": {
@@ -2547,7 +2591,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 46672,
+        "stars": 46686,
         "license": "MPL-2.0",
         "created": "2024-03-28",
         "homepage": "https://zen-browser.app",
@@ -2558,7 +2602,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "history": [
         {
           "version": "1.27.1b",
