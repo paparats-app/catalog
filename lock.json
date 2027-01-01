@@ -1,61 +1,49 @@
 {
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "apps": {
     "7zip": {
       "release": {
-        "tag": "26.06",
-        "version": "26.06",
+        "tag": "26.07",
+        "version": "26.07",
         "prerelease": false,
-        "published": "2026-11-07",
+        "published": "2026-12-30",
         "notes": [
-          "7-Zip 26.06",
-          "Improved support for split files created by \"split\" utility in Linux.",
+          "7-Zip 26.07",
+          "Improved support for ISO, CRAMFS and CPIO archives.",
           "Some bugs and vulnerabilities were fixed."
         ]
       },
       "file": {
-        "name": "7z2606-x64.exe",
-        "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe",
-        "size": 1659704,
-        "sha256": "9b697f65ecc2d9b0152f5ee96d72dde522a7827690349d9307935dacf40f42ec",
+        "name": "7z2607-x64.exe",
+        "url": "https://github.com/ip7z/7zip/releases/download/26.07/7z2607-x64.exe",
+        "size": 1662272,
+        "sha256": "8e060d5a418d7f546bfe731676c8eccf7955f529f17b15a33bf4059200c37e49",
         "digestChecked": true,
         "signer": null,
         "unsigned": true,
         "scan": "clean"
       },
       "repo": {
-        "stars": 4969,
+        "stars": 4980,
         "license": null,
         "created": "2022-03-05",
         "homepage": null,
         "funding": [],
         "archived": false
       },
-      "pending": {
-        "release": {
-          "tag": "26.07",
-          "version": "26.07",
-          "prerelease": false,
-          "published": "2026-12-30",
+      "checked": "2027-01-01",
+      "history": [
+        {
+          "version": "26.06",
+          "date": "2026-11-07",
+          "sizeMb": 1.6,
           "notes": [
-            "7-Zip 26.07",
-            "Improved support for ISO, CRAMFS and CPIO archives.",
+            "7-Zip 26.06",
+            "Improved support for split files created by \"split\" utility in Linux.",
             "Some bugs and vulnerabilities were fixed."
           ]
-        },
-        "file": {
-          "name": "7z2607-x64.exe",
-          "url": "https://github.com/ip7z/7zip/releases/download/26.07/7z2607-x64.exe",
-          "size": 1662272,
-          "sha256": "8e060d5a418d7f546bfe731676c8eccf7955f529f17b15a33bf4059200c37e49",
-          "digestChecked": true,
-          "signer": null,
-          "unsigned": true,
-          "scan": "clean"
-        },
-        "since": "2026-12-30T12:56:17Z"
-      },
-      "checked": "2026-12-31"
+        }
+      ]
     },
     "anki": {
       "release": {
@@ -85,14 +73,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 33831,
+        "stars": 33844,
         "license": null,
         "created": "2012-12-21",
         "homepage": "https://apps.ankiweb.net",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     "audacity": {
       "release": {
@@ -122,14 +110,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 19524,
+        "stars": 19533,
         "license": null,
         "created": "2015-03-26",
         "homepage": "https://www.audacityteam.org/manual/getting-started/",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     "clypra": {
       "release": {
@@ -163,7 +151,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "history": [
         {
           "version": "1.9.3",
@@ -177,33 +165,33 @@
     },
     "dbx": {
       "release": {
-        "tag": "v0.6.85",
-        "version": "0.6.85",
+        "tag": "v0.6.86",
+        "version": "0.6.86",
         "prerelease": false,
-        "published": "2026-12-24",
+        "published": "2026-12-29",
         "notes": [
           "赞助信息",
-          "ModelGo 通过一个 API Key 接入 Claude、GPT、Gemini、DeepSeek 等模型，兼容 OpenAI 和 Anthropic 接口，并提供用量统计和预算管理。访问 ModelGo",
+          "华龙算力 新上加油包，88 元得 628 美元 GPT 模型额度，元旦活动已经开启～ 点此访问",
           "新功能",
-          "从侧栏直接打开当前选中的对象分组 (@ThugKd) (PR #17528)",
-          "创建 Kafka 主题时可设置副本因子 (@ThugKd) (PR #16908)",
-          "外部 SQL 文件支持按修改时间排序 (@ThugKd) (PR #17513)",
-          "Elasticsearch SQL 补全支持索引别名 (@ThugKd) (PR #16736)",
-          "Elasticsearch 侧栏支持查询索引别名 (@ThugKd) (PR #16911)"
+          "可在不同结果标签页中并行执行互相独立的查询。 (contributed by @HandSonic) (PR #18012)",
+          "SQL 脚本支持按连接指令预览每段的目标连接并分段执行。 (contributed by @HandSonic) (PR #18006)",
+          "可选中多份查询结果进行对比。 (contributed by @ThugKd) (PR #17843)",
+          "查询结果支持按字段查看已加载数据的统计信息。 (contributed by @ThugKd) (PR #16927)",
+          "可直接从当前查询生成视图草稿。 (contributed by @ThugKd) (PR #17864)"
         ]
       },
       "file": {
-        "name": "DBX_0.6.85_x64-setup.exe",
-        "url": "https://github.com/t8y2/dbx/releases/download/v0.6.85/DBX_0.6.85_x64-setup.exe",
-        "size": 37302016,
-        "sha256": "fa094b21cdbbf98b3ecb037455e10047f952c325516b6cf09c85b7d7a6cf12b0",
+        "name": "DBX_0.6.86_x64-setup.exe",
+        "url": "https://github.com/t8y2/dbx/releases/download/v0.6.86/DBX_0.6.86_x64-setup.exe",
+        "size": 37766096,
+        "sha256": "cdd54a7fcdf52632dc7c93a789c8d8cddf082abaa4fd216b4f369533eb0b157c",
         "digestChecked": true,
         "signer": "武汉市洪山区宇界网络工作室（个体工商户）",
         "unsigned": false,
         "scan": "clean"
       },
       "repo": {
-        "stars": 35539,
+        "stars": 35647,
         "license": "Apache-2.0",
         "created": "2026-04-29",
         "homepage": "https://dbxio.com",
@@ -214,37 +202,23 @@
         ],
         "archived": false
       },
-      "pending": {
-        "release": {
-          "tag": "v0.6.86",
-          "version": "0.6.86",
-          "prerelease": false,
-          "published": "2026-12-29",
+      "checked": "2027-01-01",
+      "history": [
+        {
+          "version": "0.6.85",
+          "date": "2026-12-24",
+          "sizeMb": 35.6,
           "notes": [
             "赞助信息",
-            "华龙算力 新上加油包，88 元得 628 美元 GPT 模型额度，元旦活动已经开启～ 点此访问",
+            "ModelGo 通过一个 API Key 接入 Claude、GPT、Gemini、DeepSeek 等模型，兼容 OpenAI 和 Anthropic 接口，并提供用量统计和预算管理。访问 ModelGo",
             "新功能",
-            "可在不同结果标签页中并行执行互相独立的查询。 (contributed by @HandSonic) (PR #18012)",
-            "SQL 脚本支持按连接指令预览每段的目标连接并分段执行。 (contributed by @HandSonic) (PR #18006)",
-            "可选中多份查询结果进行对比。 (contributed by @ThugKd) (PR #17843)",
-            "查询结果支持按字段查看已加载数据的统计信息。 (contributed by @ThugKd) (PR #16927)",
-            "可直接从当前查询生成视图草稿。 (contributed by @ThugKd) (PR #17864)"
+            "从侧栏直接打开当前选中的对象分组 (@ThugKd) (PR #17528)",
+            "创建 Kafka 主题时可设置副本因子 (@ThugKd) (PR #16908)",
+            "外部 SQL 文件支持按修改时间排序 (@ThugKd) (PR #17513)",
+            "Elasticsearch SQL 补全支持索引别名 (@ThugKd) (PR #16736)",
+            "Elasticsearch 侧栏支持查询索引别名 (@ThugKd) (PR #16911)"
           ]
         },
-        "file": {
-          "name": "DBX_0.6.86_x64-setup.exe",
-          "url": "https://github.com/t8y2/dbx/releases/download/v0.6.86/DBX_0.6.86_x64-setup.exe",
-          "size": 37766096,
-          "sha256": "cdd54a7fcdf52632dc7c93a789c8d8cddf082abaa4fd216b4f369533eb0b157c",
-          "digestChecked": true,
-          "signer": "武汉市洪山区宇界网络工作室（个体工商户）",
-          "unsigned": false,
-          "scan": "clean"
-        },
-        "since": "2026-12-29T13:40:14Z"
-      },
-      "checked": "2026-12-31",
-      "history": [
         {
           "version": "0.6.83",
           "date": "2026-12-16",
@@ -305,14 +279,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 12840,
+        "stars": 12842,
         "license": "Apache-2.0",
         "created": "2023-09-15",
         "homepage": "https://viarotel.eu.org/",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     "fastmd": {
       "release": {
@@ -349,7 +323,7 @@
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "history": [
         {
           "version": "1.4.3",
@@ -396,7 +370,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 16520,
+        "stars": 16529,
         "license": "MIT",
         "created": "2020-04-21",
         "homepage": "https://flowlauncher.com",
@@ -406,37 +380,37 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     "geolibre": {
       "release": {
-        "tag": "v3.15.0",
-        "version": "3.15.0",
+        "tag": "v3.17.0",
+        "version": "3.17.0",
         "prerelease": false,
-        "published": "2026-12-21",
+        "published": "2026-12-29",
         "notes": [
-          "GeoLibre v3.15.0 lets you plan a flight and fly a 3D drone, plane, or helicopter along it, packages project layers for offline use, and makes live collaborat…",
+          "GeoLibre v3.17.0 splits a layer into small multiples and turns a STAC search into a script you can run anywhere. You can now compare every category or year o…",
           "Highlights",
-          "Plan and fly a flight: Route Animation can now fly a 3D drone, plane, helicopter, or your own model as the route marker. It faces along the route, pitches on…",
-          "Offline data packages: Project → Offline data package… stores selected project layers (GeoJSON, OGC API Features, WFS, ArcGIS Feature Services, raster and ve…",
-          "Conflict-aware collaboration: live sessions with op-level sync now detect concurrent edits to the same feature, including edits made offline and an edit raci…",
-          "Smarter search: fuzzy matching that works in any script finds layers, features, and attribute table rows despite typos. Place search can be limited to the cu…",
-          "Terrain-aware analysis: choose the DEM that Viewshed and Line of sight use in Settings → Terrain / Analysis: the 3D terrain, the global Terrarium dataset, or…",
-          "Split view, overview map, and annotations: each split-view pane can have its own layer opacity and colors, a layer-sync lock, and a mirror of the primary map…"
+          "Small multiples: View → Split view → Small multiples… splits a layer into up to 12 small maps beside the main one, one for each category, year, month, or day…",
+          "STAC searches as scripts: once a STAC API search has results, Export script… saves it as a Python script, a Jupyter notebook, an R or Rust program, or a bash…",
+          "More faithful files: each layer of a KML or GPX file reopens with its own features, polygon borders that a KML turns off stay hidden, and empty cells in a zi…",
+          "More reliable processing: \"Within\" and \"Contains\" now match GeoPandas, the hot spot tools no longer pick up rounding errors, and the sidecar's raster mosaic …",
+          "Plugins that remember: a plugin you pick while the app is still starting is kept and saved with the project, a plugin's state survives a basemap change, and …",
+          "Any script: story map handouts print text in any writing system, and field collection keeps letters of any script in field names."
         ]
       },
       "file": {
-        "name": "GeoLibre.Desktop_3.15.0_x64-setup.exe",
-        "url": "https://github.com/opengeos/GeoLibre/releases/download/v3.15.0/GeoLibre.Desktop_3.15.0_x64-setup.exe",
-        "size": 51128292,
-        "sha256": "da5561dab30c40718e8074c3af71e5e46ea9ce81d4d496ed5a85e232a677f078",
+        "name": "GeoLibre.Desktop_3.17.0_x64-setup.exe",
+        "url": "https://github.com/opengeos/GeoLibre/releases/download/v3.17.0/GeoLibre.Desktop_3.17.0_x64-setup.exe",
+        "size": 51561659,
+        "sha256": "6095c1ed599a43ff3fe7b7b1a9c96db7d98128b55825adbc815c33e44cbfd2a8",
         "digestChecked": true,
         "signer": null,
         "unsigned": true,
         "scan": "clean"
       },
       "repo": {
-        "stars": 9494,
+        "stars": 9498,
         "license": "MIT",
         "created": "2026-05-27",
         "homepage": "https://geolibre.app",
@@ -446,37 +420,23 @@
         ],
         "archived": false
       },
-      "pending": {
-        "release": {
-          "tag": "v3.17.0",
-          "version": "3.17.0",
-          "prerelease": false,
-          "published": "2026-12-29",
+      "checked": "2027-01-01",
+      "history": [
+        {
+          "version": "3.15.0",
+          "date": "2026-12-21",
+          "sizeMb": 48.8,
           "notes": [
-            "GeoLibre v3.17.0 splits a layer into small multiples and turns a STAC search into a script you can run anywhere. You can now compare every category or year o…",
+            "GeoLibre v3.15.0 lets you plan a flight and fly a 3D drone, plane, or helicopter along it, packages project layers for offline use, and makes live collaborat…",
             "Highlights",
-            "Small multiples: View → Split view → Small multiples… splits a layer into up to 12 small maps beside the main one, one for each category, year, month, or day…",
-            "STAC searches as scripts: once a STAC API search has results, Export script… saves it as a Python script, a Jupyter notebook, an R or Rust program, or a bash…",
-            "More faithful files: each layer of a KML or GPX file reopens with its own features, polygon borders that a KML turns off stay hidden, and empty cells in a zi…",
-            "More reliable processing: \"Within\" and \"Contains\" now match GeoPandas, the hot spot tools no longer pick up rounding errors, and the sidecar's raster mosaic …",
-            "Plugins that remember: a plugin you pick while the app is still starting is kept and saved with the project, a plugin's state survives a basemap change, and …",
-            "Any script: story map handouts print text in any writing system, and field collection keeps letters of any script in field names."
+            "Plan and fly a flight: Route Animation can now fly a 3D drone, plane, helicopter, or your own model as the route marker. It faces along the route, pitches on…",
+            "Offline data packages: Project → Offline data package… stores selected project layers (GeoJSON, OGC API Features, WFS, ArcGIS Feature Services, raster and ve…",
+            "Conflict-aware collaboration: live sessions with op-level sync now detect concurrent edits to the same feature, including edits made offline and an edit raci…",
+            "Smarter search: fuzzy matching that works in any script finds layers, features, and attribute table rows despite typos. Place search can be limited to the cu…",
+            "Terrain-aware analysis: choose the DEM that Viewshed and Line of sight use in Settings → Terrain / Analysis: the 3D terrain, the global Terrarium dataset, or…",
+            "Split view, overview map, and annotations: each split-view pane can have its own layer opacity and colors, a layer-sync lock, and a mirror of the primary map…"
           ]
         },
-        "file": {
-          "name": "GeoLibre.Desktop_3.17.0_x64-setup.exe",
-          "url": "https://github.com/opengeos/GeoLibre/releases/download/v3.17.0/GeoLibre.Desktop_3.17.0_x64-setup.exe",
-          "size": 51561659,
-          "sha256": "6095c1ed599a43ff3fe7b7b1a9c96db7d98128b55825adbc815c33e44cbfd2a8",
-          "digestChecked": true,
-          "signer": null,
-          "unsigned": true,
-          "scan": "clean"
-        },
-        "since": "2026-12-30T12:56:17Z"
-      },
-      "checked": "2026-12-31",
-      "history": [
         {
           "version": "3.14.0",
           "date": "2026-12-14",
@@ -522,14 +482,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 9612,
+        "stars": 9615,
         "license": null,
         "created": "2014-08-22",
         "homepage": null,
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     "handy": {
       "release": {
@@ -559,7 +519,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 44432,
+        "stars": 44516,
         "license": "MIT",
         "created": "2025-02-13",
         "homepage": "https://handy.computer",
@@ -572,7 +532,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     "imageglass": {
       "release": {
@@ -602,7 +562,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 15551,
+        "stars": 15567,
         "license": null,
         "created": "2012-12-30",
         "homepage": "https://imageglass.org",
@@ -614,7 +574,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "history": [
         {
           "version": "10.0.6.906",
@@ -661,14 +621,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 46989,
+        "stars": 47010,
         "license": null,
         "created": "2023-08-17",
         "homepage": "https://jan.ai/",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     "joplin": {
       "release": {
@@ -693,7 +653,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 57901,
+        "stars": 57908,
         "license": null,
         "created": "2017-01-16",
         "homepage": "https://joplinapp.org",
@@ -704,7 +664,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "history": [
         {
           "version": "3.7.24",
@@ -751,7 +711,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 6923,
+        "stars": 6925,
         "license": null,
         "created": "2023-04-16",
         "homepage": "https://kando.menu",
@@ -761,7 +721,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     "keepassxc": {
       "release": {
@@ -791,7 +751,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 31018,
+        "stars": 31041,
         "license": null,
         "created": "2016-02-28",
         "homepage": "https://keepassxc.org/",
@@ -805,74 +765,60 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     "killerpdf": {
       "release": {
-        "tag": "v2.0.1",
-        "version": "2.0.1",
+        "tag": "v2.0.2",
+        "version": "2.0.2",
         "prerelease": false,
-        "published": "2026-12-22",
+        "published": "2026-12-29",
         "notes": [
-          "2.0.1 fixes updating from inside the app on Windows and brings the Linux build level with it: in-app updates with signed AppImage updates, file manager thumb…",
+          "2.0.2 lets you drag a visible signature into place on the page, certify or lock a PDF when you sign it, and redact tables without turning the page into an im…",
           "Security",
-          "On Android, a redaction now offers to remove comments, attached files, form data, hidden layers, scripts, links and bookmarks, as on Windows. It saves the re…",
-          "On Linux, working copies a crash left behind, some of them decrypted, are deleted when KillerPDF next starts, as on Windows, instead of waiting for a clean e…",
-          "On Linux, the AppImage updates itself only when the release's checksum list carries the Killer Tools package key's signature, the key that signs packages.kil…",
+          "PDF, EPUB, Word and Excel files made to cause harm can no longer crash or hang KillerPDF.",
+          "On Linux, other accounts on the computer can't reach the PDFs and scans you're working on. (Thanks Mitch Ehricke, Anvil Point Security, for this and the entr…",
+          "Editing text can no longer push words out from under a redaction mark you haven't applied yet.",
+          "Linux input methods no longer show passwords you type, and Clear all Data on Android also deletes your signing certificate's copy.",
           "Fixed",
-          "Updating from inside KillerPDF no longer stops with \"The requested installation folder is invalid\" when a virus scanner is still checking the small test file…",
-          "Scrolling over a page on Linux no longer opens an error window (#575)."
+          "What you delete or change is gone from the saved file. Signed PDFs still hold it, and KillerPDF says so."
         ]
       },
       "file": {
         "name": "KillerPDF-Portable.exe",
-        "url": "https://github.com/SteveTheKiller/KillerPDF/releases/download/v2.0.1/KillerPDF-Portable.exe",
-        "size": 108003328,
-        "sha256": "61f01530009e8d27d4ed8c5d743805a7886724fdeb7c346b6f4a696ca290f7a7",
+        "url": "https://github.com/SteveTheKiller/KillerPDF/releases/download/v2.0.2/KillerPDF-Portable.exe",
+        "size": 114599424,
+        "sha256": "5144a60366bbe68162ec89ac543afce257cae2b20c6a92285822048367ee5de7",
         "digestChecked": true,
         "signer": "Open Source Developer Stephen Riley",
         "unsigned": false,
         "scan": "clean"
       },
       "repo": {
-        "stars": 4825,
+        "stars": 4830,
         "license": "GPL-3.0",
         "created": "2026-04-16",
         "homepage": "https://KillerPDF.net",
         "funding": [],
         "archived": false
       },
-      "pending": {
-        "release": {
-          "tag": "v2.0.2",
-          "version": "2.0.2",
-          "prerelease": false,
-          "published": "2026-12-29",
+      "checked": "2027-01-01",
+      "history": [
+        {
+          "version": "2.0.1",
+          "date": "2026-12-22",
+          "sizeMb": 103.0,
           "notes": [
-            "2.0.2 lets you drag a visible signature into place on the page, certify or lock a PDF when you sign it, and redact tables without turning the page into an im…",
+            "2.0.1 fixes updating from inside the app on Windows and brings the Linux build level with it: in-app updates with signed AppImage updates, file manager thumb…",
             "Security",
-            "PDF, EPUB, Word and Excel files made to cause harm can no longer crash or hang KillerPDF.",
-            "On Linux, other accounts on the computer can't reach the PDFs and scans you're working on. (Thanks Mitch Ehricke, Anvil Point Security, for this and the entr…",
-            "Editing text can no longer push words out from under a redaction mark you haven't applied yet.",
-            "Linux input methods no longer show passwords you type, and Clear all Data on Android also deletes your signing certificate's copy.",
+            "On Android, a redaction now offers to remove comments, attached files, form data, hidden layers, scripts, links and bookmarks, as on Windows. It saves the re…",
+            "On Linux, working copies a crash left behind, some of them decrypted, are deleted when KillerPDF next starts, as on Windows, instead of waiting for a clean e…",
+            "On Linux, the AppImage updates itself only when the release's checksum list carries the Killer Tools package key's signature, the key that signs packages.kil…",
             "Fixed",
-            "What you delete or change is gone from the saved file. Signed PDFs still hold it, and KillerPDF says so."
+            "Updating from inside KillerPDF no longer stops with \"The requested installation folder is invalid\" when a virus scanner is still checking the small test file…",
+            "Scrolling over a page on Linux no longer opens an error window (#575)."
           ]
         },
-        "file": {
-          "name": "KillerPDF-Portable.exe",
-          "url": "https://github.com/SteveTheKiller/KillerPDF/releases/download/v2.0.2/KillerPDF-Portable.exe",
-          "size": 114599424,
-          "sha256": "5144a60366bbe68162ec89ac543afce257cae2b20c6a92285822048367ee5de7",
-          "digestChecked": true,
-          "signer": "Open Source Developer Stephen Riley",
-          "unsigned": false,
-          "scan": "clean"
-        },
-        "since": "2026-12-29T13:40:14Z"
-      },
-      "checked": "2026-12-31",
-      "history": [
         {
           "version": "1.9.11",
           "date": "2026-12-11",
@@ -925,7 +871,7 @@
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     "localsend": {
       "release": {
@@ -955,7 +901,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 107554,
+        "stars": 107760,
         "license": "Apache-2.0",
         "created": "2022-12-16",
         "homepage": "https://localsend.org",
@@ -964,7 +910,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     "luanti": {
       "release": {
@@ -990,7 +936,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 14040,
+        "stars": 14042,
         "license": null,
         "created": "2011-08-07",
         "homepage": "https://www.luanti.org/",
@@ -1000,7 +946,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     "mpc-hc": {
       "release": {
@@ -1030,14 +976,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 16564,
+        "stars": 16572,
         "license": "GPL-3.0",
         "created": "2017-05-17",
         "homepage": null,
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "history": [
         {
           "version": "2.8.6",
@@ -1084,44 +1030,44 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 30329,
+        "stars": 30335,
         "license": null,
         "created": "2015-03-28",
         "homepage": "https://notepad-plus-plus.org/",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     "obs-studio": {
       "release": {
-        "tag": "33.0.3",
-        "version": "33.0.3",
+        "tag": "33.1.0",
+        "version": "33.1.0",
         "prerelease": false,
-        "published": "2026-11-22",
+        "published": "2026-12-29",
         "notes": [
-          "33.0.3 Hotfix Changes",
-          "Fixed a crash on Windows in 33.0.2 with certain older CPUs [R1CH/Warchamp7]",
-          "33.0.2 Hotfix Changes",
-          "Fixed macOS Screen Capture not working on Intel-based systems [jcm93]",
-          "Fixed Hybrid MP4 not splitting by time [Johnsoac671]",
-          "Fixed frequent audio dropouts on Decklink output [CyBeRoni]",
-          "Fixed a potential crash when right-clicking a spinbox in certain places [Warchamp7]",
-          "Fixed a crash during shutdown when a native device dialog is still open [prgmitchell]"
+          "33.1 New Features",
+          "Added support for VST3 filters on audio sources [pkv] (#12752)",
+          "Added support for ASIO devices on Windows [pkv] (#12733)",
+          "Added a new ASIO Input source",
+          "Added an ASIO Output entry to the Tools menu",
+          "Added a minimum version requirement for certain plugins [Warchamp7] (#14249)",
+          "In an effort to improve stability and reduce crashes, certain third-party plugins will fail to load if they are too old.",
+          "33.1 Changes"
         ]
       },
       "file": {
-        "name": "OBS-Studio-33.0.3-Windows-x64.zip",
-        "url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64.zip",
-        "size": 235774237,
-        "sha256": "18a68c325adbda6f6082d5281021a8d1e35a6432842800618e8690b71925c107",
+        "name": "OBS-Studio-33.1.0-Windows-x64.zip",
+        "url": "https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-Windows-x64.zip",
+        "size": 236405068,
+        "sha256": "1b2d33a68e3177683ea16e317952d6174628b396e4470c2ecbec28ba7bd87824",
         "digestChecked": true,
         "signer": null,
         "unsigned": false,
         "scan": "clean"
       },
       "repo": {
-        "stars": 82061,
+        "stars": 82110,
         "license": "GPL-2.0",
         "created": "2013-10-01",
         "homepage": "https://obsproject.com",
@@ -1131,36 +1077,24 @@
         ],
         "archived": false
       },
-      "pending": {
-        "release": {
-          "tag": "33.1.0",
-          "version": "33.1.0",
-          "prerelease": false,
-          "published": "2026-12-29",
+      "checked": "2027-01-01",
+      "history": [
+        {
+          "version": "33.0.3",
+          "date": "2026-11-22",
+          "sizeMb": 224.9,
           "notes": [
-            "33.1 New Features",
-            "Added support for VST3 filters on audio sources [pkv] (#12752)",
-            "Added support for ASIO devices on Windows [pkv] (#12733)",
-            "Added a new ASIO Input source",
-            "Added an ASIO Output entry to the Tools menu",
-            "Added a minimum version requirement for certain plugins [Warchamp7] (#14249)",
-            "In an effort to improve stability and reduce crashes, certain third-party plugins will fail to load if they are too old.",
-            "33.1 Changes"
+            "33.0.3 Hotfix Changes",
+            "Fixed a crash on Windows in 33.0.2 with certain older CPUs [R1CH/Warchamp7]",
+            "33.0.2 Hotfix Changes",
+            "Fixed macOS Screen Capture not working on Intel-based systems [jcm93]",
+            "Fixed Hybrid MP4 not splitting by time [Johnsoac671]",
+            "Fixed frequent audio dropouts on Decklink output [CyBeRoni]",
+            "Fixed a potential crash when right-clicking a spinbox in certain places [Warchamp7]",
+            "Fixed a crash during shutdown when a native device dialog is still open [prgmitchell]"
           ]
-        },
-        "file": {
-          "name": "OBS-Studio-33.1.0-Windows-x64.zip",
-          "url": "https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-Windows-x64.zip",
-          "size": 236405068,
-          "sha256": "1b2d33a68e3177683ea16e317952d6174628b396e4470c2ecbec28ba7bd87824",
-          "digestChecked": true,
-          "signer": null,
-          "unsigned": false,
-          "scan": "clean"
-        },
-        "since": "2026-12-30T12:56:17Z"
-      },
-      "checked": "2026-12-31"
+        }
+      ]
     },
     "obsidian": {
       "release": {
@@ -1181,14 +1115,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 24475,
+        "stars": 24520,
         "license": null,
         "created": "2020-05-08",
         "homepage": "https://obsidian.md",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "history": [
         {
           "version": "1.15.1",
@@ -1219,14 +1153,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 6103,
+        "stars": 6106,
         "license": "AGPL-3.0",
         "created": "2016-10-03",
         "homepage": "https://www.onlyoffice.com",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     "openlogi": {
       "release": {
@@ -1256,7 +1190,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 28164,
+        "stars": 28236,
         "license": "Apache-2.0",
         "created": "2026-05-24",
         "homepage": "https://openlogi.org",
@@ -1295,7 +1229,7 @@
         },
         "since": "2026-12-31T13:15:13Z"
       },
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     "openpencil": {
       "release": {
@@ -1325,7 +1259,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 11871,
+        "stars": 11904,
         "license": "MIT",
         "created": "2026-02-27",
         "homepage": "https://openpencil.dev",
@@ -1334,7 +1268,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "history": [
         {
           "version": "0.18.0",
@@ -1388,72 +1322,60 @@
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     "photocraft": {
       "release": {
-        "tag": "v0.24.6",
-        "version": "0.24.6",
+        "tag": "v0.25.0",
+        "version": "0.25.0",
         "prerelease": false,
-        "published": "2026-12-10",
+        "published": "2026-12-28",
         "notes": [
-          "What's Changed",
-          "Integration batch integration-photocraft-20261210-35 by @autocraft-bot[bot] in",
-          "Skip off-canvas taps in the feather oracle by @yoriswind in",
-          "Integration batch integration-photocraft-20261210-40 by @autocraft-bot[bot] in",
-          "Sample Shape Burst gradients only where the stroke paints by @yoriswind in",
-          "Run the Compose scratch retry test in its own process by @yoriswind in",
-          "Run the Automation scratch save test in its own process by @yoriswind in",
-          "Avoid backdrop copies for opaque clipping bases by @yoriswind in"
+          "Highlights",
+          "PSD files retain more editable layer effects on export. Keywords from DNG photos also carry over when you save as PSD.",
+          "RAW Defaults now lets you choose resolution units.",
+          "TIFF and PNG exports respect your layer choice for TIFF and retain compact PNG settings. PhotoCraft remembers export settings after a successful export.",
+          "Sharpen applies the same strength to uniformly translucent layers as to opaque ones. Fully transparent pixels keep their hidden colors.",
+          "Add Anchor Point now lets you press Delete immediately after placing a point to remove that point and keep the layer.",
+          "Full changelog since v0.24.6"
         ]
       },
       "file": {
-        "name": "photocraft-0.24.6-windows-x64-portable.zip",
-        "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-windows-x64-portable.zip",
-        "size": 216408913,
-        "sha256": "1ea07afe59fc0e750f3d6bc529fce1834fe36f7985e214e160e84cbe6300b5eb",
+        "name": "photocraft-0.25.0-windows-x64-portable.zip",
+        "url": "https://github.com/storytold/photocraft/releases/download/v0.25.0/photocraft-0.25.0-windows-x64-portable.zip",
+        "size": 270937956,
+        "sha256": "02b8f66fe19fbb1f60e7d2754c1edd085d89cc8b0b275e1d56b384235621b9e5",
         "digestChecked": true,
         "signer": null,
         "unsigned": false,
         "scan": "clean"
       },
       "repo": {
-        "stars": 87094,
+        "stars": 87259,
         "license": "Apache-2.0",
         "created": "2026-09-30",
         "homepage": "https://getartcraft.com/apps/photocraft",
         "funding": [],
         "archived": false
       },
-      "pending": {
-        "release": {
-          "tag": "v0.25.0",
-          "version": "0.25.0",
-          "prerelease": false,
-          "published": "2026-12-28",
+      "checked": "2027-01-01",
+      "history": [
+        {
+          "version": "0.24.6",
+          "date": "2026-12-10",
+          "sizeMb": 206.4,
           "notes": [
-            "Highlights",
-            "PSD files retain more editable layer effects on export. Keywords from DNG photos also carry over when you save as PSD.",
-            "RAW Defaults now lets you choose resolution units.",
-            "TIFF and PNG exports respect your layer choice for TIFF and retain compact PNG settings. PhotoCraft remembers export settings after a successful export.",
-            "Sharpen applies the same strength to uniformly translucent layers as to opaque ones. Fully transparent pixels keep their hidden colors.",
-            "Add Anchor Point now lets you press Delete immediately after placing a point to remove that point and keep the layer.",
-            "Full changelog since v0.24.6"
+            "What's Changed",
+            "Integration batch integration-photocraft-20261210-35 by @autocraft-bot[bot] in",
+            "Skip off-canvas taps in the feather oracle by @yoriswind in",
+            "Integration batch integration-photocraft-20261210-40 by @autocraft-bot[bot] in",
+            "Sample Shape Burst gradients only where the stroke paints by @yoriswind in",
+            "Run the Compose scratch retry test in its own process by @yoriswind in",
+            "Run the Automation scratch save test in its own process by @yoriswind in",
+            "Avoid backdrop copies for opaque clipping bases by @yoriswind in"
           ]
-        },
-        "file": {
-          "name": "photocraft-0.25.0-windows-x64-portable.zip",
-          "url": "https://github.com/storytold/photocraft/releases/download/v0.25.0/photocraft-0.25.0-windows-x64-portable.zip",
-          "size": 270937956,
-          "sha256": "02b8f66fe19fbb1f60e7d2754c1edd085d89cc8b0b275e1d56b384235621b9e5",
-          "digestChecked": true,
-          "signer": null,
-          "unsigned": false,
-          "scan": "clean"
-        },
-        "since": "2026-12-29T13:40:14Z"
-      },
-      "checked": "2026-12-31"
+        }
+      ]
     },
     "pixelorama": {
       "release": {
@@ -1483,7 +1405,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 11647,
+        "stars": 11659,
         "license": "MIT",
         "created": "2019-08-18",
         "homepage": "https://www.pixelorama.org/",
@@ -1494,7 +1416,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "history": [
         {
           "version": "1.2.4",
@@ -1515,70 +1437,56 @@
     },
     "powertoys": {
       "release": {
-        "tag": "v0.103.3551",
-        "version": "0.103.3551",
+        "tag": "v0.103.3622",
+        "version": "0.103.3622",
         "prerelease": false,
-        "published": "2026-12-22",
+        "published": "2026-12-29",
         "notes": [
+          "This hotfix release resolves Mouse Without Borders crashes, localized service-account detection, and NTFS junction IPC failures, and disables PowerDisplay re…",
           "Installer Hashes",
-          "[ptUserX64]:",
-          "[ptUserArm64]:",
-          "[ptMachineX64]:",
-          "[ptMachineArm64]:",
           "Highlights",
-          "For 0.103, we've been heads down on making PowerToys faster and fixing crashes and hangs, and we updated a lot of our infrastructure along the way. Most of t…",
-          "[!IMPORTANT]"
+          "Mouse Without Borders",
+          "Fixes unhandled COMException and UnauthorizedAccessException crashes in InputInjector during startup and mouse movement by falling back to SendInput, prevent…",
+          "Resolves canonical target paths during named-pipe peer verification so Mouse Without Borders clipboard sharing and Settings IPC continue working when PowerTo…",
+          "Identifies the LocalSystem account using its well-known SID instead of the localized English \"system\" string, fixing service-mode launch and user resolution …",
+          "PowerDisplay"
         ]
       },
       "file": {
-        "name": "PowerToysUserSetup-0.103.3551.0-x64.exe",
-        "url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/PowerToysUserSetup-0.103.3551.0-x64.exe",
-        "size": 315693640,
-        "sha256": "fa51b2c2760458a2d699c0d80dd3d5024368986c26cdcb00981717f14ded8c60",
+        "name": "PowerToysUserSetup-0.103.3622.0-x64.exe",
+        "url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3622/PowerToysUserSetup-0.103.3622.0-x64.exe",
+        "size": 315682184,
+        "sha256": "f401c5fbe76ad0cae0245748773b60f38c0018b258909e068b7bae5064afe3d8",
         "digestChecked": true,
         "signer": "Microsoft Corporation",
         "unsigned": false,
         "scan": "clean"
       },
       "repo": {
-        "stars": 143344,
+        "stars": 143391,
         "license": "MIT",
         "created": "2019-05-01",
         "homepage": null,
         "funding": [],
         "archived": false
       },
-      "pending": {
-        "release": {
-          "tag": "v0.103.3622",
-          "version": "0.103.3622",
-          "prerelease": false,
-          "published": "2026-12-29",
+      "checked": "2027-01-01",
+      "history": [
+        {
+          "version": "0.103.3551",
+          "date": "2026-12-22",
+          "sizeMb": 301.1,
           "notes": [
-            "This hotfix release resolves Mouse Without Borders crashes, localized service-account detection, and NTFS junction IPC failures, and disables PowerDisplay re…",
             "Installer Hashes",
+            "[ptUserX64]:",
+            "[ptUserArm64]:",
+            "[ptMachineX64]:",
+            "[ptMachineArm64]:",
             "Highlights",
-            "Mouse Without Borders",
-            "Fixes unhandled COMException and UnauthorizedAccessException crashes in InputInjector during startup and mouse movement by falling back to SendInput, prevent…",
-            "Resolves canonical target paths during named-pipe peer verification so Mouse Without Borders clipboard sharing and Settings IPC continue working when PowerTo…",
-            "Identifies the LocalSystem account using its well-known SID instead of the localized English \"system\" string, fixing service-mode launch and user resolution …",
-            "PowerDisplay"
+            "For 0.103, we've been heads down on making PowerToys faster and fixing crashes and hangs, and we updated a lot of our infrastructure along the way. Most of t…",
+            "[!IMPORTANT]"
           ]
         },
-        "file": {
-          "name": "PowerToysUserSetup-0.103.3622.0-x64.exe",
-          "url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3622/PowerToysUserSetup-0.103.3622.0-x64.exe",
-          "size": 315682184,
-          "sha256": "f401c5fbe76ad0cae0245748773b60f38c0018b258909e068b7bae5064afe3d8",
-          "digestChecked": true,
-          "signer": "Microsoft Corporation",
-          "unsigned": false,
-          "scan": "clean"
-        },
-        "since": "2026-12-29T13:40:14Z"
-      },
-      "checked": "2026-12-31",
-      "history": [
         {
           "version": "0.102.3290",
           "date": "2026-12-01",
@@ -1632,7 +1540,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "history": [
         {
           "version": "2.0.9",
@@ -1672,7 +1580,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 11822,
+        "stars": 11836,
         "license": "AGPL-3.0",
         "created": "2025-06-13",
         "homepage": "https://getrapidraw.com",
@@ -1681,7 +1589,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "history": [
         {
           "version": "1.7.4",
@@ -1743,7 +1651,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 27986,
+        "stars": 28048,
         "license": "AGPL-3.0",
         "created": "2024-10-12",
         "homepage": "https://readest.com",
@@ -1781,7 +1689,7 @@
         },
         "since": "2026-12-31T13:15:13Z"
       },
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     "recordly": {
       "release": {
@@ -1811,7 +1719,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 39086,
+        "stars": 39112,
         "license": "AGPL-3.0",
         "created": "2026-03-12",
         "homepage": "https://recordly.dev",
@@ -1821,7 +1729,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     "rufus": {
       "release": {
@@ -1851,41 +1759,38 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 38911,
+        "stars": 38918,
         "license": "GPL-3.0",
         "created": "2011-11-19",
         "homepage": "https://rufus.ie",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     "screentogif": {
       "release": {
-        "tag": "2.43.2",
-        "version": "2.43.2",
+        "tag": "2.43.4",
+        "version": "2.43.4",
         "prerelease": false,
-        "published": "2026-07-28",
+        "published": "2026-12-29",
         "notes": [
           "What's new?",
-          "Only bug fixes.",
-          "Fixed:",
-          "Fixed issues with exporting/importing videos with FFmpeg 7 and newer.",
-          "Fixed issues with possible memory leaks."
+          "The MSI and portable EXE variants of the app were crashing on staret due to a bug in .NET 11."
         ]
       },
       "file": {
-        "name": "ScreenToGif.2.43.2.Portable.x64.zip",
-        "url": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.2/ScreenToGif.2.43.2.Portable.x64.zip",
-        "size": 73035883,
-        "sha256": "42a0b53d67ecae22698b4881ffb2c9c7a9049663f5fbdd2edb779e1971000664",
+        "name": "ScreenToGif.2.43.4.Portable.x64.zip",
+        "url": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.4/ScreenToGif.2.43.4.Portable.x64.zip",
+        "size": 74759644,
+        "sha256": "4681fa7c0b6df37c63d663e79b9a83c7661da02ea977d8c63e84b75d42e3b06d",
         "digestChecked": true,
         "signer": null,
         "unsigned": false,
         "scan": "clean"
       },
       "repo": {
-        "stars": 28154,
+        "stars": 28158,
         "license": "MS-PL",
         "created": "2016-08-02",
         "homepage": null,
@@ -1900,30 +1805,21 @@
         ],
         "archived": false
       },
-      "pending": {
-        "release": {
-          "tag": "2.43.4",
-          "version": "2.43.4",
-          "prerelease": false,
-          "published": "2026-12-29",
+      "checked": "2027-01-01",
+      "history": [
+        {
+          "version": "2.43.2",
+          "date": "2026-07-28",
+          "sizeMb": 69.7,
           "notes": [
             "What's new?",
-            "The MSI and portable EXE variants of the app were crashing on staret due to a bug in .NET 11."
+            "Only bug fixes.",
+            "Fixed:",
+            "Fixed issues with exporting/importing videos with FFmpeg 7 and newer.",
+            "Fixed issues with possible memory leaks."
           ]
-        },
-        "file": {
-          "name": "ScreenToGif.2.43.4.Portable.x64.zip",
-          "url": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.4/ScreenToGif.2.43.4.Portable.x64.zip",
-          "size": 74759644,
-          "sha256": "4681fa7c0b6df37c63d663e79b9a83c7661da02ea977d8c63e84b75d42e3b06d",
-          "digestChecked": true,
-          "signer": null,
-          "unsigned": false,
-          "scan": "clean"
-        },
-        "since": "2026-12-30T12:56:17Z"
-      },
-      "checked": "2026-12-31"
+        }
+      ]
     },
     "seelen-ui": {
       "release": {
@@ -1953,14 +1849,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 19396,
+        "stars": 19415,
         "license": "AGPL-3.0",
         "created": "2024-02-16",
         "homepage": null,
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "history": [
         {
           "version": "2.8.13",
@@ -2000,7 +1896,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 42896,
+        "stars": 42936,
         "license": "GPL-3.0",
         "created": "2013-10-08",
         "homepage": "https://getsharex.com",
@@ -2009,7 +1905,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     "shattered-pixel-dungeon": {
       "release": {
@@ -2039,14 +1935,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 7034,
+        "stars": 7041,
         "license": "GPL-3.0",
         "created": "2014-07-31",
         "homepage": "https://shatteredpixel.com/shatteredpd/",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "history": [
         {
           "version": "4.0.3",
@@ -2093,44 +1989,44 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 16121,
+        "stars": 16130,
         "license": "GPL-3.0",
         "created": "2012-04-23",
         "homepage": "https://www.shotcut.org",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     "stellarium": {
       "release": {
-        "tag": "v26.3",
-        "version": "26.3",
+        "tag": "v26.4",
+        "version": "26.4",
         "prerelease": false,
-        "published": "2026-09-28",
+        "published": "2026-12-28",
         "notes": [
           "The installers are located in the \"Assets\" section at the end of these release notes!",
-          "Glad to announce the release of Stellarium 26.3 for all platforms. This is our third release in 2026 with exciting features and many bug fixes.",
-          "The major changes of this version:",
-          "Added Potawatomi skyculture",
-          "Added new plugin: Object visibility",
-          "Many improvements in plugins",
-          "Many improvements in Core and GUI",
-          "Many updates in sky cultures"
+          "Happy to announce the release of Stellarium v26.4 for all platforms. There are many bug fixes, performance improvements, and new features that made it into t…",
+          "Thanks to all the developers, testers, and users who made this release possible with your contributions and feedback.",
+          "What's Changed",
+          "Full list of changes:",
+          "Added donation link into Windows installer (GH: #5274)",
+          "Added processing *.md and *.json files for Remote Control plugin",
+          "Added asterisms description in Modern SC (GH: #5205)"
         ]
       },
       "file": {
-        "name": "stellarium-26.3-qt6-win64.exe",
-        "url": "https://github.com/Stellarium/stellarium/releases/download/v26.3/stellarium-26.3-qt6-win64.exe",
-        "size": 489006448,
-        "sha256": "06d0444e02bca3ad9703e08a641270576c1df581088eb3e7549870887e039cd8",
+        "name": "stellarium-26.4-qt6-win64.exe",
+        "url": "https://github.com/Stellarium/stellarium/releases/download/v26.4/stellarium-26.4-qt6-win64.exe",
+        "size": 570068576,
+        "sha256": "b661d186240e343a458c3ab438a96677cf99544aa94355b2dfa59fe76f906686",
         "digestChecked": true,
         "signer": "SignPath Foundation",
         "unsigned": false,
         "scan": "clean"
       },
       "repo": {
-        "stars": 10299,
+        "stars": 10306,
         "license": "GPL-2.0",
         "created": "2014-04-13",
         "homepage": "https://stellarium.org",
@@ -2139,36 +2035,24 @@
         ],
         "archived": false
       },
-      "pending": {
-        "release": {
-          "tag": "v26.4",
-          "version": "26.4",
-          "prerelease": false,
-          "published": "2026-12-28",
+      "checked": "2027-01-01",
+      "history": [
+        {
+          "version": "26.3",
+          "date": "2026-09-28",
+          "sizeMb": 466.4,
           "notes": [
             "The installers are located in the \"Assets\" section at the end of these release notes!",
-            "Happy to announce the release of Stellarium v26.4 for all platforms. There are many bug fixes, performance improvements, and new features that made it into t…",
-            "Thanks to all the developers, testers, and users who made this release possible with your contributions and feedback.",
-            "What's Changed",
-            "Full list of changes:",
-            "Added donation link into Windows installer (GH: #5274)",
-            "Added processing *.md and *.json files for Remote Control plugin",
-            "Added asterisms description in Modern SC (GH: #5205)"
+            "Glad to announce the release of Stellarium 26.3 for all platforms. This is our third release in 2026 with exciting features and many bug fixes.",
+            "The major changes of this version:",
+            "Added Potawatomi skyculture",
+            "Added new plugin: Object visibility",
+            "Many improvements in plugins",
+            "Many improvements in Core and GUI",
+            "Many updates in sky cultures"
           ]
-        },
-        "file": {
-          "name": "stellarium-26.4-qt6-win64.exe",
-          "url": "https://github.com/Stellarium/stellarium/releases/download/v26.4/stellarium-26.4-qt6-win64.exe",
-          "size": 570068576,
-          "sha256": "b661d186240e343a458c3ab438a96677cf99544aa94355b2dfa59fe76f906686",
-          "digestChecked": true,
-          "signer": "SignPath Foundation",
-          "unsigned": false,
-          "scan": "clean"
-        },
-        "since": "2026-12-29T13:40:14Z"
-      },
-      "checked": "2026-12-31"
+        }
+      ]
     },
     "stretchly": {
       "release": {
@@ -2209,7 +2093,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "history": [
         {
           "version": "1.22.1",
@@ -2256,14 +2140,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 3010,
+        "stars": 3012,
         "license": "BSD-3-Clause",
         "created": "2017-03-20",
         "homepage": "https://www.edrlab.org/software/thorium-reader/",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     "translucenttb": {
       "release": {
@@ -2293,7 +2177,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 21342,
+        "stars": 21360,
         "license": "GPL-3.0",
         "created": "2017-01-10",
         "homepage": "https://translucenttb.github.io",
@@ -2303,7 +2187,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     "twinkle-tray": {
       "release": {
@@ -2333,7 +2217,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 9731,
+        "stars": 9745,
         "license": "MIT",
         "created": "2019-08-14",
         "homepage": "https://twinkletray.com",
@@ -2345,7 +2229,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     "vscodium": {
       "release": {
@@ -2375,14 +2259,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 34658,
+        "stars": 34664,
         "license": "MIT",
         "created": "2018-08-13",
         "homepage": "https://vscodium.com",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     "wealthfolio": {
       "release": {
@@ -2412,7 +2296,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 10140,
+        "stars": 10151,
         "license": "AGPL-3.0",
         "created": "2024-05-27",
         "homepage": "https://wealthfolio.app",
@@ -2422,7 +2306,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "history": [
         {
           "version": "3.14.0",
@@ -2478,7 +2362,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 4959,
+        "stars": 4960,
         "license": "GPL-3.0",
         "created": "2016-04-04",
         "homepage": "https://windirstat.net",
@@ -2489,7 +2373,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     "wsl-dashboard": {
       "release": {
@@ -2519,14 +2403,14 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 4323,
+        "stars": 4325,
         "license": "GPL-3.0",
         "created": "2026-01-18",
         "homepage": "https://www.wslui.com",
         "funding": [],
         "archived": false
       },
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     "yaak": {
       "release": {
@@ -2552,7 +2436,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 19718,
+        "stars": 19722,
         "license": "MIT",
         "created": "2023-02-16",
         "homepage": "https://yaak.app",
@@ -2561,7 +2445,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     "zen-browser": {
       "release": {
@@ -2591,7 +2475,7 @@
         "scan": "clean"
       },
       "repo": {
-        "stars": 46686,
+        "stars": 46696,
         "license": "MPL-2.0",
         "created": "2024-03-28",
         "homepage": "https://zen-browser.app",
@@ -2602,7 +2486,7 @@
         ],
         "archived": false
       },
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "history": [
         {
           "version": "1.27.1b",
